@@ -28,7 +28,7 @@ declare global {
   }
 }
 
-const CONSENT_STORAGE_KEY = "qraft_optional_consent_v1";
+export const CONSENT_STORAGE_KEY = "qraft_optional_consent_v1";
 const OPEN_CONSENT_EVENT = "qraft:open-consent";
 const ConsentContext = createContext<ConsentContextValue>({
   adsReady: false,

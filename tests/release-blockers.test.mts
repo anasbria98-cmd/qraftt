@@ -9,8 +9,8 @@ test("privacy and cookie disclosures match render API, accounts, storage and con
   for (const value of ["/api/qr/render", "WiFi credentials", "Supabase", "Resend", "PayPal", "cookieless", "Vercel Analytics"]) assert.ok(privacy.includes(value), value);
   for (const value of ["qraftt_customer", "qraftt_auth_return", "qraftt_language_v1", "qraft_optional_consent_v1", "unlimited", "Legacy checkout"]) assert.ok(cookies.includes(value), value);
   assert.doesNotMatch(privacy + cookies, /not intentionally sent to a Qraftt application server|no login session|does not include a subscription|scripts load only after|render the downloadable code locally/);
-  assert.equal(legalPages["privacy-policy"].updatedAt, "2026-10-28");
-  assert.equal(legalPages["cookie-policy"].updatedAt, "2026-10-28");
+  assert.equal(legalPages["privacy-policy"].updatedAt, "2026-11-28");
+  assert.equal(legalPages["cookie-policy"].updatedAt, "2026-11-28");
   assert.equal(legalPages.terms.updatedAt, "2026-10-28");
 });
 

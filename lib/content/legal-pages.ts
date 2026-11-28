@@ -47,6 +47,7 @@ export const legalPages: Record<LegalPageSlug, LegalPageContent> = {
           "Authentication may use email and password or Google sign-in. Confirmation and password-recovery emails are sent through Supabase Auth using Qraftt’s configured Resend SMTP service. These providers process the information needed for authentication and email delivery. Contact support@qraftt.com for questions about account data or requests concerning its retention; this page does not promise immediate deletion of billing or security records.",
           "Qraftt no longer offers PayPal checkout or paid subscriptions. Historical billing, checkout and webhook records may be retained for reconciliation and legal obligations. Historical PayPal agreements are not automatically cancelled or modified; previous subscribers should manage renewals directly in PayPal. Qraftt does not store full payment-card details.",
           "Google Analytics and AdSense integrations are present. Google and its partners may process information for analytics, advertising, security and fraud prevention according to the configuration and consent signals they receive. Available advertising behavior can vary by visitor choice, location and provider settings.",
+          "TinyAdz is enabled only on the public /qr-code-generator page after acceptance of optional advertising services, excluding the saved-design editor. Its loader can send the page URL, referrer, viewport dimensions and time zone to cdn.apitiny.net, and load advertising and bot-detection resources. It is not loaded when optional services are rejected.",
           "Advertising data may be processed for purposes such as delivering ads, measuring their performance, limiting how often an ad appears, and detecting or preventing fraud and abuse. Non-personalized ads are not selected using a personalized advertising profile, but Google may still process limited contextual, device, measurement, security, or fraud-prevention information as permitted by the visitor’s choices and applicable law.",
           "When GA4 is configured, its tag initializes with analytics_storage, ad_storage, ad_user_data and ad_personalization set to denied. The consent interface updates those signals after your choice. Google’s advanced consent behavior may still send cookieless measurement or consent requests while consent is denied. Qraftt’s AdSense verification script also loads independently of the consent-controlled advertising loader, so rejecting optional services does not mean that no request is made to Google. Core QR generation remains available after rejection.",
           "Qraftt also includes Vercel Analytics for site-usage measurement. Hosting and analytics providers receive technical information according to their service configuration. Use Cookie settings in the footer to change Qraftt’s optional-service preference, and review the linked provider information for their data practices. The presence of an integration is not a guarantee that ads are displayed or that analytics delivery succeeds on every visit.",
@@ -78,7 +79,7 @@ export const legalPages: Record<LegalPageSlug, LegalPageContent> = {
     ],
     slug: "privacy-policy",
     title: "Privacy Policy",
-    updatedAt: "2026-10-28",
+    updatedAt: "2026-11-28",
   },
   terms: {
     description:
@@ -159,6 +160,7 @@ export const legalPages: Record<LegalPageSlug, LegalPageContent> = {
       {
         heading: "Advertising and analytics",
         paragraphs: [
+          "TinyAdz loads only after acceptance on the public /qr-code-generator page. It may store tinyadz_lastShownTimestamps in local storage to limit repeat advertising. Leaving that page or withdrawing consent after TinyAdz has started reloads the document to stop its running scripts. Unsaved generator inputs may be reset by that reload; downloaded and saved QR codes are unaffected.",
           "Configured GA4 initializes with denied Consent Mode defaults before a choice and receives updated signals after acceptance or rejection. Google may send cookieless measurement and consent requests while denied. The AdSense verification script loads independently of acceptance; a separate configured advertising loader is enabled after acceptance. These are not equivalent to blocking every third-party request before consent.",
           "Google and Vercel analytics or advertising services may process technical data under their own configurations and policies. Optional-service rejection leaves core QR tools available, but does not prevent all hosting, verification or cookieless requests. Changing a choice updates Qraftt’s stored preference and consent signals; it does not retroactively erase provider records or guarantee removal of previously set third-party cookies. Review the Privacy Policy for provider information.",
         ],
@@ -179,6 +181,6 @@ export const legalPages: Record<LegalPageSlug, LegalPageContent> = {
     ],
     slug: "cookie-policy",
     title: "Cookie Policy",
-    updatedAt: "2026-10-28",
+    updatedAt: "2026-11-28",
   },
 };
