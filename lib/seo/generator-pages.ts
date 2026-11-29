@@ -5777,7 +5777,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Does Qraftt upload or stream the recording?",
         answer:
-          "No. The file stays on the public host you choose. Qraftt only places its direct URL in the symbol, and it does this locally in your browser.",
+          "No. The recording stays on the public host you choose. Qraftt processes the public audio URL to render a static QR code, but does not upload, host, or stream the audio file.",
       },
       {
         question: "Which file formats are accepted?",
@@ -5844,6 +5844,19 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           title: "Troubleshoot before printing",
           description:
             "Check for private or expired links, moved files, redirects, login screens, blocked access, or slow hosting. Also check the encoding and MIME type. Test the final direct URL on several current devices.",
+        },
+        {
+          title: "Read the MP3 QR code setup guide",
+          description:
+            "Follow the full walkthrough to choose reliable audio hosting, test a public MP3 file link, and confirm playback on phones before sharing or printing.",
+          descriptionParts: [
+            { text: "Read " },
+            {
+              href: "/blog/how-to-create-an-mp3-qr-code",
+              text: "How to Create an MP3 QR Code",
+            },
+            { text: " for a practical guide to hosting, creating, and testing an audio QR code." },
+          ],
         },
         {
           title: "Choose another media format",
