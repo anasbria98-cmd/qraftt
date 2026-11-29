@@ -74,6 +74,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "qr-code-generator": {
     badge: "30 QR types · Logo support · No signup",
     faq: [
+      { question: "Can I create a custom QR code with a logo?", answer: "Yes, customize colors, patterns and a logo, then export a static PNG or SVG." },
       {
         question: "Is this QR code generator free with no signup?",
         answer:
@@ -935,6 +936,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I convert a website link to a QR code?", answer: "Paste the public URL, customize the design and download the code." },
       {
         question: "How do I generate a QR code for a URL?",
         answer:
@@ -1352,6 +1354,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I create a QR code for an email address?", answer: "Enter the recipient and optional subject and message to prepare an editable email draft." },
       {
         question: "Does scanning send the email automatically?",
         answer:
@@ -1569,6 +1572,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "Can I create a QR code for texting?", answer: "Enter the international phone number and optional message to open a draft on compatible phones." },
       {
         question: "Will scanning send the SMS immediately?",
         answer:
@@ -1781,6 +1785,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I create a QR code for a phone number?", answer: "Enter the international number and test that the phone dialer opens correctly." },
       {
         question: "Does scanning call the number automatically?",
         answer:
@@ -1998,6 +2003,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I make a QR code for a location?", answer: "Enter latitude and longitude and test the resulting geo link." },
       {
         question: "What information does a location QR code contain?",
         answer:
@@ -2214,6 +2220,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I make a QR code for my Instagram profile?", answer: "Enter your username or official profile URL and test the resulting link." },
       {
         question: "Should I enter an Instagram username or full URL?",
         answer:
@@ -3378,6 +3385,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "google-review-qr-code-generator": {
     badge: "Direct Google review destination",
     faq: [
+      { question: "How do I get a QR code for Google reviews?", answer: "Copy your business review request link and generate a static code." },
       {
         question: "Where do I get my Google review link?",
         answer:
@@ -3854,6 +3862,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I create a QR code for a Spotify playlist?", answer: "Copy the official playlist link and paste it into the generator." },
       {
         question: "How do I generate a QR code for a Spotify playlist?",
         answer:
@@ -4681,6 +4690,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "Can I create a QR code for a calendar event?", answer: "Enter the event details and test calendar import on a compatible device." },
       {
         question: "What does a calendar QR code contain?",
         answer:
@@ -4885,6 +4895,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I make a QR code for wedding RSVP?", answer: "Paste the public response page link and test it before printing invitations." },
       {
         question: "Does Qraftt collect or store RSVP responses?",
         answer:
@@ -5351,6 +5362,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I create a QR code for a Google Doc?", answer: "Paste the document sharing URL and confirm visitors have permission." },
       {
         question: "How do I generate a QR code for a Google Doc?",
         answer:
@@ -5568,6 +5580,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I convert an image link to a QR code?", answer: "Use a public direct image URL; the code stores the link rather than the image itself." },
       {
         question: "Does Qraftt upload or host images?",
         answer:
@@ -5988,6 +6001,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I create a QR code for Google Sheets?", answer: "Paste the shared spreadsheet URL and verify access permissions." },
       {
         question: "How do I create a QR code for an Excel spreadsheet?",
         answer:
@@ -6816,6 +6830,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I create a QR code for an app download?", answer: "Paste the official Apple App Store or Google Play listing URL." },
       {
         question: "Which app store links are accepted?",
         answer:
