@@ -282,6 +282,8 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "wifi-qr-code-generator": {
     badge: "Fast guest WiFi access",
     faq: [
+      { question: "How do I create a WiFi QR code?", answer: "Enter the network name, security type and password, then download and test the code." },
+      { question: "Can I make a QR code to connect to WiFi?", answer: "Yes, compatible phones can offer to join the encoded network." },
       {
         question: "Can someone scanning it see the password?",
         answer:
@@ -448,6 +450,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "whatsapp-qr-code-generator": {
     badge: "Open a chat in one scan",
     faq: [
+      { question: "How do I make a QR code for WhatsApp?", answer: "Enter the international phone number and optional message, then test the chat link." },
       {
         question: "Does scanning send the WhatsApp message automatically?",
         answer:
@@ -671,6 +674,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I create a vCard QR code?", answer: "Enter the contact details, generate the code and test importing the contact." },
       {
         question: "What information can the vCard include?",
         answer:
@@ -1140,6 +1144,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "Can I use a QR text generator offline after downloading?", answer: "The downloaded symbol contains the plain text itself and compatible scanners can read it without internet access." },
       {
         question: "How do I convert text to a QR code?",
         answer:
@@ -2393,6 +2398,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "Can I use a Facebook account QR code generator for a business page?", answer: "Yes, enter the official public Facebook page URL." },
       {
         question: "Can I use a Facebook username or page URL?",
         answer:
@@ -2575,6 +2581,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I make a QR code for a YouTube video?", answer: "Paste the public video URL and download the static QR code." },
       {
         question: "Which YouTube links can I use?",
         answer:
@@ -3632,6 +3639,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I create a QR code for a menu?", answer: "Publish the menu online, paste its public link and test the downloaded code." },
       {
         question: "Does Qraftt host my restaurant menu?",
         answer:
@@ -4265,6 +4273,8 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "Is there a free QR code generator for PDF files?", answer: "Yes, paste a direct public PDF URL to generate a static code." },
+      { question: "How do I convert a PDF link to a QR code?", answer: "Host the PDF first, paste its direct link and test access before printing." },
       {
         question: "Does Qraftt upload or host my PDF?",
         answer:
@@ -5122,6 +5132,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I link a QR code to Google Forms?", answer: "Copy the published respondent URL, paste it into the generator and test the form as a visitor." },
       {
         question: "Which Google Forms links are accepted?",
         answer:
@@ -5774,6 +5785,8 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      { question: "How do I create a QR code for music?", answer: "Paste a public direct MP3 or supported audio file link, then customize and download the code." },
+      { question: "Can I use the MP3 QR generator free of charge?", answer: "Yes, you can create a static code for a hosted audio link without signup." },
       {
         question: "Does Qraftt upload or stream the recording?",
         answer:
