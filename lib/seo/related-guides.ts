@@ -20,6 +20,7 @@ export const generatorRelatedGuides: Partial<
     { href: "/blog/do-qr-codes-expire", title: "Do QR codes expire?" },
   ],
   "url-qr-code-generator": [
+    { href: "/blog/qr-codes-for-product-packaging-and-manuals", title: "Use QR codes for product support and packaging" },
     { href: "/blog/how-to-create-a-qr-code", title: "How to create a QR code" },
     { href: "/blog/do-qr-codes-expire", title: "Do static QR codes expire?" },
     { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
@@ -40,6 +41,7 @@ export const generatorRelatedGuides: Partial<
     { href: "/blog/do-qr-codes-expire", title: "Why a QR code destination may stop working" },
   ],
   "pdf-qr-code-generator": [
+    { href: "/blog/qr-codes-for-product-packaging-and-manuals", title: "Product packaging QR codes and manuals" },
     { href: "/blog/how-to-create-a-qr-code-for-a-pdf", title: "How to make a QR code for a PDF" },
     { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code before printing" },
   ],
@@ -56,8 +58,20 @@ export const generatorRelatedGuides: Partial<
     { href: "/blog/how-to-test-a-qr-code", title: "How to test your WhatsApp QR code" },
   ],
   "google-forms-qr-code-generator": [
+    { href: "/blog/how-to-create-an-event-qr-code-for-invitations-and-rsvp", title: "Collect event registrations with a QR code" },
     { href: "/blog/how-to-create-a-qr-code-for-a-google-form", title: "How to make a Google Form QR code" },
     { href: "/blog/how-to-test-a-qr-code", title: "Test form access after scanning" },
+  ],
+  "event-qr-code-generator": [
+    { href: "/blog/how-to-create-an-event-qr-code-for-invitations-and-rsvp", title: "Event QR codes for invitations and RSVP" },
+    { href: "/blog/how-to-test-a-qr-code", title: "Test calendar QR codes before printing" },
+  ],
+  "calendar-qr-code-generator": [
+    { href: "/blog/how-to-create-an-event-qr-code-for-invitations-and-rsvp", title: "Create a calendar QR for an event invitation" },
+  ],
+  "rsvp-qr-code-generator": [
+    { href: "/blog/how-to-create-an-event-qr-code-for-invitations-and-rsvp", title: "Set up invitation RSVPs with QR codes" },
+    { href: "/blog/how-to-create-a-qr-code-for-a-google-form", title: "How to link a published response form" },
   ],
   "text-qr-code-generator": [
     { href: "/blog/how-to-create-a-qr-code", title: "How QR codes store text" },

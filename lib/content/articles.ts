@@ -1,3 +1,5 @@
+import { growthArticles } from "./growth-articles";
+
 export interface ContentLink {
   description: string;
   href: `/${string}`;
@@ -61,7 +63,9 @@ export type BlogArticleSlug =
   | "how-to-create-a-qr-code-menu-for-a-restaurant"
   | "how-to-create-a-qr-code-for-a-google-form"
   | "how-to-create-a-qr-code-for-a-pdf"
-  | "how-to-create-an-mp3-qr-code";
+  | "how-to-create-an-mp3-qr-code"
+  | "how-to-create-an-event-qr-code-for-invitations-and-rsvp"
+  | "qr-codes-for-product-packaging-and-manuals";
 
 export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
   "how-to-create-a-qr-code": {
@@ -2168,6 +2172,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       }
     ]
   },
+  ...growthArticles,
 };
 
 const relatedArticleSlugs: Record<
@@ -2259,6 +2264,18 @@ const relatedArticleSlugs: Record<
     "how-to-test-a-qr-code",
     "do-qr-codes-expire",
     "how-to-create-a-qr-code",
+  ],
+  "how-to-create-an-event-qr-code-for-invitations-and-rsvp": [
+    "how-to-create-a-qr-code-for-a-google-form",
+    "qr-code-size-guide",
+    "how-to-test-a-qr-code",
+    "do-qr-codes-expire",
+  ],
+  "qr-codes-for-product-packaging-and-manuals": [
+    "how-to-create-a-qr-code-for-a-pdf",
+    "qr-code-size-guide",
+    "how-to-test-a-qr-code",
+    "do-qr-codes-expire",
   ],
 };
 
