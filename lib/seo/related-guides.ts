@@ -53,7 +53,7 @@ export const generatorRelatedGuides: Partial<
   ],
   "menu-qr-code-generator": [
     { href: "/blog/how-to-create-a-qr-code-menu-for-a-restaurant", title: "How to make a restaurant menu QR code" },
-    { href: "/blog/qr-code-size-guide", title: "Choose a readable QR code print size" },
+    { href: "/blog/qr-code-size-guide", title: "Choose a QR code size for table cards" },
   ],
   "google-review-qr-code-generator": [
     { href: "/blog/how-to-create-a-google-review-qr-code", title: "How to make a Google Review QR code" },

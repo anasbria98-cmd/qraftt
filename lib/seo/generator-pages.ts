@@ -285,7 +285,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "How do I make a printable WiFi QR code?",
         answer:
-          "Enter the exact network name, security type, and password. Download SVG for a sign or table card, then test a printed copy with a phone that has never joined the network.",
+          "Enter the guest network name, security type, and password. Download SVG for the sign and label it “Scan to join guest WiFi.” Test the print where guests will use it and confirm the phone actually joins the guest network.",
       },
       {
         question: "Can someone scanning it see the password?",
@@ -3693,7 +3693,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Can the menu change after I print the QR code?",
         answer:
-          "Yes—the menu can change while its public URL stays the same. Updating content at that address keeps the printed static code useful.",
+          "Yes, as long as the menu stays at the same public URL. If your host gives each PDF upload a new link, put a permanent menu page on your site and update the PDF link on that page. Existing table cards keep opening the menu page.",
       },
       {
         question: "Can I link to a PDF menu?",
@@ -5197,7 +5197,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     faq: [
       {
         question: "How do I link a QR code to Google Forms?",
-        answer: "Copy the published respondent URL, paste it into the generator and test the form as a visitor.",
+        answer: "Copy the published respondent link and paste it into the generator. For a public form, scan the export while signed out. For a restricted form, test using an account from the intended audience. Confirm the form still accepts responses.",
       },
       {
         question: "Which Google Forms links are accepted?",
