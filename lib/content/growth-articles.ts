@@ -43,6 +43,7 @@ export const growthArticles = {
         "id": "quick-choice",
         "heading": "Choose what your guest needs to do",
         "paragraphs": [
+          "To make a QR code for wedding invitations or event registration, choose an existing public RSVP page for responses or a calendar event for saving the date.",
           "To make an event QR code, first choose the action after scanning. A calendar-event QR helps guests review and save the date. An RSVP QR sends guests to an existing response page. A registration QR opens an external signup form or ticketing page. These are different experiences: a calendar import does not collect attendance and a form does not automatically add a calendar entry.",
           "For wedding cards, a clearly labeled RSVP link is often more useful than an embedded calendar event. For an open community meeting, saving the date may be enough. A conference that takes bookings needs a real registration provider. Tell guests what happens with a label like “Scan to RSVP” or “Scan to save the date.”"
         ],
@@ -283,6 +284,7 @@ export const growthArticles = {
         "id": "product-action",
         "heading": "Start with the one action the buyer needs",
         "paragraphs": [
+          "To put a QR code on product packaging or an instruction manual, use a stable public product or document URL and test a printed proof before mass production.",
           "The best QR code on a product package solves a specific problem: find assembly instructions, read a safety guide, open the support page, or register a purchase. Decide which action belongs closest to the QR; don't make buyers guess what “Scan me” means.",
           "A public product page gives you flexibility to offer manuals, translations and updated instructions at one stable URL. A direct PDF link is useful for a document download. A published response form is suitable for warranty registration, but the form provider—not Qraftt—collects customer details."
         ],

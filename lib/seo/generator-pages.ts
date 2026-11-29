@@ -80,7 +80,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Yes—Qraftt is free to use without signup, a subscription, a watermark, or a scan limit. Create, customize, and download as many static QR codes as you need.",
       },
       {
-        question: "Can I add a logo to my QR code for free?",
+        question: "Can I create a custom QR code with a logo for free?",
         answer:
           "Yes—you can upload a logo locally, adjust its size, and remove or replace it without an account. Qraftt applies high error correction while a logo is present, but you should still test the final design before publishing.",
       },
@@ -110,9 +110,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "No—downloaded static QR codes encode their destination directly. They do not use a Qraftt redirect, and Qraftt does not receive or track scans of those codes.",
       },
       {
-        question: "Should I download PNG or SVG?",
+        question: "Should I download PNG or SVG for printing a QR code?",
         answer:
-          "Choose PNG for websites, documents, and everyday sharing. Choose SVG when you need artwork that stays sharp at any size, especially for professional printing.",
+          "Choose PNG for websites, documents, and everyday sharing. For print, an SVG keeps the QR pattern sharp at any size. If your printer requires PNG, export at a size appropriate for the final layout and avoid enlarging a small raster image. Always test a proof at the intended size.",
       },
       {
         question: "How do I keep a customized QR code easy to scan?",
@@ -236,7 +236,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Create a free QR code with no signup for 30 useful formats, including URLs, WiFi, WhatsApp, contacts, files, and social profiles. Add a logo, choose colors, frames, patterns, and error correction, then download a static PNG or SVG that encodes your content directly without a Qraftt redirect.",
     label: "QR Code Generator",
     metaDescription:
-      "Use Qraftt’s free QR code generator with no signup to create 30 static QR types, add a logo, customize the design, and download PNG or SVG.",
+      "Use a free QR code generator with no signup. Add a logo to 30 static QR types and download PNG or scalable SVG for print.",
     related: [
       "url-qr-code-generator",
       "wifi-qr-code-generator",
@@ -282,6 +282,11 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "wifi-qr-code-generator": {
     badge: "Fast guest WiFi access",
     faq: [
+      {
+        question: "How do I make a printable WiFi QR code?",
+        answer:
+          "Enter the exact network name, security type, and password. Download SVG for a sign or table card, then test a printed copy with a phone that has never joined the network.",
+      },
       {
         question: "Can someone scanning it see the password?",
         answer:
@@ -408,17 +413,17 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a WiFi QR code",
     introduction:
-      "Make a WiFi QR code for guests by entering your exact network name (SSID), security type, and password. On compatible iPhone and Android devices, scanning can offer to connect to the network without typing the password. Use a separate guest network when possible. The static QR code stores the connection details; Qraftt processes preview and export requests on its server.",
+      "Use this free WiFi QR code generator with no signup. Enter your exact guest network name (SSID), security type, and password. On compatible iPhone and Android devices, scanning can offer to connect to the network without typing the password. Use a separate guest network when possible. The static QR code stores the connection details; Qraftt processes preview and export requests on its server.",
     label: "WiFi QR Generator",
     metaDescription:
-      "Create a WiFi QR code for guests from your SSID and password. Compatible phones can scan to connect. WPA/WPA2, WEP, open and hidden networks. Free PNG or SVG.",
+      "Use a free WiFi QR code generator with no signup. Create a printable WiFi QR code for guests and download it as PNG or SVG.",
     related: [
       "qr-code-generator",
       "menu-qr-code-generator",
       "whatsapp-qr-code-generator",
       "text-qr-code-generator",
     ],
-    seoTitle: "Free WiFi QR Code Generator for Guest Access",
+    seoTitle: "Free WiFi QR Code Generator for Guest Networks",
     slug: "wifi-qr-code-generator",
     type: "wifi",
     topic: "wireless network access",
@@ -448,6 +453,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "whatsapp-qr-code-generator": {
     badge: "Open a chat in one scan",
     faq: [
+      {
+        question: "How do I make a QR code for WhatsApp?",
+        answer: "Enter the international phone number and optional message, then test the chat link.",
+      },
       {
         question: "Does scanning send the WhatsApp message automatically?",
         answer:
@@ -594,7 +603,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a WhatsApp QR code",
     introduction:
-      "Use this free WhatsApp QR code generator with no signup to let users start conversations on WhatsApp through a direct link and optional pre-filled message. Qraftt builds the wa.me destination locally and stores it directly in the static code, so the download works without a Qraftt redirect or scan tracking.",
+      "Use this free WhatsApp QR code generator with no signup to let users start conversations on WhatsApp through a direct link and optional pre-filled message. Qraftt builds the wa.me destination locally and stores it directly in the static code, so the download works without a Qraftt redirect or scan tracking. Make a WhatsApp chat QR code for a business card or customer support sign.",
     label: "WhatsApp QR Generator",
     metaDescription:
       "Use our free WhatsApp QR code generator with no signup to open a chat with an international number and pre-filled message, then download PNG or SVG.",
@@ -671,6 +680,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I create a vCard QR code?",
+        answer: "Enter the contact details, generate the code and test importing the contact.",
+      },
       {
         question: "What information can the vCard include?",
         answer:
@@ -854,10 +867,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a vCard QR code",
     introduction:
-      "Create a vCard QR code to share a contact from a business card, badge, résumé, or printed handout. Add a name, company, job title, phone, email, and website. Qraftt renders a static QR code without signup, redirects, or scan tracking; previews and exports are processed on its server.",
+      "Use this vCard QR code generator to share a saveable contact on a business card, badge, résumé, or handout. Add a name, company, job title, phone, email, and website. Qraftt renders a static QR code without signup, redirects, or scan tracking; previews and exports are processed on its server.",
     label: "vCard QR Generator",
     metaDescription:
-      "Create a free vCard QR code for business cards or contact sharing. Add your name, phone and email, then download PNG or SVG with no signup.",
+      "Use a free vCard QR code generator to put a saveable contact on a business card. Add your name, phone, and email, then download PNG or SVG.",
     related: [
       "whatsapp-qr-code-generator",
       "email-qr-code-generator",
@@ -931,6 +944,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I convert a website link to a QR code?",
+        answer: "Paste the public URL, customize the design and download the code.",
+      },
       {
         question: "How do I generate a QR code for a URL?",
         answer:
@@ -1062,7 +1079,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a URL QR code",
     introduction:
-      "Use this URL QR code generator to convert a website address or public link into a static code with no Qraftt tracking redirect. The destination is encoded directly in your browser, and the downloaded PNG or SVG remains independent of Qraftt.",
+      "Use this URL QR code generator to convert a website address or public link into a static code with no Qraftt tracking redirect. The destination is encoded directly in your browser, and the downloaded PNG or SVG remains independent of Qraftt. Turn a link into a QR code for a flyer, label, or website promotion.",
     label: "URL QR Generator",
     metaDescription:
       "Use our free URL QR code generator to turn any public HTTP or HTTPS link into a customizable static QR code, then download PNG or SVG.",
@@ -1140,6 +1157,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "Can I use a QR text generator offline after downloading?",
+        answer: "The downloaded symbol contains the plain text itself and compatible scanners can read it without internet access.",
+      },
       {
         question: "How do I convert text to a QR code?",
         answer:
@@ -1348,6 +1369,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     },
     faq: [
       {
+        question: "How do I create a QR code for an email address?",
+        answer: "Enter the recipient and optional subject and message to prepare an editable email draft.",
+      },
+      {
         question: "Does scanning send the email automatically?",
         answer:
           "No. Scanning opens a draft in the person’s available email app. They can review, edit, or cancel it before choosing to send.",
@@ -1488,7 +1513,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an email QR code",
     introduction:
-      "Use this email QR code generator to prepare an editable message with a recipient, optional subject, and optional body. Qraftt creates the standards-based mailto destination locally. A compatible email app may open the draft after scanning, but the user must choose whether to send it.",
+      "Use this email QR code generator to prepare an editable message with a recipient, optional subject, and optional body. Qraftt creates the standards-based mailto destination locally. A compatible email app may open the draft after scanning, but the user must choose whether to send it. Create an email address QR code for customer enquiries or feedback.",
     label: "Email QR Generator",
     metaDescription:
       "Use our free email QR code generator to prefill a recipient, subject, and message in a mailto draft, then customize and download PNG or SVG.",
@@ -1564,6 +1589,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "Can I create a QR code for texting?",
+        answer: "Enter the international phone number and optional message to open a draft on compatible phones.",
+      },
       {
         question: "Will scanning send the SMS immediately?",
         answer:
@@ -1700,7 +1729,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an SMS QR code",
     introduction:
-      "Use this SMS QR code generator to prepare a text message with an international phone number and optional prefilled text. On supported devices, scanning opens an editable draft in the messaging app. Qraftt builds the static sms URI locally without sending, delivering, or tracking the message.",
+      "Use this SMS QR code generator to prepare a text message with an international phone number and optional prefilled text. On supported devices, scanning opens an editable draft in the messaging app. Qraftt builds the static sms URI locally without sending, delivering, or tracking the message. Make a QR code for texting a support number or requesting information.",
     label: "SMS QR Generator",
     metaDescription:
       "Use our free SMS QR code generator to prepare a phone number and editable text-message draft. Customize, test, and download PNG or SVG.",
@@ -1917,7 +1946,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a QR code for a phone number",
     introduction:
-      "Create a QR code for phone number calls without making people type each digit. Qraftt encodes a validated international number as a static tel destination. A compatible phone can open it in the dialer, while the person scanning decides whether to place the call.",
+      "Create a QR code for phone number calls without making people type each digit. Qraftt encodes a validated international number as a static tel destination. A compatible phone can open it in the dialer, while the person scanning decides whether to place the call. Make a call QR code for a reception desk or service contact card.",
     label: "Phone QR Generator",
     metaDescription:
       "Use our free phone QR code generator to create a QR code for a phone number, open it in a compatible dialer, and download PNG or SVG.",
@@ -1993,6 +2022,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I make a QR code for a location?",
+        answer: "Enter latitude and longitude and test the resulting geo link.",
+      },
       {
         question: "What information does a location QR code contain?",
         answer:
@@ -2134,7 +2167,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a location QR code",
     introduction:
-      "Use this location QR code generator to share exact latitude and longitude for a venue, entrance, meeting point, delivery location, or travel destination. Qraftt validates the coordinates and creates a standard static geo URI locally without relying on one map provider or tracking anyone’s location.",
+      "Use this location QR code generator to make a QR code for a location such as a venue entrance or meeting point using its latitude and longitude. Qraftt validates the coordinates and creates a standard static geo URI locally without relying on one map provider or tracking anyone’s location.",
     label: "Location QR Generator",
     metaDescription:
       "Use our free location QR code generator to share exact latitude and longitude in a standard geo URI. Customize, test, and download PNG or SVG.",
@@ -2209,6 +2242,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I make a QR code for my Instagram profile?",
+        answer: "Enter your username or official profile URL and test the resulting link.",
+      },
       {
         question: "Should I enter an Instagram username or full URL?",
         answer:
@@ -2325,7 +2362,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an Instagram QR code",
     introduction:
-      "Create a static Instagram QR code from a username or official profile URL. Qraftt checks the direct instagram.com address and renders a static QR code for it. You can then connect printed material to your account.",
+      "Create a static Instagram QR code from a username or official profile URL. Qraftt checks the direct instagram.com address and renders a static QR code for it. You can then connect printed material to your account. Make a QR code for your Instagram account to display on a shop sign or business card.",
     label: "Instagram QR Generator",
     metaDescription:
       "Use our free Instagram QR code generator to link a username or public profile, customize the design, and download PNG or SVG.",
@@ -2393,6 +2430,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "Can I use a Facebook account QR code generator for a business page?",
+        answer: "Yes, enter the official public Facebook page URL.",
+      },
       {
         question: "Can I use a Facebook username or page URL?",
         answer:
@@ -2509,7 +2550,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Facebook QR code",
     introduction:
-      "Use this Facebook QR code generator for a public profile, business page, group, event, or post. Enter a username or official URL. Qraftt checks the direct destination and renders a static QR code without redirects or tracking parameters.",
+      "Use this Facebook QR code generator for a public profile, business page, group, event, or post. Enter a username or official URL. Qraftt checks the direct destination and renders a static QR code without redirects or tracking parameters. Create a QR code for your Facebook business page and test the public destination.",
     label: "Facebook QR Generator",
     metaDescription:
       "Use our free Facebook QR code generator to link a public profile, page, group, event, or post, then customize and download PNG or SVG.",
@@ -2575,6 +2616,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I make a QR code for a YouTube video?",
+        answer: "Paste the public video URL and download the static QR code.",
+      },
       {
         question: "Which YouTube links can I use?",
         answer:
@@ -2706,7 +2751,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a YouTube QR code",
     introduction:
-      "Use this YouTube QR code generator to share a public video, channel, playlist, Short, or live-stream link without making people type a long URL. Qraftt accepts official YouTube destinations and renders a static QR code with no video upload, Qraftt redirect, or scan tracking.",
+      "Use this YouTube QR code generator to share a public video, channel, playlist, Short, or live-stream link without making people type a long URL. Qraftt accepts official YouTube destinations and renders a static QR code with no video upload, Qraftt redirect, or scan tracking. Turn a YouTube video link into a QR code for a printed tutorial or classroom handout.",
     label: "YouTube QR Generator",
     metaDescription:
       "Create a free YouTube video QR code for a video, Short, playlist, channel, or live stream. Paste the link, customize, and download PNG or SVG.",
@@ -2908,7 +2953,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a TikTok QR code",
     introduction:
-      "Use this TikTok QR code generator to share a public profile or official video link without asking people to type a username or long URL. Qraftt checks the TikTok destination and renders a static QR code with no account integration, redirect, or scan tracking.",
+      "Use this TikTok QR code generator to share a public profile or official video link without asking people to type a username or long URL. Qraftt checks the TikTok destination and renders a static QR code with no account integration, redirect, or scan tracking. Create a QR code for your TikTok profile to share on printed promotional material.",
     label: "TikTok QR Generator",
     metaDescription:
       "Use our free TikTok QR code generator for a username, public profile, or video link. Customize, test, and download the QR code as PNG or SVG.",
@@ -3110,7 +3155,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a LinkedIn QR code",
     introduction:
-      "Use this LinkedIn QR code generator for a profile, company page, post, or another official LinkedIn URL. Qraftt validates the domain and renders a static QR code for the complete destination without account access, scan tracking, or a Qraftt redirect.",
+      "Use this LinkedIn QR code generator for a profile, company page, post, or another official LinkedIn URL. Qraftt validates the domain and renders a static QR code for the complete destination without account access, scan tracking, or a Qraftt redirect. Make a LinkedIn profile QR code for a résumé or networking card.",
     label: "LinkedIn QR Generator",
     metaDescription:
       "Use our free LinkedIn QR code generator to link a public profile, company page, or post, then customize and download PNG or SVG.",
@@ -3322,7 +3367,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Telegram QR code",
     introduction:
-      "Use this Telegram QR code generator to share a public profile, bot, group, channel, or official invitation link. Qraftt turns a username into a direct t.me address or accepts an official Telegram URL, then renders a static QR code with no redirect or scan tracking.",
+      "Use this Telegram QR code generator to share a public profile, bot, group, channel, or official invitation link. Qraftt turns a username into a direct t.me address or accepts an official Telegram URL, then renders a static QR code with no redirect or scan tracking. Create a QR code for a Telegram channel or group and verify the invitation remains valid.",
     label: "Telegram QR Generator",
     metaDescription:
       "Use our free Telegram QR code generator for a profile, group, channel, bot, or official invite link. Customize, test, and download PNG or SVG.",
@@ -3371,6 +3416,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "google-review-qr-code-generator": {
     badge: "Direct Google review destination",
     faq: [
+      {
+        question: "How do I get a QR code for Google reviews?",
+        answer: "Copy your business review request link and generate a static code.",
+      },
       {
         question: "Where do I get my Google review link?",
         answer:
@@ -3554,7 +3603,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Google Review QR code",
     introduction:
-      "Use this free Google Review QR code generator with no signup to send customers to the review flow for the correct Google Business Profile. Qraftt validates the official Google destination and renders it as a static QR code, so scans open Google directly without exposing review activity to Qraftt or relying on a Qraftt redirect.",
+      "Use this free Google Review QR code generator with no signup to send customers to the review flow for the correct Google Business Profile. Qraftt validates the official Google destination and renders it as a static QR code, so scans open Google directly without exposing review activity to Qraftt or relying on a Qraftt redirect. Make a QR code for Google reviews to place on a receipt or customer feedback card.",
     label: "Google Review QR Generator",
     metaDescription:
       "Create a free Google Review QR code from your Google Business Profile review link. Customize it for cards, receipts, or signs. Download PNG or SVG.",
@@ -3632,6 +3681,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I create a QR code for a menu?",
+        answer: "Publish the menu online, paste its public link and test the downloaded code.",
+      },
       {
         question: "Does Qraftt host my restaurant menu?",
         answer:
@@ -3847,6 +3900,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     },
     faq: [
       {
+        question: "How do I create a QR code for a Spotify playlist?",
+        answer: "Copy the official playlist link and paste it into the generator.",
+      },
+      {
         question: "How do I generate a QR code for a Spotify playlist?",
         answer:
           "Copy the playlist's public open.spotify.com share URL, paste it into Qraftt, customize the design, and download PNG or SVG. Test the export with the Spotify app and a browser before sharing it.",
@@ -3977,7 +4034,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Spotify QR code",
     introduction:
-      "Use this Spotify QR code generator for a track, album, playlist, artist, podcast show, or episode. Qraftt validates the open.spotify.com destination and renders a static QR code for it, so scans go directly to Spotify without a Qraftt redirect or account integration.",
+      "Use this Spotify QR code generator for a track, album, playlist, artist, podcast show, or episode. Qraftt validates the open.spotify.com destination and renders a static QR code for it, so scans go directly to Spotify without a Qraftt redirect or account integration. Turn a Spotify playlist link into a QR code for a printed card.",
     label: "Spotify QR Generator",
     metaDescription:
       "Use our free Spotify QR code generator for a track, album, playlist, artist, show, or episode, then customize and download PNG or SVG.",
@@ -4189,7 +4246,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a PayPal QR code",
     introduction:
-      "Use this PayPal QR code generator to share an official PayPal.Me profile, payment, checkout, donation, or hosted-button link. Scanning opens that PayPal destination for review. Qraftt renders a static QR code for the payment link and never processes payments, verifies transactions, receives funds, or handles account credentials.",
+      "Use this PayPal QR code generator to share an official PayPal.Me profile, payment, checkout, donation, or hosted-button link. Scanning opens that PayPal destination for review. Qraftt renders a static QR code for the payment link and never processes payments, verifies transactions, receives funds, or handles account credentials. Make a QR code for a PayPal payment link and verify the recipient before sharing.",
     label: "PayPal QR Generator",
     metaDescription:
       "Use our free PayPal QR code generator for an official payment, PayPal.Me, checkout, or donation link. Customize, test, and download PNG or SVG.",
@@ -4265,6 +4322,14 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "Is there a free QR code generator for PDF files?",
+        answer: "Yes, paste a direct public PDF URL to generate a static code.",
+      },
+      {
+        question: "How do I convert a PDF link to a QR code?",
+        answer: "Host the PDF first, paste its direct link and test access before printing.",
+      },
       {
         question: "Does Qraftt upload or host my PDF?",
         answer:
@@ -4401,7 +4466,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a PDF QR code",
     introduction:
-      "Generate a QR code for a public PDF document, such as a brochure, restaurant menu, guide, résumé, or catalog. First host the PDF at a direct public URL ending in .pdf, then paste that link to create and test a static code. Qraftt does not upload, copy, host, or serve the PDF file itself.",
+      "Generate a QR code for a public PDF document, such as a brochure, restaurant menu, guide, résumé, or catalog. First host the PDF at a direct public URL ending in .pdf, then paste that link to create and test a static code. Qraftt does not upload, copy, host, or serve the PDF file itself. For printed manuals, use a public URL you can keep active across updates.",
     label: "PDF QR Generator",
     metaDescription:
       "Create a free PDF QR code from a public document link. No PDF upload to Qraftt: paste the direct .pdf URL, test the scan, and download PNG or SVG.",
@@ -4593,7 +4658,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a QR code for an event",
     introduction:
-      "Use this event QR code generator to encode an event name, local date and time, venue, and optional notes as a standard iCalendar event. Guests can scan the static code and, on compatible devices, review the details before adding them to a calendar. No signup, hosted event page, or registration system is involved.",
+      "Use this event QR code generator to encode an event name, local date and time, venue, and optional notes as a standard iCalendar event. Guests can scan the static code and, on compatible devices, review the details before adding them to a calendar. No signup, hosted event page, or registration system is involved. Make a calendar event QR code for an invitation; use a separate public registration link if guests need to RSVP.",
     label: "Event QR Generator",
     metaDescription:
       "Use our free event QR code generator to encode a name, date, time, venue, and notes for calendar import, then customize and download PNG or SVG.",
@@ -4671,6 +4736,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "Can I create a QR code for a calendar event?",
+        answer: "Enter the event details and test calendar import on a compatible device.",
+      },
       {
         question: "What does a calendar QR code contain?",
         answer:
@@ -4802,7 +4871,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a calendar QR code",
     introduction:
-      "Use this calendar QR code generator to encode one standards-compatible iCalendar event for import. Its title, local start and end time, optional location, and optional description are stored directly in your browser without hosting a page or connecting to a calendar account.",
+      "Use this calendar QR code generator to encode one standards-compatible iCalendar event for import. Its title, local start and end time, optional location, and optional description are stored directly in your browser without hosting a page or connecting to a calendar account. Create a QR code for a calendar event and test the imported date and time.",
     label: "Calendar QR Generator",
     metaDescription:
       "Use our free Calendar QR code generator to encode an iCalendar event with dates, times, location, and notes, then download PNG or SVG.",
@@ -4875,6 +4944,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I make a QR code for wedding RSVP?",
+        answer: "Paste the public response page link and test it before printing invitations.",
+      },
       {
         question: "Does Qraftt collect or store RSVP responses?",
         answer:
@@ -5034,7 +5107,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an RSVP QR code",
     introduction:
-      "Use this free QR code generator for RSVP cards to connect guests with a public response form, wedding website, or event registration page. Qraftt creates the static code in your browser with no signup, hosted redirect, or scan tracking. Guests scan it with a phone camera, open your chosen page, and submit their response there.",
+      "Use this free QR code generator for RSVP cards to connect guests with a public response form, wedding website, or event registration page. Qraftt creates the static code in your browser with no signup, hosted redirect, or scan tracking. Guests scan it with a phone camera, open your chosen page, and submit their response there. Make a wedding RSVP QR code for an invitation using your existing response form.",
     label: "RSVP QR Generator",
     metaDescription:
       "Use our free QR code generator for RSVP to link wedding invitations and event cards to a public response form, then download PNG or SVG.",
@@ -5122,6 +5195,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I link a QR code to Google Forms?",
+        answer: "Copy the published respondent URL, paste it into the generator and test the form as a visitor.",
+      },
       {
         question: "Which Google Forms links are accepted?",
         answer:
@@ -5263,7 +5340,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Google Forms QR code",
     introduction:
-      "Use this Google Forms QR code generator to turn an official respondent link into a customizable static code. It works for surveys, registrations, feedback forms, questionnaires, sign-ups, and classroom activities. Qraftt validates the destination and renders a static QR code without creating, hosting, or managing the form.",
+      "Use this Google Forms QR code generator to turn an official respondent link into a customizable static code. It works for surveys, registrations, feedback forms, questionnaires, sign-ups, and classroom activities. Qraftt validates the destination and renders a static QR code without creating, hosting, or managing the form. Create a QR code for a Google Form and test the respondent link without signing into the owner account.",
     label: "Google Forms QR Generator",
     metaDescription:
       "Create a free Google Forms QR code for a survey, RSVP, registration, or feedback form. Use a public respondent link and download PNG or SVG.",
@@ -5340,6 +5417,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I create a QR code for a Google Doc?",
+        answer: "Paste the document sharing URL and confirm visitors have permission.",
+      },
       {
         question: "How do I generate a QR code for a Google Doc?",
         answer:
@@ -5481,7 +5562,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Google Docs QR code",
     introduction:
-      "Use this Google Docs QR code generator to share a supported document URL from print or digital material. Qraftt validates the docs.google.com destination and renders a static QR code without copying, uploading, hosting, or editing the document.",
+      "Use this Google Docs QR code generator to share a supported document URL from print or digital material. Qraftt validates the docs.google.com destination and renders a static QR code without copying, uploading, hosting, or editing the document. Turn a Google Docs link into a QR code and check its sharing permissions.",
     label: "Google Docs QR Generator",
     metaDescription:
       "Use our free Google Docs QR code generator to share an official document link, customize the design, and download PNG or SVG.",
@@ -5698,7 +5779,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an image QR code",
     introduction:
-      "Use this image QR code generator to share a photo or picture that already has a public direct URL. It works as a photo QR code generator for any supported direct photo link. Qraftt accepts links ending in PNG, JPG, JPEG, WebP, GIF, or AVIF and renders a static QR code for the address. It does not upload, host, store, or edit the destination image.",
+      "Use this image QR code generator to turn a public picture link into a QR code. It works as a photo QR code generator for any supported direct photo link. Qraftt accepts links ending in PNG, JPG, JPEG, WebP, GIF, or AVIF and renders a static QR code for the address. It does not upload, host, store, or edit the destination image.",
     label: "Image QR Generator",
     metaDescription:
       "Use our free image QR code generator and photo QR code generator to link a public PNG, JPG, WebP, GIF, or AVIF, then download PNG or SVG.",
@@ -5774,6 +5855,14 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I create a QR code for music?",
+        answer: "Paste a public direct MP3 or supported audio file link, then customize and download the code.",
+      },
+      {
+        question: "Can I make a free QR code for an MP3 file?",
+        answer: "Yes, you can create a static code for a hosted audio link without signup.",
+      },
       {
         question: "Does Qraftt upload or stream the recording?",
         answer:
@@ -5911,7 +6000,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Turn an MP3 audio link into a QR code for listeners. Host the recording at a direct public URL first, then create, customize, and test a free static QR code. WAV, OGG, M4A, AAC, FLAC, and WebM links also work; Qraftt does not upload, host, or stream audio files.",
     label: "Audio QR Generator",
     metaDescription:
-      "Create a free MP3 QR code from a public audio URL. Supports WAV, OGG, M4A, AAC, FLAC and WebM links. Customize and download PNG or SVG.",
+      "Create a QR code for music, a podcast, or a voice recording. Paste a public MP3 or other supported audio link and download a free PNG or SVG.",
     related: [
       "spotify-qr-code-generator",
       "image-qr-code-generator",
@@ -6121,7 +6210,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a QR code for a spreadsheet",
     introduction:
-      "Use this spreadsheet QR code generator for a public Excel, CSV, ODS, or Google Sheets destination. Qraftt validates the URL and renders a static QR code without fetching, reading, hosting, or editing the file.",
+      "Make a QR code for an Excel file, CSV, ODS, or Google Sheets link with this spreadsheet QR code generator. Qraftt validates the URL and renders a static QR code without fetching, reading, hosting, or editing the file.",
     label: "Spreadsheet QR Generator",
     metaDescription:
       "Use our free Spreadsheet QR code generator for a public Excel, CSV, ODS, or Google Sheets URL, then customize and download PNG or SVG.",
@@ -6328,7 +6417,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Discord QR code",
     introduction:
-      "Use this Discord QR code generator for a supported invite, server, or channel URL. Qraftt validates the direct destination and renders a static QR code without a Qraftt redirect, account integration, membership approval, or scan tracking.",
+      "Use this Discord QR code generator for a supported invite, server, or channel URL. Qraftt validates the direct destination and renders a static QR code without a Qraftt redirect, account integration, membership approval, or scan tracking. Make a QR code for a Discord invite and check whether the invitation expires.",
     label: "Discord QR Generator",
     metaDescription:
       "Use our free Discord QR code generator for an official invite, server, or channel URL, then customize the design and download PNG or SVG.",
@@ -6540,7 +6629,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an Amazon QR code",
     introduction:
-      "Use this Amazon QR code generator for a public product, wish list, registry, storefront, or other supported page on an official regional domain. Qraftt validates the direct URL and renders a static QR code; it does not sell products, process purchases, or use an Amazon API.",
+      "Use this Amazon QR code generator for a public product, wish list, registry, storefront, or other supported page on an official regional domain. Qraftt validates the direct URL and renders a static QR code; it does not sell products, process purchases, or use an Amazon API. Create a QR code for an Amazon product link to share on printed material.",
     label: "Amazon QR Generator",
     metaDescription:
       "Use our free Amazon QR code generator for an official product, storefront, or amzn.to link, then customize and download PNG or SVG.",
@@ -6737,7 +6826,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Snapchat QR code",
     introduction:
-      "Use this Snapchat QR code generator to turn an official profile, Lens, Spotlight, or supported shared destination URL into a customizable code. The link is validated and rendered as a static QR code, with no account connection or signup.",
+      "Use this Snapchat QR code generator to turn an official profile, Lens, Spotlight, or supported shared destination URL into a customizable code. The link is validated and rendered as a static QR code, with no account connection or signup. Make a Snapchat profile QR code and test the destination before sharing.",
     label: "Snapchat QR Generator",
     metaDescription:
       "Use our free Snapchat QR code generator for an official profile, Lens, Spotlight, or shared link. Customize, test, and download PNG or SVG.",
@@ -6803,6 +6892,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I create a QR code for an app download?",
+        answer: "Paste the official Apple App Store or Google Play listing URL.",
+      },
       {
         question: "Which app store links are accepted?",
         answer:
@@ -6939,7 +7032,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an App Store or Google Play QR code",
     introduction:
-      "Use this App Store QR code generator to turn one official Apple App Store or Google Play listing into a customizable static code. The selected destination is validated and encoded directly in your browser without an account, redirect, automatic device routing, or app-install service.",
+      "Use this App Store QR code generator to turn one official Apple App Store or Google Play listing into a customizable static code. The selected destination is validated and encoded directly in your browser without an account, redirect, automatic device routing, or app-install service. Create a QR code for an app download page; use the appropriate store link for your audience.",
     label: "App Store QR Generator",
     metaDescription:
       "Use our free App Store QR code generator for an official Apple or Google Play listing, then customize and download PNG or SVG.",

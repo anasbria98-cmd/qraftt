@@ -217,6 +217,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "What a WiFi QR code contains",
         id: "what-it-contains",
         paragraphs: [
+          "For a printable guest WiFi QR code, use the exact SSID and password, then test joining from a phone that has not saved the network.",
           "A WiFi QR code is not a remote login service. It contains a structured text payload with the network name, security type, password when one is required, and an optional hidden-network flag. Compatible phones recognize that structure and offer to join the network after the person scans it.",
           "The convenience comes with an important consequence: the credentials are inside the code. Anyone who can scan, photograph, or decode a displayed WiFi QR code may be able to read the password. Use a guest network rather than exposing a private staff or infrastructure network.",
         ],
@@ -282,7 +283,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a WiFi QR Code",
-    updatedAt: "2026-09-02",
+    updatedAt: "2026-11-29",
   },
   "do-qr-codes-expire": {
     description:
@@ -319,6 +320,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "The short answer",
         id: "short-answer",
         paragraphs: [
+          "An expired QR code may actually point to an expired link or invitation; decode the symbol and check the destination separately.",
           "A standards-compliant static QR code does not contain a timer, renewal date, or account status. Its black-and-light pattern represents data. If that pattern remains readable, scanners can continue decoding the same data years later.",
           "What happens after decoding is a separate question. A URL can lead to an expired domain, deleted page, private file, or discontinued service. A managed or dynamic QR provider can disable its redirect. Printed material can fade or become damaged. People often describe all of those failures as an expired QR code, even though the underlying causes differ.",
         ],
@@ -389,7 +391,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "Do QR Codes Expire?",
-    updatedAt: "2026-09-02",
+    updatedAt: "2026-11-29",
   },
   "static-vs-dynamic-qr-codes": {
     description:
@@ -426,6 +428,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "The difference is the destination architecture",
         id: "core-difference",
         paragraphs: [
+          "The main difference between static and dynamic QR codes is whether the encoded destination is fixed or can be changed through a redirect service.",
           "Static and dynamic QR codes use the same QR symbol standard. The useful distinction is what data the symbol stores and whether an intermediary controls the route after a scan.",
           "A static URL code stores the final address, such as yoursite.com/menu. A dynamic product generally stores a short link owned or managed by a QR platform. That platform receives the visit, may record scan information, and redirects the visitor to a destination configured in an account.",
         ],
@@ -510,7 +513,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "Static vs Dynamic QR Codes",
-    updatedAt: "2026-09-02",
+    updatedAt: "2026-11-29",
   },
   "qr-code-size-guide": {
     description:
@@ -547,6 +550,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Size is really about module clarity",
         id: "module-clarity",
         paragraphs: [
+          "The best QR code size for printing depends on symbol density, viewing distance and print quality; test the actual business card, sticker or packaging proof.",
           "A QR code is a grid of square modules. The symbol version determines how many modules appear on each side: Version 1 begins at 21 by 21, and larger versions add modules as the payload or error-correction requirement grows. Two QR codes printed at the same overall width can therefore have very different module sizes.",
           "Scanners need to distinguish individual modules. Long content, higher error correction, small physical dimensions, low-resolution output, ink spread, and poor focus all reduce the margin for error. That is why a universal minimum width is misleading without knowing the payload and production method.",
         ],
@@ -635,7 +639,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "QR Code Size Guide",
-    updatedAt: "2026-09-02",
+    updatedAt: "2026-11-29",
   },
   "how-to-add-a-logo-to-a-qr-code": {
     description:
@@ -672,6 +676,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Start with a working code",
         id: "start-with-working-code",
         paragraphs: [
+          "When using a free QR code generator with a logo, keep the center image modest and verify the exported design before printing.",
           "Generate and test the QR code before adding any artwork. Confirm that its content is correct, that a URL is public and mobile friendly, and that the unstyled preview decodes quickly. This gives you a reliable baseline: if scanning becomes slower after customization, you know the design—not the payload—is responsible.",
           "A logo does not become part of the encoded destination. It is a visual layer placed over the center of the symbol. The data still lives in the surrounding modules, which means the logo must be treated as intentional damage that error correction may be able to recover from, not as a feature that scanners automatically ignore.",
         ],
@@ -743,7 +748,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Add a Logo to a QR Code Safely",
-    updatedAt: "2026-09-02",
+    updatedAt: "2026-11-29",
   },
   "qr-code-error-correction-guide": {
     description:
@@ -780,6 +785,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "What error correction does",
         id: "what-error-correction-does",
         paragraphs: [
+          "Choose the QR code error correction level according to symbol density, logo placement and the conditions in which people will scan it.",
           "QR Codes include redundant data that can allow a scanner to reconstruct information when part of the symbol is dirty, scratched, faded, or obscured. This protection is built into the encoded symbol. It does not repair the printed material, and it cannot compensate for every kind of design or production problem.",
           "The four standard levels are L, M, Q, and H. DENSO WAVE describes approximate restoration capabilities of 7%, 15%, 25%, and 30% respectively. Those figures refer to codeword recovery and should not be interpreted as a safe instruction to cover that percentage of the visible QR area with a logo or illustration.",
         ],
@@ -847,7 +853,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "QR Code Error Correction: L, M, Q, and H Explained",
-    updatedAt: "2026-09-02",
+    updatedAt: "2026-11-29",
   },
   "how-to-test-a-qr-code": {
     description:
@@ -884,6 +890,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Verify the payload before styling",
         id: "verify-payload",
         paragraphs: [
+          "To test a QR code online or on a phone, verify both the decoded content and the action it opens; a successful decode alone does not prove the destination works.",
           "Start with the plain generated code and scan it using a camera or reader that lets you inspect the decoded value. Confirm every character, especially domain names, phone country codes, WiFi network names, email recipients, dates, and geographic coordinates. Validation can catch malformed input, but it cannot know whether a public destination is the one you intended.",
           "For a URL, open the complete path and let every redirect finish. Test while signed out or in a private browser window so your own account does not hide a permission problem. For structured actions such as SMS, phone, email, calendar, and vCard, check the prepared fields before approving the action on the device.",
         ],
@@ -949,7 +956,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Test a QR Code Before Printing",
-    updatedAt: "2026-09-02",
+    updatedAt: "2026-11-29",
   },
   "qr-code-color-contrast-guide": {
     description:
@@ -986,6 +993,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Preserve a dark-on-light relationship",
         id: "dark-on-light",
         paragraphs: [
+          "The best QR code colors for scanning preserve strong contrast between foreground modules and the background, even under poor lighting.",
           "A scanner must distinguish data modules from the spaces around them. The most dependable arrangement is a dark foreground on a light, plain background. Color is acceptable when that luminance relationship remains obvious, but two hues that look different to a person may still have similar brightness and produce weak machine-readable contrast.",
           "Avoid reversing the code to light modules on a dark field unless extensive testing proves the exact implementation works across the target devices. Some readers handle inversion, but broad public compatibility is stronger when the code follows the expected dark-on-light pattern.",
         ],
@@ -1050,7 +1058,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "QR Code Color and Contrast Guide",
-    updatedAt: "2026-09-02",
+    updatedAt: "2026-11-29",
   },
   "how-to-create-a-google-review-qr-code": {
     description:
@@ -1087,6 +1095,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Use the official review-request destination",
         id: "official-review-link",
         paragraphs: [
+          "To make a QR code for Google business reviews, copy the review request link for the correct business location and test it as a customer.",
           "A direct review-request link is different from a normal Google Maps listing link. The review-request destination is intended to open the rating and review flow for the selected Business Profile, while a general Maps link may open the listing first and require the customer to find the review action.",
           "Retrieve the link from the Business Profile you manage or use an official review link already provided for that location. Qraftt accepts supported Google review and Maps URL formats and encodes the destination directly. It does not create, manage, or verify the Business Profile itself.",
         ],
@@ -1152,7 +1161,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a Google Review QR Code",
-    updatedAt: "2026-09-02",
+    updatedAt: "2026-11-29",
   },
   "how-to-create-a-whatsapp-qr-code-for-free": {
     description:
@@ -1507,6 +1516,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Give guests a direct route to your current menu",
         id: "direct-answer",
         paragraphs: [
+          "To make a QR code for a restaurant menu, publish the menu at a stable public address before creating the code for table cards.",
           "To create a QR code menu for a restaurant, publish the menu at a public mobile-friendly URL or PDF address, paste that destination into a menu QR generator, verify the live preview, customize the design, and download PNG or SVG. Place the finished code where guests can scan it comfortably and test the complete journey on real phones before printing in quantity.",
           "Qraftt creates the static restaurant menu QR code locally in your browser without signup. The downloaded symbol stores your menu URL directly and does not rely on a Qraftt redirect. Guests still need internet access to load the external menu, and the destination must remain public, available, and readable on their device.",
         ],
@@ -1652,7 +1662,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a QR Code Menu for a Restaurant",
-    updatedAt: "2026-09-03",
+    updatedAt: "2026-11-29",
   },
   "how-to-create-a-qr-code-for-a-google-form": {
     description:
@@ -1692,6 +1702,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Connect scanners to the responder form",
         id: "direct-answer",
         paragraphs: [
+          "To link a QR code to a Google Form, use the published respondent link rather than the editor address and test access as a visitor.",
           "To create a QR code for a Google Form, publish the form, copy its responder link rather than its editor link, paste that URL into a Google Forms QR generator, scan the preview while signed out, and download PNG or SVG. The finished code should open the page where your intended audience can answer the form—not the private workspace used to build it.",
           "Qraftt validates supported forms.gle and public Google Forms destinations and generates the static code locally without signup. The downloaded QR stores the Google URL directly and does not depend on a Qraftt redirect. Respondents need internet access, and Google’s publishing, access, login, and response settings still determine who can open and submit the form.",
         ],
@@ -1828,7 +1839,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a QR Code for a Google Form",
-    updatedAt: "2026-09-03",
+    updatedAt: "2026-11-29",
   },
   "how-to-create-a-qr-code-for-a-pdf": {
     description:
