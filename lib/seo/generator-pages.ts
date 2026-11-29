@@ -408,17 +408,17 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a WiFi QR code",
     introduction:
-      "Create a WiFi QR code with no signup by entering your network name (SSID), security type, and password. Compatible phones can scan the code to join the network. The static QR code stores the connection details directly; Qraftt processes preview and export requests on its server.",
+      "Make a WiFi QR code for guests by entering your exact network name (SSID), security type, and password. On compatible iPhone and Android devices, scanning can offer to connect to the network without typing the password. Use a separate guest network when possible. The static QR code stores the connection details; Qraftt processes preview and export requests on its server.",
     label: "WiFi QR Generator",
     metaDescription:
-      "Create a WiFi QR code from your SSID and password for guest access. Supports WPA/WPA2, WEP, open and hidden networks. Download PNG or SVG free.",
+      "Create a WiFi QR code for guests from your SSID and password. Compatible phones can scan to connect. WPA/WPA2, WEP, open and hidden networks. Free PNG or SVG.",
     related: [
       "qr-code-generator",
       "menu-qr-code-generator",
       "whatsapp-qr-code-generator",
       "text-qr-code-generator",
     ],
-    seoTitle: "Free WiFi QR Code Generator — Create WiFi QR Codes",
+    seoTitle: "Free WiFi QR Code Generator for Guest Access",
     slug: "wifi-qr-code-generator",
     type: "wifi",
     topic: "wireless network access",
@@ -4401,10 +4401,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a PDF QR code",
     introduction:
-      "Create a PDF QR code for a brochure, menu, guide, résumé, catalog, or other public document. Paste a direct public URL ending in .pdf. Qraftt generates a static code for that link without uploading, copying, hosting, or serving the PDF file itself.",
+      "Generate a QR code for a public PDF document, such as a brochure, restaurant menu, guide, résumé, or catalog. First host the PDF at a direct public URL ending in .pdf, then paste that link to create and test a static code. Qraftt does not upload, copy, host, or serve the PDF file itself.",
     label: "PDF QR Generator",
     metaDescription:
-      "Use our free PDF QR code generator to link a public document without uploading it to Qraftt. Customize, test, and download the QR code as PNG or SVG.",
+      "Create a free PDF QR code from a public document link. No PDF upload to Qraftt: paste the direct .pdf URL, test the scan, and download PNG or SVG.",
     related: [
       "menu-qr-code-generator",
       "url-qr-code-generator",
@@ -5908,7 +5908,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an MP3 QR code",
     introduction:
-      "Create a free MP3 QR code from a public audio file URL. You can also link WAV, OGG, M4A, AAC, FLAC, and WebM audio. Qraftt generates a static code for the link without uploading, hosting, or streaming the audio file.",
+      "Turn an MP3 audio link into a QR code for listeners. Host the recording at a direct public URL first, then create, customize, and test a free static QR code. WAV, OGG, M4A, AAC, FLAC, and WebM links also work; Qraftt does not upload, host, or stream audio files.",
     label: "Audio QR Generator",
     metaDescription:
       "Create a free MP3 QR code from a public audio URL. Supports WAV, OGG, M4A, AAC, FLAC and WebM links. Customize and download PNG or SVG.",
