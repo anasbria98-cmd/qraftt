@@ -19,9 +19,9 @@ export const generatorPageContentUpdatedAt = {
   "email-qr-code-generator": "2026-09-10",
   "event-qr-code-generator": "2026-09-09",
   "facebook-qr-code-generator": "2026-09-09",
-  "google-review-qr-code-generator": "2026-09-09",
+  "google-review-qr-code-generator": "2026-11-29",
   "google-docs-qr-code-generator": "2026-09-10",
-  "google-forms-qr-code-generator": "2026-09-10",
+  "google-forms-qr-code-generator": "2026-11-29",
   "image-qr-code-generator": "2026-09-10",
   "instagram-qr-code-generator": "2026-09-09",
   "linkedin-qr-code-generator": "2026-09-10",
@@ -37,13 +37,13 @@ export const generatorPageContentUpdatedAt = {
   "spotify-qr-code-generator": "2026-09-10",
   "spreadsheet-qr-code-generator": "2026-09-10",
   "telegram-qr-code-generator": "2026-09-09",
-  "text-qr-code-generator": "2026-09-10",
+  "text-qr-code-generator": "2026-11-29",
   "tiktok-qr-code-generator": "2026-09-09",
   "url-qr-code-generator": "2026-09-10",
   "vcard-qr-code-generator": "2026-11-29",
   "whatsapp-qr-code-generator": "2026-09-01",
   "wifi-qr-code-generator": "2026-11-29",
-  "youtube-qr-code-generator": "2026-09-09",
+  "youtube-qr-code-generator": "2026-11-29",
 } as const satisfies Record<GeneratorPageSlug, string>;
 
 export function getGeneratorPageContentUpdatedAt(slug: GeneratorPageSlug) {
