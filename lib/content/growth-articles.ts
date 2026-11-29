@@ -129,6 +129,7 @@ export const growthArticles = {
         "id": "examples",
         "heading": "Event QR ideas: wedding, conference, workshop or meetup",
         "paragraphs": [
+          "On a wedding invitation, use an RSVP QR code for the reply and include a short fallback address. For an event registration form QR code, have a guest open the link from a fresh browser and check that they can reach the submission confirmation.",
           "For weddings, print “Scan to RSVP” beside a public wedding website or response form. Keep the date and venue visible without requiring a scan. For a conference, use the official registration or ticket-booking URL. For a school workshop, a published signup form may be enough.",
           "For an open meetup or presentation that only needs a time and place, use a calendar QR. If guests need both registration and a calendar button, link to a public event website offering both actions; a single embedded Qraftt calendar event cannot perform both."
         ],
@@ -348,6 +349,7 @@ export const growthArticles = {
         "id": "other-services",
         "heading": "Use packaging QR codes for support and forms",
         "paragraphs": [
+          "If a product label offers both support and warranty registration, link the QR code to a model-specific support page with clearly labeled buttons. Print the model number beside the code so customers can find the same instruction manual if they cannot scan.",
           "A product-support page can present installation instructions, troubleshooting, compatible parts and contact channels. A published Google Form can collect optional feedback or warranty details if the publisher has configured it for customers. Link to that responder URL rather than its private editor screen.",
           "A static QR does not independently track scans, activate warranties, prove product authenticity or verify ownership. Those features require a separate service behind the link. Do not promise traceability, inventory management or compliance just because a product label carries a QR."
         ],

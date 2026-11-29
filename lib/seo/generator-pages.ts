@@ -285,7 +285,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "How do I make a printable WiFi QR code?",
         answer:
-          "Enter the guest network name, security type, and password. Download SVG for the sign and label it “Scan to join guest WiFi.” Test the print where guests will use it and confirm the phone actually joins the guest network.",
+          "Enter the guest network name, security type, and password. Export the WiFi QR code as SVG for a sign or PNG for a guest welcome message. Test the sign where guests will use it and confirm the phone joins the correct network.",
       },
       {
         question: "Can someone scanning it see the password?",
@@ -598,7 +598,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         title: "Preview, scan, and export",
         description:
-          "Scan the code to confirm the correct chat opens, choose readable colors, and download PNG or SVG for your material.",
+          "Check that the QR code opens the correct WhatsApp chat. Use PNG for digital sharing or SVG for a printed counter sign, with a short label such as “Chat with us on WhatsApp.”",
       },
     ],
     howToTitle: "How to create a WhatsApp QR code",
@@ -862,7 +862,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         title: "Test the saved contact",
         description:
-          "Scan the preview, verify how the contact appears on a phone, then download PNG or print-ready SVG.",
+          "Check how the contact appears on a phone. Export your vCard QR code as SVG for a printed business card, and test that the code still saves the right contact if you add a logo.",
       },
     ],
     howToTitle: "How to create a vCard QR code",
@@ -1724,7 +1724,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         title: "Test on a mobile device",
         description:
-          "Confirm the correct messaging app, number, and text appear, then download the final PNG or SVG.",
+          "Check the recipient and draft on a phone. Use PNG for digital sharing or SVG for a printed SMS QR code. Label what the scan opens, such as “Scan to text support.”",
       },
     ],
     howToTitle: "How to create an SMS QR code",
@@ -3598,7 +3598,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         title: "Download for customer touchpoints",
         description:
-          "Choose a high-contrast design, export PNG or SVG, and test the final printed code before displaying it.",
+          "Export your Google review QR code as SVG for a printed counter sign or table card. Scan the proof from the customer’s side to verify it opens the right review link.",
       },
     ],
     howToTitle: "How to create a Google Review QR code",
@@ -3817,7 +3817,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         title: "Download for tables and signs",
         description:
-          "Export PNG or SVG, preserve strong color contrast, and test the code at the size and distance where guests will scan it.",
+          "Use SVG to place a restaurant menu QR code in your table-card design. Keep the blank border intact and scan a proof from a seated guest’s distance.",
       },
     ],
     howToTitle: "How to create a menu QR code",
@@ -4461,7 +4461,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         title: "Download for print or screens",
         description:
-          "Use strong contrast, export PNG or SVG, and test the finished code at its intended physical or digital size.",
+          "For a printable PDF QR code, use SVG for the artwork and check the file opens over mobile data. Print a short fallback address beside the code if the document is important.",
       },
     ],
     howToTitle: "How to create a PDF QR code",
@@ -5335,7 +5335,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         title: "Download for your touchpoint",
         description:
-          "Export a high-contrast PNG or SVG and test the final code at its intended print or display size.",
+          "Export a Google Forms QR code as SVG for a poster or PNG for a slide. If the code is for event registration, check that a guest can reach the confirmation screen.",
       },
     ],
     howToTitle: "How to create a Google Forms QR code",
