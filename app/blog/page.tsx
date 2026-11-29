@@ -11,7 +11,7 @@ import { siteConfig } from "@/lib/site";
 
 const title = "QR Code Guides";
 const description =
-  "Practical QR code guides covering creation, WiFi setup, logos, colors, error correction, sizing, Google Reviews, printing, and testing.";
+  "Practical QR code guides covering WiFi, PDF and MP3 links, event invitations, product packaging, print sizing, Google Reviews and scan testing.";
 const breadcrumbs = [
   { href: "/", label: "Home" },
   { href: "/blog", label: "Blog" },
@@ -71,7 +71,7 @@ export default function BlogPage() {
             <div>
               <p className="eyebrow">Ready to create?</p>
               <h2>Put the guidance into practice.</h2>
-              <p>Generate a static QR code locally with no account or redirect.</p>
+              <p>Create and download a static QR code without an account or a hosted redirect. Qraftt processes previews and exports on its server.</p>
             </div>
             <Link className="button button-primary" href="/qr-code-generator">
               Open the QR generator
