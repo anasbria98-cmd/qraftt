@@ -21,6 +21,7 @@ import {
   createWebPageSchemaConnections,
 } from "@/lib/seo/schema";
 import { getGeneratorTechnicalCitations } from "@/lib/seo/technical-citations";
+import { generatorRelatedGuides } from "@/lib/seo/related-guides";
 import { siteConfig } from "@/lib/site";
 
 interface GeneratorLandingPageProps {
@@ -96,6 +97,7 @@ function createPageSchema(
 
 export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
   const topic = page.topic ?? page.label;
+  const relatedGuides = generatorRelatedGuides[page.slug] ?? [];
   const breadcrumbs: BreadcrumbItem[] = [
     { href: "/", label: "Home" },
     ...(page.slug === "qr-code-generator"
@@ -261,6 +263,26 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
           </div>
         </Container>
       </section>
+
+      {relatedGuides.length > 0 ? (
+        <section className="section seo-related-section">
+          <Container>
+            <SectionHeading
+              eyebrow="Learn more"
+              title={`Practical ${topic} guides`}
+              description="Get step-by-step setup help, real-world testing advice, and answers before sharing or printing your QR code."
+            />
+            <nav aria-label="Related QR code guides" className="seo-related-grid">
+              {relatedGuides.map((guide) => (
+                <Link href={guide.href} key={guide.href}>
+                  <span>{guide.title}</span>
+                  <span aria-hidden="true">→</span>
+                </Link>
+              ))}
+            </nav>
+          </Container>
+        </section>
+      ) : null}
 
       <section className="section seo-related-section">
         <Container>

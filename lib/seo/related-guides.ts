@@ -1,0 +1,70 @@
+import type { GeneratorPageSlug } from "./generator-pages";
+
+export interface RelatedGuide {
+  href: `/blog/${string}`;
+  title: string;
+}
+
+/**
+ * Editorially chosen guides that answer the next question after using a tool.
+ * Avoid linking every tool to every guide: relevant internal links are clearer
+ * for visitors and give crawlers useful routes through the topic clusters.
+ */
+export const generatorRelatedGuides: Partial<
+  Record<GeneratorPageSlug, readonly RelatedGuide[]>
+> = {
+  "qr-code-generator": [
+    { href: "/blog/how-to-create-a-qr-code", title: "How to create a QR code" },
+    { href: "/blog/how-to-add-a-logo-to-a-qr-code", title: "How to add a logo to a QR code" },
+    { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
+    { href: "/blog/do-qr-codes-expire", title: "Do QR codes expire?" },
+  ],
+  "url-qr-code-generator": [
+    { href: "/blog/how-to-create-a-qr-code", title: "How to create a QR code" },
+    { href: "/blog/do-qr-codes-expire", title: "Do static QR codes expire?" },
+    { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
+  ],
+  "wifi-qr-code-generator": [
+    { href: "/blog/how-to-create-a-wifi-qr-code", title: "How to create a WiFi QR code" },
+    { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
+  ],
+  "vcard-qr-code-generator": [
+    {
+      href: "/blog/how-to-create-a-vcard-qr-code-for-a-digital-business-card",
+      title: "How to create a vCard QR code for a business card",
+    },
+    { href: "/blog/qr-code-size-guide", title: "QR code size guide for print" },
+  ],
+  "audio-qr-code-generator": [
+    { href: "/blog/how-to-create-an-mp3-qr-code", title: "How to create a free MP3 QR code" },
+    { href: "/blog/do-qr-codes-expire", title: "Why a QR code destination may stop working" },
+  ],
+  "pdf-qr-code-generator": [
+    { href: "/blog/how-to-create-a-qr-code-for-a-pdf", title: "How to make a QR code for a PDF" },
+    { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code before printing" },
+  ],
+  "menu-qr-code-generator": [
+    { href: "/blog/how-to-create-a-qr-code-menu-for-a-restaurant", title: "How to make a restaurant menu QR code" },
+    { href: "/blog/qr-code-size-guide", title: "Choose a readable QR code print size" },
+  ],
+  "google-review-qr-code-generator": [
+    { href: "/blog/how-to-create-a-google-review-qr-code", title: "How to make a Google Review QR code" },
+    { href: "/blog/how-to-test-a-qr-code", title: "Test a review QR code before printing" },
+  ],
+  "whatsapp-qr-code-generator": [
+    { href: "/blog/how-to-create-a-whatsapp-qr-code-for-free", title: "How to make a WhatsApp QR code" },
+    { href: "/blog/how-to-test-a-qr-code", title: "How to test your WhatsApp QR code" },
+  ],
+  "google-forms-qr-code-generator": [
+    { href: "/blog/how-to-create-a-qr-code-for-a-google-form", title: "How to make a Google Form QR code" },
+    { href: "/blog/how-to-test-a-qr-code", title: "Test form access after scanning" },
+  ],
+  "text-qr-code-generator": [
+    { href: "/blog/how-to-create-a-qr-code", title: "How QR codes store text" },
+    { href: "/blog/qr-code-size-guide", title: "Keep dense QR codes readable" },
+  ],
+  "youtube-qr-code-generator": [
+    { href: "/blog/how-to-create-a-qr-code", title: "How to create a QR code" },
+    { href: "/blog/how-to-test-a-qr-code", title: "Test your video QR code" },
+  ],
+};
