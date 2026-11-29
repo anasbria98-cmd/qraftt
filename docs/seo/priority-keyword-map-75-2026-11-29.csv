@@ -1,0 +1,76 @@
+priority_rank,exact_gsc_query,impressions,clicks,average_position,topic_cluster,target_path,priority_group,intent,editorial_action,measurement_period
+1,create wifi qr code,26,0,81.4,wifi,/wifi-qr-code-generator,A,tool/commercial,Clarify WiFi scan-to-connect steps; use guest network,2026-08-27 to 2026-11-26
+2,vcard qr code,12,0,44.9,vcard,/vcard-qr-code-generator,A,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+3,mp3 qr generator free,9,0,44.3,audio-music,/audio-qr-code-generator,A,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+4,youtube video qr code generator,9,0,79.6,social-media,/youtube-qr-code-generator,A,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+5,how to make a qr code for menu,9,0,86,menu-restaurant,/blog/how-to-create-a-qr-code-menu-for-a-restaurant,A,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+6,make qr code for wifi,8,0,88.1,wifi,/wifi-qr-code-generator,A,tool/commercial,Clarify WiFi scan-to-connect steps; use guest network,2026-08-27 to 2026-11-26
+7,do qr codes expire,8,0,96.8,educational,/blog/do-qr-codes-expire,A,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+8,create vcard qr code,7,0,82.6,vcard,/vcard-qr-code-generator,A,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+9,qr code error correction,7,0,88.4,educational,/blog/qr-code-error-correction-guide,A,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+10,qr code error correction levels,7,0,89,educational,/blog/qr-code-error-correction-guide,A,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+11,qr code for texting generator,7,0,89.4,text-sms,/sms-qr-code-generator,A,tool/commercial,"Explain scanning opens editable SMS draft, not automatic send",2026-08-27 to 2026-11-26
+12,mp3 qr code generator,6,0,59,audio-music,/audio-qr-code-generator,A,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+13,mp3 audio qr code free,6,0,73.8,audio-music,/audio-qr-code-generator,A,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+14,qr code generator pdf,6,0,73.8,pdf-documents,/pdf-qr-code-generator,A,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+15,text qr code generator,6,0,74,text-sms,/text-qr-code-generator,A,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+16,how to create a qr code for a menu,6,0,76.2,menu-restaurant,/blog/how-to-create-a-qr-code-menu-for-a-restaurant,A,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+17,pdf qr code generator,6,0,79.3,pdf-documents,/pdf-qr-code-generator,A,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+18,wifi qr,6,0,79.7,wifi,/wifi-qr-code-generator,A,tool/commercial,Clarify WiFi scan-to-connect steps; use guest network,2026-08-27 to 2026-11-26
+19,qr code generator instagram,6,0,81.8,social-media,/instagram-qr-code-generator,A,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+20,qr code to connect to wifi,6,0,92.5,wifi,/wifi-qr-code-generator,A,tool/commercial,Clarify WiFi scan-to-connect steps; use guest network,2026-08-27 to 2026-11-26
+21,mp3 qr generator,5,0,58.6,audio-music,/audio-qr-code-generator,B,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+22,qr code generator for pdf,5,0,59.4,pdf-documents,/pdf-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+23,instagram qr code generator free,5,0,72.2,social-media,/instagram-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+24,calendar qr code,5,0,82.6,other,/calendar-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+25,text to qr code,5,0,82.8,text-sms,/text-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+26,music qr code,5,0,83.4,audio-music,/audio-qr-code-generator,B,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+27,how to make a qr code for wifi,5,0,86.4,wifi,/blog/how-to-create-a-wifi-qr-code,B,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+28,does qr codes expire,5,0,87.4,educational,/blog/do-qr-codes-expire,B,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+29,qr code test,5,0,88.4,educational,/blog/how-to-test-a-qr-code,B,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+30,instagram qr code generator,5,0,89.4,social-media,/instagram-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+31,wifi qr code,5,0,92.8,wifi,/wifi-qr-code-generator,B,tool/commercial,Clarify WiFi scan-to-connect steps; use guest network,2026-08-27 to 2026-11-26
+32,qr code for music,5,0,96.4,audio-music,/audio-qr-code-generator,B,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+33,qrcode vcard,4,0,40.8,vcard,/vcard-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+34,facebook account qr code generator,4,0,67.8,social-media,/facebook-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+35,qr code generator text,4,0,70.8,text-sms,/text-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+36,google forms qr code,4,0,77.5,other,/google-forms-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+37,how to link qr code to google form,4,0,77.5,pdf-documents,/blog/how-to-create-a-qr-code-for-a-google-form,B,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+38,create qr code for music,4,0,80.5,audio-music,/audio-qr-code-generator,B,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+39,music to qr code,4,0,81.3,audio-music,/audio-qr-code-generator,B,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+40,expired qr code,4,0,84.5,other,/blog/do-qr-codes-expire,B,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+41,qr code for whatsapp,4,0,84.5,social-media,/whatsapp-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+42,qr text generator,4,0,85.8,text-sms,/text-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+43,create qr code for wifi,4,0,86.5,wifi,/wifi-qr-code-generator,B,tool/commercial,Clarify WiFi scan-to-connect steps; use guest network,2026-08-27 to 2026-11-26
+44,error correction level qr code,4,0,87,educational,/blog/qr-code-error-correction-guide,B,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+45,text to qr,4,0,87,text-sms,/text-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+46,free pdf qr code generator,4,0,88.5,pdf-documents,/pdf-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+47,audio qr code generator,4,0,90.3,audio-music,/audio-qr-code-generator,B,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+48,does qr code expire,4,0,92.8,educational,/blog/do-qr-codes-expire,B,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+49,google review qr code,4,0,93,google-review,/google-review-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+50,qr code for wifi,4,0,96.3,wifi,/wifi-qr-code-generator,B,tool/commercial,Clarify WiFi scan-to-connect steps; use guest network,2026-08-27 to 2026-11-26
+51,qr code for restaurant menu,4,0,97,menu-restaurant,/menu-qr-code-generator,B,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+52,telegram qr code generator,3,0,22.7,social-media,/telegram-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+53,qr vcard,3,0,31,vcard,/vcard-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+54,mp3 qr code maker,3,0,43,audio-music,/audio-qr-code-generator,C,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+55,google review qr code generator,3,0,48,google-review,/google-review-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+56,free qr code generator mp3,3,0,56,audio-music,/audio-qr-code-generator,C,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+57,qr code generator for documents,3,0,61.3,other,/pdf-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+58,qr generator pdf,3,0,69,pdf-documents,/pdf-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+59,qr code generator music,3,0,72.3,audio-music,/audio-qr-code-generator,C,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+60,create audio qr code,3,0,73.3,audio-music,/audio-qr-code-generator,C,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+61,generate qr code for pdf,3,0,74.7,pdf-documents,/pdf-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+62,create facebook qr code,3,0,77.7,social-media,/facebook-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+63,facebook qr code generator,3,0,77.7,social-media,/facebook-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+64,google form qr code,3,0,77.7,pdf-documents,/google-forms-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+65,convert audio file to qr code,3,0,79.7,audio-music,/audio-qr-code-generator,C,tool/commercial,Clarify public audio URL requirement; link existing MP3 guide,2026-08-27 to 2026-11-26
+66,how to create wifi qr code,3,0,79.7,wifi,/blog/how-to-create-a-wifi-qr-code,C,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+67,fb qr code generator,3,0,80.3,other,/facebook-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+68,create qr code for google form,3,0,81.3,pdf-documents,/google-forms-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+69,online qr code generator for pdf,3,0,82.7,pdf-documents,/pdf-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+70,free qr menu generator,3,0,83,menu-restaurant,/menu-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+71,pdf to qr code generator free,3,0,83.3,pdf-documents,/pdf-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+72,qr code error correction levels explained,3,0,83.3,educational,/blog/qr-code-error-correction-guide,C,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+73,making qr code for wifi,3,0,85.7,wifi,/blog/how-to-create-a-wifi-qr-code,C,informational,Improve existing guide and relevant generator CTA,2026-08-27 to 2026-11-26
+74,text to qr code generator,3,0,86.3,text-sms,/text-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
+75,create a google review qr code,3,0,87.3,google-review,/google-review-qr-code-generator,C,tool/commercial,Review page copy and existing internal links; avoid duplicate pages,2026-08-27 to 2026-11-26
