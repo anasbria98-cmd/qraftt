@@ -1072,7 +1072,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Keep strong contrast between foreground and background, then select error correction for the intended environment.",
       },
       {
-        title: "Verify the website QR code after downloading",
+        title: "Test a printable URL QR code",
         description:
           "Open the destination from the exported code in a signed-out browser. Use PNG on a screen or SVG on a sign. If the destination matters after printing, use a URL you can keep active.",
       },
@@ -1285,7 +1285,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Review spelling, line breaks, and length while the live QR preview updates when you make changes.",
       },
       {
-        title: "Check that the QR code displays the entire text",
+        title: "Test a printable text QR code offline",
         description:
           "Scan the exported code in airplane mode to check that it shows the full message. If the printed pattern is dense, shorten the text or give the SVG more space.",
       },
@@ -1506,7 +1506,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Add a useful subject and a short message template that scanners can edit before sending.",
       },
       {
-        title: "Check the email draft on mobile",
+        title: "Test a printable email QR code",
         description:
           "Check recipient, subject, and body on mobile. Print the address beside the SVG.",
       },
@@ -1939,7 +1939,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Choose high-contrast colors and suitable error correction for a screen, card, sign, or label.",
       },
       {
-        title: "Confirm the number in the dialer",
+        title: "Test a printable phone number QR code",
         description:
           "Scan your phone number QR code on a mobile device and compare the dialer number with the number printed on the sign. Export SVG for print and keep the international number visible as a fallback.",
       },
@@ -2160,7 +2160,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Place latitude first and longitude second. The generator checks their numeric format and valid geographic ranges.",
       },
       {
-        title: "Verify the map pin at the actual entrance",
+        title: "Test a printable location QR code",
         description:
           "Check the pin on mobile. Label the actual entrance beside the printed SVG.",
       },
@@ -2355,7 +2355,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Check spelling and scan the live preview to make sure the intended account opens rather than a similar username.",
       },
       {
-        title: "Confirm the profile or post opens publicly",
+        title: "Test a printable Instagram QR code",
         description:
           "Scan while signed out. Print the handle beside the SVG.",
       },
@@ -2543,7 +2543,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Open the destination outside your own logged-in session and verify that the intended audience can view it.",
       },
       {
-        title: "Check the page as a visitor",
+        title: "Preview a printable Facebook QR code",
         description:
           "Scan while signed out. Use a public page link on a sign.",
       },
@@ -2744,7 +2744,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Add the URL to the generator. Only official YouTube domains are accepted for this focused QR type.",
       },
       {
-        title: "Test the video or channel link",
+        title: "Preview a printable YouTube QR code",
         description:
           "Scan the final YouTube QR code and play the first few seconds if it points to a video. For a printed tutorial or exhibit, use SVG and add the video title so people can find it by search.",
       },
@@ -2946,7 +2946,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Scan the live preview and verify the correct public TikTok destination opens before distributing the code.",
       },
       {
-        title: "Check the profile or video outside your account",
+        title: "Make a printable TikTok QR code",
         description:
           "Use a signed-out phone to scan the downloaded TikTok QR code. If you are printing a sign, link to the public profile for future posts or to a specific public video for that campaign.",
       },
@@ -3360,7 +3360,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Scan the preview to confirm the correct user, bot, channel, group, or invitation appears.",
       },
       {
-        title: "Check channel and invitation access",
+        title: "Test a printable Telegram QR code",
         description:
           "Scan the exported Telegram QR code with an account that is not already in the group. A shared invitation can reach its own use limit or expire. For permanent print, use a public channel link when appropriate.",
       },
@@ -4651,7 +4651,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Check that a compatible phone shows the correct calendar title, time, duration, location, and description.",
       },
       {
-        title: "Check that the event details can be saved",
+        title: "Test a printable event QR code",
         description:
           "Scan the exported event QR code on a guest phone and check the name, date, time, and venue before saving. For guest responses, label and print a separate code that opens a registration or RSVP page.",
       },
@@ -4864,7 +4864,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Scan the live preview and confirm the calendar app shows the correct date, duration, location, and description.",
       },
       {
-        title: "Verify calendar import and time zone",
+        title: "Test a printable calendar event QR code",
         description:
           "Scan the calendar event QR code on the phones your guests use. Confirm the calendar shows the intended date and local time before printing the invitation.",
       },
