@@ -46,7 +46,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: page.slug === "qr-code-generator" ? 0.9 : 0.8,
       url: `${siteConfig.url}/${page.slug}`,
     })),
-    { url: `${siteConfig.url}/pricing`, changeFrequency: "monthly", priority: 0.8 },
     {
       changeFrequency: "weekly",
       lastModified: contentDate(blogIndexUpdatedAt),
