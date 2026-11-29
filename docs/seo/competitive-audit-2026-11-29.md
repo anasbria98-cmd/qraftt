@@ -4,7 +4,7 @@
 
 - Qraftt first-party Google Search Console, observed in the signed-in property browser, using the **three-month performance view (2026-08-27 to 2026-11-26)**. Its displayed Search Console query table had **458 rows**, with **49 total site clicks**, **~1.34K impressions**, **3.7% CTR**, and **53.5 average position** in the summary. The query table is *not* exhaustive of anonymized queries. Its 458 visible rows had 9 attributed clicks, not all 49 site clicks.
 - Google Search Console indexing overview showed **45 indexed** and **29 not-indexed** URLs (13 excluded by noindex, 10 discovered not indexed, 2 crawled not indexed, 4 redirects). These categories are not all technical errors: exclude-by-noindex and redirects can be intentional. Always inspect individual URLs before adjusting.
-- Semrush connector **cannot retrieve exact competitor ranking keyword inventories, volumes, keyword difficulty, or traffic** because the associated account has **zero API units** as of this audit.
+- Semrush connector **cannot retrieve the full competitor ranking keyword inventories, search volumes and difficulty** because the associated account has **zero API units** as of this audit. Partial historical **Ahrefs public snapshots** are available for certain competitors and are included below.
 - GSC Wizard connector refused access (trial expired). The observations above came from the user's **readable signed-in Search Console tab**.
 - A keyword's presence on a competitor website is evidence it is **targeted**, not proof of its actual Google rank. No verified global “#1 for everything” competitor or complete count of competitor organic keywords is available.
 - Geographic ranking varies by language, country, device, date, and query. Never equate page counts with ranking keyword counts.
@@ -24,6 +24,26 @@ These clusters were computed from the visible **458 GSC query rows**, matched by
 | Google review / rating | 14 | 22 | 0 | google review qr code generator (3; position 48.0) |
 
 Do **not** add these figures to claim total Google impressions; query clustering can double-count and GSC anonymizes queries.
+
+## Public competitor keyword, traffic and backlink snapshots
+
+These estimates are **Ahrefs public snapshots**, *not exact live Search Console data*, and are from different months. Do not compare them as a synchronized rank tracking report. The "Keywords" counter describes the tool's estimate of organic ranking keywords, **not** the number of site pages or keywords manually written into content.
+
+| Competitor | Snapshot month | Ahrefs keyword estimate | Estimated monthly organic visits | Top US keyword example |
+| --- | --- | ---: | ---: | --- |
+| qr-code-generator.com | July 2026 | **29,600** | **2,600,000** | "qr code generator" — #1 |
+| qrcode-monkey.com | June 2026 | **8,300** | **1,800,000** | "free qr code generator" — #2 |
+| me-qr.com | October 2026 | **16,200** | **1,000,000** | "free qr code generator" — #8 |
+| qrcode-tiger.com | Unavailable from accessible Ahrefs public page | **Not verified** | Not comparable here | Semrush June 2026 US: branded term "qr tiger" — #1, broad "qr code generator" — #41 |
+| qrcodechimp.com | Unavailable from accessible Ahrefs public page | **Not verified** | Not comparable here | No exact ranking count verified |
+
+Supporting snapshots:
+- Ahrefs: https://ahrefstop.com/websites/qr-code-generator.com — July 2026, 29.6K keywords, ~2.6M organic monthly visits, 11.4K linking websites, Domain Rating 83, top US keyword "qr code generator" at #1.
+- Ahrefs: https://ahrefstop.com/websites/qrcode-monkey.com — June 2026, 8.3K keywords, ~1.8M organic monthly visits, 7.9K linking websites, Domain Rating 79, top US "free qr code generator" at #2.
+- Ahrefs: https://ahrefstop.com/websites/me-qr.com — October 2026, 16.2K keywords, ~1M estimated organic visits, "free qr code generator" at #8 in the US.
+- Semrush public snapshot: https://www.semrush.com/website/qrcode-tiger.com/overview/ — June 2026, 7.49K referring domains, 160.09K backlinks, Authority Score 44. The Semrush domain page does **not** expose the total keyword count publicly without account access.
+
+**Strategic takeaway:** QRCode Monkey's smaller estimated keyword set still brings substantial search traffic; a high-traffic, high-ranking generic QR page plus authority and branded demand can matter much more than manufacturing many thin keyword pages. The observed competitors also have thousands of linking websites. Qraftt therefore needs real product differentiation, trustworthy content, useful links from relevant sites, and technical indexability rather than mechanically adding keyword repetitions.
 
 ## What the competitor sites demonstrably do
 
