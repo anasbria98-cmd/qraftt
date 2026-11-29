@@ -102,7 +102,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Is my information uploaded?",
         answer:
-          "No—Qraftt processes the generator content and optional logo locally in your browser. Links, messages, WiFi passwords, contact details, and uploaded logo files are not sent to Qraftt for QR generation.",
+          "Qraftt processes the QR payload, design options, and optional logo on its render server to create previews and exports. These requests do not save a design to your dashboard. Only designs you explicitly save to your account are stored there.",
       },
       {
         question: "Does Qraftt redirect or track QR code scans?",
@@ -408,17 +408,17 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a WiFi QR code",
     introduction:
-      "Use this free WiFi QR code generator with no signup to turn an SSID and password into a scannable code for compatible phones. Qraftt saves the network details locally in your browser. The static QR code holds them directly.",
+      "Create a WiFi QR code with no signup by entering your network name (SSID), security type, and password. Compatible phones can scan the code to join the network. The static QR code stores the connection details directly; Qraftt processes preview and export requests on its server.",
     label: "WiFi QR Generator",
     metaDescription:
-      "Use our free WiFi QR code generator with no signup to encode an SSID and password for WPA/WPA2, WEP, open, or hidden networks, then download PNG or SVG.",
+      "Create a WiFi QR code from your SSID and password for guest access. Supports WPA/WPA2, WEP, open and hidden networks. Download PNG or SVG free.",
     related: [
       "qr-code-generator",
       "menu-qr-code-generator",
       "whatsapp-qr-code-generator",
       "text-qr-code-generator",
     ],
-    seoTitle: "Free WiFi QR Code Generator — No Signup Required",
+    seoTitle: "Free WiFi QR Code Generator — Create WiFi QR Codes",
     slug: "wifi-qr-code-generator",
     type: "wifi",
     topic: "wireless network access",
@@ -689,7 +689,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Are my contact details stored by Qraftt?",
         answer:
-          "No—Qraftt does not upload or store the contact fields you enter. The vCard is assembled locally in your browser and embedded directly in the downloaded static QR code.",
+          "Your vCard fields are processed by Qraftt to render the QR preview and exports. They are not saved as a design unless you explicitly choose to save them to your account. The downloaded static QR code embeds the contact details.",
       },
       {
         question: "Does it work on iPhone and Android?",
@@ -854,10 +854,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a vCard QR code",
     introduction:
-      "Use this vCard QR code generator to share contact details from a business card, badge, résumé, or printed handout. Add a name, company, job title, mobile number, email, and website. Qraftt creates the vCard 4.0 record locally, with no signup, upload, redirect, or scan tracking.",
+      "Create a vCard QR code to share a contact from a business card, badge, résumé, or printed handout. Add a name, company, job title, phone, email, and website. Qraftt renders a static QR code without signup, redirects, or scan tracking; previews and exports are processed on its server.",
     label: "vCard QR Generator",
     metaDescription:
-      "Use our free vCard QR code generator to share contact details on business cards. Create, customize, test, and download PNG or SVG with no signup.",
+      "Create a free vCard QR code for business cards or contact sharing. Add your name, phone and email, then download PNG or SVG with no signup.",
     related: [
       "whatsapp-qr-code-generator",
       "email-qr-code-generator",
@@ -3769,7 +3769,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a menu QR code",
     introduction:
-      "Use this menu QR code generator to send guests to a restaurant's public digital menu, hosted PDF, or ordering page. Qraftt validates and encodes the URL in your browser. Every scan opens that destination directly, with no signup, menu upload, or Qraftt redirect.",
+      "Create a restaurant menu QR code that takes guests to a public digital menu, hosted PDF, or ordering page. Qraftt validates the link and renders a static QR code. Scans open the destination directly, with no signup, menu-file upload, or Qraftt redirect.",
     label: "Menu QR Generator",
     metaDescription:
       "Use our free menu QR code generator to link a public digital menu, PDF, or ordering page, then customize and download PNG or SVG.",
@@ -4250,7 +4250,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
         {
           title: "Create a QR code for the PDF",
           description:
-            "Paste the direct link ending in .pdf. The PDF QR code generator validates the URL and builds a static result locally in your browser.",
+            "Paste the direct link ending in .pdf. Qraftt validates the URL and renders a static QR code that points to your public document without uploading the PDF itself.",
         },
         {
           title: "Design for the printed material",
@@ -4401,7 +4401,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a PDF QR code",
     introduction:
-      "Use this PDF QR code generator to link a brochure, menu, guide, résumé, catalog, report, or other document that is already online. Qraftt requires a direct public URL ending in .pdf. It creates the static result locally without uploading, copying, storing, or serving your file.",
+      "Create a PDF QR code for a brochure, menu, guide, résumé, catalog, or other public document. Paste a direct public URL ending in .pdf. Qraftt generates a static code for that link without uploading, copying, hosting, or serving the PDF file itself.",
     label: "PDF QR Generator",
     metaDescription:
       "Use our free PDF QR code generator to link a public document without uploading it to Qraftt. Customize, test, and download the QR code as PNG or SVG.",
@@ -4412,7 +4412,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "spreadsheet-qr-code-generator",
       "audio-qr-code-generator",
     ],
-    seoTitle: "Free PDF QR Code Generator for Public Documents",
+    seoTitle: "Free PDF QR Code Generator — Link to a PDF",
     slug: "pdf-qr-code-generator",
     type: "pdf-link",
     topic: "PDF QR code",
@@ -5875,7 +5875,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
         },
       ],
     },
-    h1: "Free Audio QR Code Generator",
+    h1: "Free MP3 & Audio QR Code Generator",
     howTo: [
       {
         title: "Host the audio publicly",
@@ -5893,19 +5893,19 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Choose a high-contrast design, download PNG or SVG, and test the placed code before distribution.",
       },
     ],
-    howToTitle: "How to create an audio QR code",
+    howToTitle: "How to create an MP3 QR code",
     introduction:
-      "Use this free audio QR code generator to share audio from a public MP3, WAV, OGG, M4A, AAC, FLAC, or WebM URL. This QR code generator for audio checks the direct link without uploading, hosting, or streaming your file.",
+      "Create a free MP3 QR code from a public audio file URL. You can also link WAV, OGG, M4A, AAC, FLAC, and WebM audio. Qraftt generates a static code for the link without uploading, hosting, or streaming the audio file.",
     label: "Audio QR Generator",
     metaDescription:
-      "Use our free Audio QR code generator for a direct public MP3, WAV, OGG, M4A, AAC, FLAC, or WebM URL, then download PNG or SVG.",
+      "Create a free MP3 QR code from a public audio URL. Supports WAV, OGG, M4A, AAC, FLAC and WebM links. Customize and download PNG or SVG.",
     related: [
       "spotify-qr-code-generator",
       "image-qr-code-generator",
       "url-qr-code-generator",
       "youtube-qr-code-generator",
     ],
-    seoTitle: "Free Audio QR Code Generator for MP3 & Sound Files",
+    seoTitle: "Free MP3 QR Code Generator for Audio Links",
     slug: "audio-qr-code-generator",
     type: "audio-url",
     topic: "public recording link",
