@@ -1,6 +1,4 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
-import { TinyAdz } from "@/components/ads/tinyadz";
 import { notFound } from "next/navigation";
 import { GeneratorLandingPage } from "@/components/seo/generator-landing-page";
 import {
@@ -43,8 +41,5 @@ export default async function GeneratorPage({ params }: GeneratorPageProps) {
   const page = getGeneratorPage(slug);
   if (!page) notFound();
 
-  return <>
-    {page.slug === "qr-code-generator" ? <Suspense fallback={null}><TinyAdz /></Suspense> : null}
-    <GeneratorLandingPage page={page} />
-  </>;
+  return <GeneratorLandingPage page={page} />;
 }

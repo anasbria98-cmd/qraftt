@@ -76,7 +76,11 @@ test("a failed advertising request remains independent of generator functionalit
 test("TinyAdz has no global, homepage, server HTML or QR-engine injection", () => {
   const source = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
   for (const file of ["app/layout.tsx", "app/page.tsx", "components/generator/qr-generator.tsx"]) assert.doesNotMatch(source(file), /TinyAdz|apitiny/);
-  assert.match(source("app/(generator-pages)/[slug]/page.tsx"), /page.slug === "qr-code-generator" \? <Suspense fallback=\{null\}><TinyAdz/);
+  const landing = source("components/seo/generator-landing-page.tsx");
+  assert.match(landing, /page.slug === "qr-code-generator" \? \([\s\S]*?<Suspense fallback=\{null\}><TinyAdz/);
+  assert.ok(landing.indexOf("<TinyAdz") > landing.indexOf("<QrGenerator"), "Inline ad slot follows the generator");
   const component = source("components/ads/tinyadz.tsx");
-  assert.match(component, /optionalServicesAllowed/); assert.match(component, /if \(!allowed\) return/); assert.match(component, /return null/);
+  assert.match(component, /optionalServicesAllowed/); assert.match(component, /if \(!allowed\) return/);
+  assert.match(component, /<div ta-ad-container="" \/>/);
+  assert.match(component, /pathname === "\/qr-code-generator" && !searchParams.has\("saved"\)/);
 });

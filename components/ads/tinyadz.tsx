@@ -16,5 +16,12 @@ export function TinyAdz() {
     return mountTinyAdz(document, () => window.location.reload(), CONSENT_STORAGE_KEY);
   }, [allowed]);
 
-  return null;
+  // Mount the inline slot before the consent-gated script discovers containers.
+  // An empty slot makes no third-party requests and occupies no space.
+  // TinyAdz requires this exact vendor attribute, not a data-* alias.
+  /* eslint-disable react/no-unknown-property */
+  return pathname === "/qr-code-generator" && !searchParams.has("saved")
+    ? <div ta-ad-container="" />
+    : null;
+  /* eslint-enable react/no-unknown-property */
 }

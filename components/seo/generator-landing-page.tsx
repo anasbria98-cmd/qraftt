@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { Suspense } from "react";
+import { TinyAdz } from "@/components/ads/tinyadz";
 import { AdSlot } from "@/components/ads/ad-slot";
 import { QrGenerator } from "@/components/generator/qr-generator";
 import {
@@ -121,6 +123,11 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
           </div>
           <QrGenerator initialType={page.type} key={page.slug} />
         </Container>
+        {page.slug === "qr-code-generator" ? (
+          <Container>
+            <Suspense fallback={null}><TinyAdz /></Suspense>
+          </Container>
+        ) : null}
       </section>
 
       <section className="section section-muted">
