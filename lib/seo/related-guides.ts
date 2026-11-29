@@ -18,6 +18,10 @@ export const generatorRelatedGuides: Partial<
     { href: "/blog/how-to-add-a-logo-to-a-qr-code", title: "How to add a logo to a QR code" },
     { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
     { href: "/blog/do-qr-codes-expire", title: "Do QR codes expire?" },
+    { href: "/blog/how-to-create-an-mp3-qr-code", title: "Make a QR code for an MP3 or audio link" },
+    { href: "/blog/how-to-create-a-qr-code-menu-for-a-restaurant", title: "Create a restaurant menu QR code" },
+    { href: "/blog/how-to-create-a-vcard-qr-code-for-a-digital-business-card", title: "Build a vCard QR code for contact sharing" },
+    { href: "/blog/how-to-create-a-qr-code-for-a-pdf", title: "Make a QR code for a public PDF document" },
   ],
   "url-qr-code-generator": [
     { href: "/blog/qr-codes-for-product-packaging-and-manuals", title: "Use QR codes for product support and packaging" },
@@ -35,6 +39,7 @@ export const generatorRelatedGuides: Partial<
       title: "How to create a vCard QR code for a business card",
     },
     { href: "/blog/qr-code-size-guide", title: "QR code size guide for print" },
+    { href: "/blog/how-to-test-a-qr-code", title: "Test contact details after scanning" },
   ],
   "audio-qr-code-generator": [
     { href: "/blog/how-to-create-an-mp3-qr-code", title: "How to create a free MP3 QR code" },
