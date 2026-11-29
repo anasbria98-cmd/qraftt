@@ -370,6 +370,7 @@ export const growthArticles = {
         "id": "design-on-material",
         "heading": "Print the QR for the real packaging surface",
         "paragraphs": [
+          "When making space for a QR code in packaging design, give the printer a separate vector layer for the artwork. Keep the code clear of the dieline and visual effects, then scan a folded sample from the angle a customer would hold it.",
           "Curved bottles, folded cartons, glossy lamination and tiny labels can make a correct QR hard to scan. Give the dark modules a light background, leave the clear quiet zone undisturbed, and keep the pattern away from tear strips and seams. Prefer scalable SVG when creating label artwork.",
           "Print an actual-size proof with the same material, ink and finish as the production run. Scan it with more than one phone at a realistic distance and under ordinary lighting. The correct size depends on encoded data length, printing resolution and the surface; a universal print-size promise is unreliable."
         ],
