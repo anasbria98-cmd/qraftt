@@ -116,7 +116,7 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
             <h1>{page.h1}</h1>
             <p className="hero-lede">{page.introduction}</p>
             <ul className="hero-notes" aria-label="Generator benefits">
-              <li>Generated locally</li>
+              <li>Static QR code</li>
               <li>No signup</li>
               <li>PNG &amp; SVG</li>
             </ul>
