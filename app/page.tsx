@@ -11,9 +11,9 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { createPageMetadata } from "@/lib/seo/metadata";
 
-const homepageTitle = "Qraftt — Free Browser-Based Static QR Code Generator";
+const homepageTitle = "Free QR Code Generator Online — Qraftt";
 const homepageDescription =
-  "Qraftt is a free browser-based static QR code generator with 30 QR types, design customization, and PNG and SVG exports—no signup required.";
+  "Create QR codes online for free with 30 types, including WiFi, PDF links and vCard. Add a logo, customize the design, and download PNG or SVG with no signup.";
 
 export const metadata: Metadata = {
   ...createPageMetadata({
