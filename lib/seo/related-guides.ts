@@ -43,6 +43,12 @@ export const generatorRelatedGuides: Partial<
     { href: "/blog/qr-code-size-guide", title: "Choose a QR code size for your business card" },
     { href: "/blog/how-to-test-a-qr-code", title: "Test contact details after scanning" },
   ],
+  "spreadsheet-qr-code-generator": [
+    { href: "/blog/how-to-test-a-qr-code", title: "Test the shared spreadsheet before printing" },
+  ],
+  "discord-qr-code-generator": [
+    { href: "/blog/do-qr-codes-expire", title: "Learn why an invitation link stops working" },
+  ],
   "audio-qr-code-generator": [
     { href: "/blog/how-to-create-an-mp3-qr-code", title: "How to create a free MP3 QR code" },
     { href: "/blog/do-qr-codes-expire", title: "Why a QR code destination may stop working" },

@@ -226,9 +226,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Enter the destination or details, review validation feedback, and confirm that the live preview represents the content you intend to share.",
       },
       {
-        title: "Customize and download",
+        title: "Keep your brand design scan-friendly",
         description:
-          "Add an optional logo, set colors, patterns, frames, and error correction, test the finished code, then export PNG or SVG.",
+          "Add a small center logo on a high-contrast QR code. Download PNG for digital sharing or SVG for print. Scan the exported artwork with the logo in place before ordering prints.",
       },
     ],
     howToTitle: "How to create a QR code",
@@ -406,9 +406,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Select WPA/WPA2, WEP, or no password. Add the login credential and mark the network as hidden when needed.",
       },
       {
-        title: "Test before displaying",
+        title: "Download and test your guest WiFi code",
         description:
-          "Use a phone that is not already connected to scan the preview. Then download a clear PNG or a scalable SVG.",
+          "Use PNG in a welcome message or SVG on a printed sign. On a phone that has never joined, scan the final code and check that it connects to the guest network.",
       },
     ],
     howToTitle: "How to create a WiFi QR code",
@@ -596,9 +596,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Pre-fill a concise, non-sensitive message such as a product question, booking request, order-reference prompt, or support topic.",
       },
       {
-        title: "Preview, scan, and export",
+        title: "Test the WhatsApp chat on a guest phone",
         description:
-          "Check that the QR code opens the correct WhatsApp chat. Use PNG for digital sharing or SVG for a printed counter sign, with a short label such as “Chat with us on WhatsApp.”",
+          "Scan the final QR code with a phone outside your contacts. Confirm it opens the intended chat and that the prefilled message is editable. Export SVG for a counter sign or PNG for a digital flyer.",
       },
     ],
     howToTitle: "How to create a WhatsApp QR code",
@@ -860,9 +860,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Check the international mobile-number format, verify the email character by character, and open the website on a mobile device.",
       },
       {
-        title: "Test the saved contact",
+        title: "Check contact fields before printing",
         description:
-          "Check how the contact appears on a phone. Export your vCard QR code as SVG for a printed business card, and test that the code still saves the right contact if you add a logo.",
+          "Download the vCard QR code as SVG for a business card or PNG for sharing. Scan and save a test contact on iPhone and Android to check which fields appear.",
       },
     ],
     howToTitle: "How to create a vCard QR code",
@@ -1072,9 +1072,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Keep strong contrast between foreground and background, then select error correction for the intended environment.",
       },
       {
-        title: "Verify the final destination",
+        title: "Test a printable URL QR code",
         description:
-          "Test the preview and final file on more than one device before printing large quantities or permanent signage.",
+          "Open the destination from the exported code in a signed-out browser. Use PNG on a screen or SVG on a sign. If the destination matters after printing, use a URL you can keep active.",
       },
     ],
     howToTitle: "How to create a URL QR code",
@@ -1285,9 +1285,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Review spelling, line breaks, and length while the live QR preview updates when you make changes.",
       },
       {
-        title: "Test and download",
+        title: "Test a printable text QR code offline",
         description:
-          "Scan the preview to confirm the full message appears, then export a PNG for everyday use or SVG for print.",
+          "Scan the exported code in airplane mode to check that it shows the full message. If the printed pattern is dense, shorten the text or give the SVG more space.",
       },
     ],
     howToTitle: "How to create a text QR code",
@@ -1506,9 +1506,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Add a useful subject and a short message template that scanners can edit before sending.",
       },
       {
-        title: "Scan and verify the draft",
+        title: "Test a printable email QR code",
         description:
-          "Open the preview on a phone, confirm each field appears correctly, then download PNG or SVG.",
+          "Check recipient, subject, and body on mobile. Print the address beside the SVG.",
       },
     ],
     howToTitle: "How to create an email QR code",
@@ -1722,9 +1722,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Pre-fill a short keyword, request, reference, or reply that the person can edit before sending.",
       },
       {
-        title: "Test on a mobile device",
+        title: "Verify the SMS draft without sending",
         description:
-          "Check the recipient and draft on a phone. Use PNG for digital sharing or SVG for a printed SMS QR code. Label what the scan opens, such as “Scan to text support.”",
+          "Scan the exported SMS QR code to confirm the number and initial message. If the draft is missing or altered, check both iOS and Android. Use a short label such as “Scan to text support.”",
       },
     ],
     howToTitle: "How to create an SMS QR code",
@@ -1939,9 +1939,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Choose high-contrast colors and suitable error correction for a screen, card, sign, or label.",
       },
       {
-        title: "Test the dialer action",
+        title: "Test a printable phone number QR code",
         description:
-          "Scan the preview and confirm the correct number appears before downloading PNG or SVG.",
+          "Scan your phone number QR code on a mobile device and compare the dialer number with the number printed on the sign. Export SVG for print and keep the international number visible as a fallback.",
       },
     ],
     howToTitle: "How to create a QR code for a phone number",
@@ -2160,9 +2160,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Place latitude first and longitude second. The generator checks their numeric format and valid geographic ranges.",
       },
       {
-        title: "Open the map preview",
+        title: "Test a printable location QR code",
         description:
-          "Scan with a mobile device to confirm the pin is correct, then download a high-quality PNG or SVG.",
+          "Check the pin on mobile. Label the actual entrance beside the printed SVG.",
       },
     ],
     howToTitle: "How to create a location QR code",
@@ -2355,9 +2355,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Check spelling and scan the live preview to make sure the intended account opens rather than a similar username.",
       },
       {
-        title: "Prepare the profile code for placement",
+        title: "Test a printable Instagram QR code",
         description:
-          "Choose readable colors. Export PNG for digital use or SVG for print.",
+          "Scan while signed out. Print the handle beside the SVG.",
       },
     ],
     howToTitle: "How to create an Instagram QR code",
@@ -2543,9 +2543,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Open the destination outside your own logged-in session and verify that the intended audience can view it.",
       },
       {
-        title: "Test and export",
+        title: "Preview a printable Facebook QR code",
         description:
-          "Scan the live code on a phone, then download a high-resolution PNG or scalable SVG for placement.",
+          "Scan while signed out. Use a public page link on a sign.",
       },
     ],
     howToTitle: "How to create a Facebook QR code",
@@ -2744,9 +2744,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Add the URL to the generator. Only official YouTube domains are accepted for this focused QR type.",
       },
       {
-        title: "Scan before publishing",
+        title: "Preview a printable YouTube QR code",
         description:
-          "Confirm the correct content opens on mobile, then customize and download the PNG or SVG file.",
+          "Scan the final YouTube QR code and play the first few seconds if it points to a video. For a printed tutorial or exhibit, use SVG and add the video title so people can find it by search.",
       },
     ],
     howToTitle: "How to create a YouTube QR code",
@@ -2946,9 +2946,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Scan the live preview and verify the correct public TikTok destination opens before distributing the code.",
       },
       {
-        title: "Customize and export",
+        title: "Make a printable TikTok QR code",
         description:
-          "Keep strong contrast, choose error correction for the placement, and download PNG or print-ready SVG.",
+          "Use a signed-out phone to scan the downloaded TikTok QR code. If you are printing a sign, link to the public profile for future posts or to a specific public video for that campaign.",
       },
     ],
     howToTitle: "How to create a TikTok QR code",
@@ -3148,9 +3148,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "The generator confirms the destination uses an official LinkedIn domain before creating the preview.",
       },
       {
-        title: "Test and download",
+        title: "Test the public LinkedIn destination",
         description:
-          "Scan while signed out when public access matters, then export PNG for digital use or SVG for print.",
+          "Scan while signed out. On a résumé, print your profile URL beside the SVG.",
       },
     ],
     howToTitle: "How to create a LinkedIn QR code",
@@ -3360,9 +3360,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Scan the preview to confirm the correct user, bot, channel, group, or invitation appears.",
       },
       {
-        title: "Customize and download",
+        title: "Test a printable Telegram QR code",
         description:
-          "Choose a high-contrast design, test it at the intended size, and export PNG or scalable SVG.",
+          "Scan the exported Telegram QR code with an account that is not already in the group. A shared invitation can reach its own use limit or expire. For permanent print, use a public channel link when appropriate.",
       },
     ],
     howToTitle: "How to create a Telegram QR code",
@@ -3596,9 +3596,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Enter the official Google URL and scan the live preview to confirm that it opens the intended business profile or review flow.",
       },
       {
-        title: "Download for customer touchpoints",
+        title: "Verify the review form from the customer side",
         description:
-          "Export your Google review QR code as SVG for a printed counter sign or table card. Scan the proof from the customer’s side to verify it opens the right review link.",
+          "Scan an SVG proof at the counter and confirm which Google Business Profile it opens. Use the review link for the right location and a neutral label such as “Share your experience.”",
       },
     ],
     howToTitle: "How to create a Google Review QR code",
@@ -3815,9 +3815,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Enter the menu destination and scan the preview on a phone to check readability, loading speed, and current pricing.",
       },
       {
-        title: "Download for tables and signs",
+        title: "Check the restaurant menu from a guest’s seat",
         description:
-          "Use SVG to place a restaurant menu QR code in your table-card design. Keep the blank border intact and scan a proof from a seated guest’s distance.",
+          "Use SVG for a table card. Scan at the real viewing distance and over mobile data. Check the current prices and verify the menu opens without asking for a private file account.",
       },
     ],
     howToTitle: "How to create a menu QR code",
@@ -4027,9 +4027,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Enter the open.spotify.com URL and scan the live preview to make sure it reaches the exact audio or profile you intend.",
       },
       {
-        title: "Customize and export",
+        title: "Confirm the Spotify track or playlist",
         description:
-          "Choose readable colors, test the finished code on multiple devices, and download a PNG or scalable SVG.",
+          "Scan the exported QR code and compare the title and artist or playlist owner with your intended destination. Use a visible title for printed materials so listeners can also find it by search.",
       },
     ],
     howToTitle: "How to create a Spotify QR code",
@@ -4239,9 +4239,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Paste the URL, then scan the preview and carefully confirm the PayPal account, amount, currency, and payment purpose.",
       },
       {
-        title: "Download and test again",
+        title: "Confirm the PayPal recipient before printing",
         description:
-          "Export PNG or SVG, scan the final asset before publishing, and keep payment descriptions clear wherever it appears.",
+          "Open the exported PayPal QR code on a phone. Check the recipient or checkout details on the destination page without completing a payment. Print a label describing what the payment is for.",
       },
     ],
     howToTitle: "How to create a PayPal QR code",
@@ -4459,9 +4459,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Enter the direct HTTPS link ending in .pdf, then scan the preview on another device to confirm public access.",
       },
       {
-        title: "Download for print or screens",
+        title: "Check that readers can open the hosted PDF",
         description:
-          "For a printable PDF QR code, use SVG for the artwork and check the file opens over mobile data. Print a short fallback address beside the code if the document is important.",
+          "Scan the final PDF QR code over mobile data and check that the direct link opens without signing in. Use SVG for the printed layout and keep a readable fallback address for important documents.",
       },
     ],
     howToTitle: "How to create a PDF QR code",
@@ -4651,9 +4651,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Check that a compatible phone shows the correct calendar title, time, duration, location, and description.",
       },
       {
-        title: "Customize and download",
+        title: "Test a printable event QR code",
         description:
-          "Keep the design readable, export PNG or SVG, and test the downloaded file at its intended print size.",
+          "Scan the exported event QR code on a guest phone and check the name, date, time, and venue before saving. For guest responses, label and print a separate code that opens a registration or RSVP page.",
       },
     ],
     howToTitle: "How to create a QR code for an event",
@@ -4864,9 +4864,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Scan the live preview and confirm the calendar app shows the correct date, duration, location, and description.",
       },
       {
-        title: "Customize and download",
+        title: "Test a printable calendar event QR code",
         description:
-          "Choose a readable design, export PNG or SVG, and test the final asset on the devices your audience is likely to use.",
+          "Scan the calendar event QR code on the phones your guests use. Confirm the calendar shows the intended date and local time before printing the invitation.",
       },
     ],
     howToTitle: "How to create a calendar QR code",
@@ -5100,9 +5100,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Paste the URL, confirm the preview updates, and choose a high-contrast design that suits the invitation without reducing scan reliability.",
       },
       {
-        title: "Test before sending invitations",
+        title: "Make a test RSVP as a guest",
         description:
-          "Scan the exported PNG or SVG from a printed proof, submit a test response, and confirm the organizer receives it correctly.",
+          "Scan the exported RSVP QR code from a printed invitation, submit a test response as a guest, and check the organizer receives it. Add a short RSVP address beside the code for guests who cannot scan.",
       },
     ],
     howToTitle: "How to create an RSVP QR code",
@@ -5333,9 +5333,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Paste the link, scan the preview, and confirm the intended audience can open and submit the form.",
       },
       {
-        title: "Download for your touchpoint",
+        title: "Submit a test response from the exported QR",
         description:
-          "Export a Google Forms QR code as SVG for a poster or PNG for a slide. If the code is for event registration, check that a guest can reach the confirmation screen.",
+          "Check the posted Google Forms QR code as a member of the intended audience. Use SVG for a poster or PNG for a slide. Confirm from the form’s responses that the test submission arrived.",
       },
     ],
     howToTitle: "How to create a Google Forms QR code",
@@ -5555,9 +5555,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Enter the official URL and test the preview while signed out if anonymous viewing should be possible.",
       },
       {
-        title: "Export the QR asset",
+        title: "Verify the shared document’s permissions",
         description:
-          "Customize with strong contrast, then download PNG for digital use or SVG for crisp professional printing.",
+          "Scan the exported Google Docs QR code while signed out or using a reader account. Confirm people have the intended access. Choose SVG if the code will go on printed handouts.",
       },
     ],
     howToTitle: "How to create a Google Docs QR code",
@@ -5772,9 +5772,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Enter the URL, scan the preview, and make sure the intended image opens without authentication.",
       },
       {
-        title: "Download and test the QR code",
+        title: "Check that the QR code opens the hosted image",
         description:
-          "Export PNG or SVG, then scan the final asset at the size and distance planned for its placement.",
+          "Scan the final PNG or SVG in a private browser and check that the image loads without a login. For a display, use a public image URL you can keep available after printing.",
       },
     ],
     howToTitle: "How to create an image QR code",
@@ -5990,9 +5990,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Paste the link and scan the preview on another device to confirm the file opens without a private login.",
       },
       {
-        title: "Customize and export",
+        title: "Test the hosted MP3 link from the printed QR",
         description:
-          "Choose a high-contrast design, download PNG or SVG, and test the placed code before distribution.",
+          "Scan the exported audio QR code over mobile data. Check that the direct file opens and plays without a login. Use SVG for a printed audio guide and include a brief label describing the recording.",
       },
     ],
     howToTitle: "How to create an MP3 QR code",
@@ -6000,7 +6000,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Turn an MP3 audio link into a QR code for listeners. Host the recording at a direct public URL first, then create, customize, and test a free static QR code. WAV, OGG, M4A, AAC, FLAC, and WebM links also work; Qraftt does not upload, host, or stream audio files.",
     label: "Audio QR Generator",
     metaDescription:
-      "Create a QR code for music, a podcast, or a voice recording. Paste a public MP3 or other supported audio link and download a free PNG or SVG.",
+      "Create a static QR code for a hosted MP3, podcast clip, or voice recording. Paste the direct public audio link and download free PNG or SVG.",
     related: [
       "spotify-qr-code-generator",
       "image-qr-code-generator",
@@ -6203,9 +6203,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Paste the destination, scan the preview, and check permissions plus readability on a phone.",
       },
       {
-        title: "Export the finished QR code",
+        title: "Check that the right worksheet opens",
         description:
-          "Choose safe colors, download PNG or SVG, and test the final placement before sharing it widely.",
+          "Scan with a reader account. Check the correct sheet opens. Download PNG or SVG.",
       },
     ],
     howToTitle: "How to create a QR code for a spreadsheet",
@@ -6213,7 +6213,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Make a QR code for an Excel file, CSV, ODS, or Google Sheets link with this spreadsheet QR code generator. Qraftt validates the URL and renders a static QR code without fetching, reading, hosting, or editing the file.",
     label: "Spreadsheet QR Generator",
     metaDescription:
-      "Use our free Spreadsheet QR code generator for a public Excel, CSV, ODS, or Google Sheets URL, then customize and download PNG or SVG.",
+      "Use this free Spreadsheet QR code generator for one shared Google Sheet or public Excel, CSV, or ODS link. Download PNG or SVG.",
     related: [
       "google-docs-qr-code-generator",
       "image-qr-code-generator",
@@ -6410,9 +6410,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Enter the URL and scan the preview while signed out or with a separate account to confirm the intended experience.",
       },
       {
-        title: "Customize and export",
+        title: "Test the invitation with a new Discord account",
         description:
-          "Use strong contrast, download PNG or SVG, and test the final code before displaying it publicly.",
+          "Scan from outside the server. Check the invite’s expiration before printing the SVG.",
       },
     ],
     howToTitle: "How to create a Discord QR code",
@@ -6420,7 +6420,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Use this Discord QR code generator for a supported invite, server, or channel URL. Qraftt validates the direct destination and renders a static QR code without a Qraftt redirect, account integration, membership approval, or scan tracking. Make a QR code for a Discord invite and check whether the invitation expires.",
     label: "Discord QR Generator",
     metaDescription:
-      "Use our free Discord QR code generator for an official invite, server, or channel URL, then customize the design and download PNG or SVG.",
+      "Use this free Discord QR code generator for an invite, server, or channel link. Download a customized PNG or SVG.",
     related: [
       "telegram-qr-code-generator",
       "facebook-qr-code-generator",
@@ -6622,9 +6622,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Paste the link, scan the preview, and confirm the correct listing, seller context, and country store open.",
       },
       {
-        title: "Download the finished code",
+        title: "Verify the Amazon listing in the target market",
         description:
-          "Customize for clear scanning, export PNG or SVG, and test the final asset before distribution.",
+          "Scan the exported Amazon QR code on a guest phone. Confirm the correct regional store and product variant appear before using it on a printed insert.",
       },
     ],
     howToTitle: "How to create an Amazon QR code",
@@ -6819,9 +6819,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Scan the live preview on a phone and confirm the intended public destination opens correctly.",
       },
       {
-        title: "Customize and export",
+        title: "Verify the Snapchat profile link",
         description:
-          "Choose a readable design, then download PNG for digital material or SVG for scalable print use.",
+          "Scan to check the public profile opens. Print the username beside the SVG.",
       },
     ],
     howToTitle: "How to create a Snapchat QR code",
@@ -6829,7 +6829,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Use this Snapchat QR code generator to turn an official profile, Lens, Spotlight, or supported shared destination URL into a customizable code. The link is validated and rendered as a static QR code, with no account connection or signup. Make a Snapchat profile QR code and test the destination before sharing.",
     label: "Snapchat QR Generator",
     metaDescription:
-      "Use our free Snapchat QR code generator for an official profile, Lens, Spotlight, or shared link. Customize, test, and download PNG or SVG.",
+      "Use this free Snapchat QR code generator for a public profile, Lens, or Spotlight link. Download PNG or SVG for sharing and print.",
     related: [
       "instagram-qr-code-generator",
       "tiktok-qr-code-generator",
@@ -7025,9 +7025,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Paste the link and scan the preview to confirm the correct publisher, app, region, and store open.",
       },
       {
-        title: "Download for promotion",
+        title: "Check the app listing on the intended device",
         description:
-          "Customize with strong contrast, export PNG or SVG, and test the final code on the target platform.",
+          "Scan the exported QR code on the target platform and confirm the correct App Store or Google Play listing. If you print separate codes for each store, label them clearly.",
       },
     ],
     howToTitle: "How to create an App Store or Google Play QR code",

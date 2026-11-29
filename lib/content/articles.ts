@@ -375,6 +375,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "How to diagnose a code that stopped working",
         id: "diagnose",
         paragraphs: [
+          "If an old QR code stopped working after a site move, compare the decoded address with the old address in your site records. Restore that path or redirect it on your site if you control it. Test an existing printed copy before replacing it.",
           "First, scan the code with a reader that displays the decoded content before opening it. If it cannot decode at all, try the original digital file; a successful digital scan points to print damage, size, contrast, or lighting. If the payload decodes, copy the URL into a browser and inspect the error.",
           "A domain or page error needs a website fix. A permission screen needs a public-sharing change. A third-party redirect warning belongs to the dynamic provider. This layered check tells you whether the QR image must be replaced or the destination can be repaired without reprinting.",
         ],
@@ -697,7 +698,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         ],
       },
       {
-        heading: "Choose a logo size that keeps the QR code readable",
+        heading: "Check that a custom center logo stays readable",
         id: "safe-logo-size",
         paragraphs: [
           "The center is generally the safest location because it stays away from the three large finder patterns in the corners and the timing patterns that help a scanner understand the grid. Never cover a finder pattern, and avoid dragging artwork toward an edge simply to create a more unusual composition.",
@@ -813,6 +814,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Match the level to the environment",
         id: "match-environment",
         paragraphs: [
+          "When comparing QR code error correction levels H and M, keep the message and print dimensions the same for both proofs. If H requires more modules at that size, each square gets smaller. Check whether the added redundancy helps under the conditions you expect.",
           "For high error correction (H), make a second proof at the same dimensions using your original level. Compare the two on the phones you expect people to use. If H produces noticeably smaller squares and reads more slowly, try shortening the payload or enlarging the print.",
           "Consider how the code will be used. A digital code displayed at a generous size on a bright screen faces different risks from a label on outdoor equipment, a menu wiped several times a day, or packaging that can crease. Choose extra redundancy when partial physical damage is plausible, then increase print dimensions if the symbol becomes visibly denser.",
           "Error correction does not solve glare, weak foreground-to-background contrast, missing quiet space, camera blur, or a destination that no longer works. Those are separate layers of the scan experience. Address each directly rather than increasing the level and assuming the result is protected.",
@@ -893,6 +895,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Verify the payload before styling",
         id: "verify-payload",
         paragraphs: [
+          "To check if a QR code works, look at the link shown by the camera preview, then open it in a private browser if it is a destination you trust. Confirm the page, account, and action match what the printed label promises.",
           "To test a QR code online or on a phone, verify both the decoded content and the action it opens; a successful decode alone does not prove the destination works.",
           "Start with the plain generated code and scan it using a camera or reader that lets you inspect the decoded value. Confirm every character, especially domain names, phone country codes, WiFi network names, email recipients, dates, and geographic coordinates. Validation can catch malformed input, but it cannot know whether a public destination is the one you intended.",
           "For a URL, open the complete path and let every redirect finish. Test while signed out or in a private browser window so your own account does not hide a permission problem. For structured actions such as SMS, phone, email, calendar, and vCard, check the prepared fields before approving the action on the device.",
@@ -1006,6 +1009,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Judge contrast across the whole design",
         id: "whole-design-contrast",
         paragraphs: [
+          "For QR code foreground and background contrast, try a grayscale proof at print size. Check the lightest corner of the QR pattern against the darkest part of its background, then scan under the lighting where it will be used.",
           "Check the lightest part of the foreground against the darkest part of the background. This matters especially for gradients: a design can look strong at one corner while modules nearly disappear at another. Finder-pattern colors, inner eyes, outer eyes, and body modules all need to remain distinct.",
           "Screen brightness can disguise a weak palette. Test a screenshot or export on a dim phone, an ordinary office printer, and the intended material. If a grayscale version makes the modules blend into the background, the palette has little safety margin even if it scans under ideal conditions.",
         ],
