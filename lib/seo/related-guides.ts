@@ -16,7 +16,8 @@ export const generatorRelatedGuides: Partial<
   "qr-code-generator": [
     { href: "/blog/how-to-create-a-qr-code", title: "How to create a QR code" },
     { href: "/blog/how-to-add-a-logo-to-a-qr-code", title: "How to add a logo to a QR code" },
-    { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
+    { href: "/blog/qr-code-size-guide", title: "Choose the best QR code size for printing" },
+    { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code before printing" },
     { href: "/blog/do-qr-codes-expire", title: "Do QR codes expire?" },
     { href: "/blog/how-to-create-an-mp3-qr-code", title: "Make a QR code for an MP3 or audio link" },
     { href: "/blog/how-to-create-a-qr-code-menu-for-a-restaurant", title: "Create a restaurant menu QR code" },
@@ -38,7 +39,7 @@ export const generatorRelatedGuides: Partial<
       href: "/blog/how-to-create-a-vcard-qr-code-for-a-digital-business-card",
       title: "How to create a vCard QR code for a business card",
     },
-    { href: "/blog/qr-code-size-guide", title: "QR code size guide for print" },
+    { href: "/blog/qr-code-size-guide", title: "Choose a QR code size for your business card" },
     { href: "/blog/how-to-test-a-qr-code", title: "Test contact details after scanning" },
   ],
   "audio-qr-code-generator": [

@@ -74,14 +74,13 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "qr-code-generator": {
     badge: "30 QR types · Logo support · No signup",
     faq: [
-      { question: "Can I create a custom QR code with a logo?", answer: "Yes, customize colors, patterns and a logo, then export a static PNG or SVG." },
       {
         question: "Is this QR code generator free with no signup?",
         answer:
           "Yes—Qraftt is free to use without signup, a subscription, a watermark, or a scan limit. Create, customize, and download as many static QR codes as you need.",
       },
       {
-        question: "Can I add a logo to my QR code for free?",
+        question: "Can I create a custom QR code with a logo for free?",
         answer:
           "Yes—you can upload a logo locally, adjust its size, and remove or replace it without an account. Qraftt applies high error correction while a logo is present, but you should still test the final design before publishing.",
       },
@@ -111,9 +110,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "No—downloaded static QR codes encode their destination directly. They do not use a Qraftt redirect, and Qraftt does not receive or track scans of those codes.",
       },
       {
-        question: "Should I download PNG or SVG?",
+        question: "Should I download PNG or SVG for printing a QR code?",
         answer:
-          "Choose PNG for websites, documents, and everyday sharing. For a high-resolution QR code for print, use SVG: its vector artwork scales without pixelation. If your printer requires PNG, export at a size appropriate for the final layout and avoid enlarging a small raster image. Always test a proof at the intended size.",
+          "Choose PNG for websites, documents, and everyday sharing. For print, an SVG keeps the QR pattern sharp at any size. If your printer requires PNG, export at a size appropriate for the final layout and avoid enlarging a small raster image. Always test a proof at the intended size.",
       },
       {
         question: "How do I keep a customized QR code easy to scan?",
@@ -234,10 +233,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a QR code",
     introduction:
-      "Create a free QR code with no signup for 30 useful formats, including URLs, WiFi, WhatsApp, contacts, files, and social profiles. Add a logo, choose colors, frames, patterns, and error correction, then download a static PNG or SVG that encodes your content directly without a Qraftt redirect. Customize your QR code with a logo and colors, or download a vector SVG for print.",
+      "Create a free QR code with no signup for 30 useful formats, including URLs, WiFi, WhatsApp, contacts, files, and social profiles. Add a logo, choose colors, frames, patterns, and error correction, then download a static PNG or SVG that encodes your content directly without a Qraftt redirect.",
     label: "QR Code Generator",
     metaDescription:
-      "Use Qraftt’s free QR code generator with no signup to create 30 static QR types, add a logo, customize the design, and download PNG or SVG.",
+      "Use a free QR code generator with no signup. Add a logo to 30 static QR types and download PNG or scalable SVG for print.",
     related: [
       "url-qr-code-generator",
       "wifi-qr-code-generator",
@@ -283,8 +282,11 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "wifi-qr-code-generator": {
     badge: "Fast guest WiFi access",
     faq: [
-      { question: "How do I create a WiFi QR code?", answer: "Enter the network name, security type and password, then download and test the code." },
-      { question: "Can I make a QR code to connect to WiFi?", answer: "Yes, compatible phones can offer to join the encoded network." },
+      {
+        question: "How do I make a printable WiFi QR code?",
+        answer:
+          "Enter the exact network name, security type, and password. Download SVG for a sign or table card, then test a printed copy with a phone that has never joined the network.",
+      },
       {
         question: "Can someone scanning it see the password?",
         answer:
@@ -411,17 +413,17 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a WiFi QR code",
     introduction:
-      "Make a WiFi QR code for guests by entering your exact network name (SSID), security type, and password. On compatible iPhone and Android devices, scanning can offer to connect to the network without typing the password. Use a separate guest network when possible. The static QR code stores the connection details; Qraftt processes preview and export requests on its server. Create a WiFi QR code for a guest network sign or download a printable SVG for your reception area.",
+      "Use this free WiFi QR code generator with no signup. Enter your exact guest network name (SSID), security type, and password. On compatible iPhone and Android devices, scanning can offer to connect to the network without typing the password. Use a separate guest network when possible. The static QR code stores the connection details; Qraftt processes preview and export requests on its server.",
     label: "WiFi QR Generator",
     metaDescription:
-      "Create a WiFi QR code for guests from your SSID and password. Compatible phones can scan to connect. WPA/WPA2, WEP, open and hidden networks. Free PNG or SVG.",
+      "Use a free WiFi QR code generator with no signup. Create a printable WiFi QR code for guests and download it as PNG or SVG.",
     related: [
       "qr-code-generator",
       "menu-qr-code-generator",
       "whatsapp-qr-code-generator",
       "text-qr-code-generator",
     ],
-    seoTitle: "Free WiFi QR Code Generator for Guest Access",
+    seoTitle: "Free WiFi QR Code Generator for Guest Networks",
     slug: "wifi-qr-code-generator",
     type: "wifi",
     topic: "wireless network access",
@@ -451,7 +453,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "whatsapp-qr-code-generator": {
     badge: "Open a chat in one scan",
     faq: [
-      { question: "How do I make a QR code for WhatsApp?", answer: "Enter the international phone number and optional message, then test the chat link." },
+      {
+        question: "How do I make a QR code for WhatsApp?",
+        answer: "Enter the international phone number and optional message, then test the chat link.",
+      },
       {
         question: "Does scanning send the WhatsApp message automatically?",
         answer:
@@ -675,7 +680,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I create a vCard QR code?", answer: "Enter the contact details, generate the code and test importing the contact." },
+      {
+        question: "How do I create a vCard QR code?",
+        answer: "Enter the contact details, generate the code and test importing the contact.",
+      },
       {
         question: "What information can the vCard include?",
         answer:
@@ -859,10 +867,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a vCard QR code",
     introduction:
-      "Create a vCard QR code to share a contact from a business card, badge, résumé, or printed handout. Add a name, company, job title, phone, email, and website. Qraftt renders a static QR code without signup, redirects, or scan tracking; previews and exports are processed on its server. Use the contact QR code on a digital or printed business card, and test contact import before printing.",
+      "Use this vCard QR code generator to share a saveable contact on a business card, badge, résumé, or handout. Add a name, company, job title, phone, email, and website. Qraftt renders a static QR code without signup, redirects, or scan tracking; previews and exports are processed on its server.",
     label: "vCard QR Generator",
     metaDescription:
-      "Create a free vCard QR code for business cards or contact sharing. Add your name, phone and email, then download PNG or SVG with no signup.",
+      "Use a free vCard QR code generator to put a saveable contact on a business card. Add your name, phone, and email, then download PNG or SVG.",
     related: [
       "whatsapp-qr-code-generator",
       "email-qr-code-generator",
@@ -936,7 +944,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I convert a website link to a QR code?", answer: "Paste the public URL, customize the design and download the code." },
+      {
+        question: "How do I convert a website link to a QR code?",
+        answer: "Paste the public URL, customize the design and download the code.",
+      },
       {
         question: "How do I generate a QR code for a URL?",
         answer:
@@ -1146,7 +1157,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "Can I use a QR text generator offline after downloading?", answer: "The downloaded symbol contains the plain text itself and compatible scanners can read it without internet access." },
+      {
+        question: "Can I use a QR text generator offline after downloading?",
+        answer: "The downloaded symbol contains the plain text itself and compatible scanners can read it without internet access.",
+      },
       {
         question: "How do I convert text to a QR code?",
         answer:
@@ -1278,7 +1292,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a text QR code",
     introduction:
-      "Use this text QR code generator to turn plain text into a static symbol that can be read without visiting a website. This text to QR code workflow stores the message directly and works well for short instructions, references, labels, and offline information. Create a QR code from text for short offline instructions or a reference number.",
+      "Use this text QR code generator to turn plain text into a static symbol that can be read without visiting a website. This text to QR code workflow stores the message directly and works well for short instructions, references, labels, and offline information.",
     label: "Text QR Generator",
     metaDescription:
       "Convert text to a QR code for free. Encode notes, messages, or instructions that can be read offline. Customize and download PNG or SVG with no signup.",
@@ -1354,7 +1368,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I create a QR code for an email address?", answer: "Enter the recipient and optional subject and message to prepare an editable email draft." },
+      {
+        question: "How do I create a QR code for an email address?",
+        answer: "Enter the recipient and optional subject and message to prepare an editable email draft.",
+      },
       {
         question: "Does scanning send the email automatically?",
         answer:
@@ -1572,7 +1589,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "Can I create a QR code for texting?", answer: "Enter the international phone number and optional message to open a draft on compatible phones." },
+      {
+        question: "Can I create a QR code for texting?",
+        answer: "Enter the international phone number and optional message to open a draft on compatible phones.",
+      },
       {
         question: "Will scanning send the SMS immediately?",
         answer:
@@ -1785,7 +1805,6 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I create a QR code for a phone number?", answer: "Enter the international number and test that the phone dialer opens correctly." },
       {
         question: "Does scanning call the number automatically?",
         answer:
@@ -2003,7 +2022,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I make a QR code for a location?", answer: "Enter latitude and longitude and test the resulting geo link." },
+      {
+        question: "How do I make a QR code for a location?",
+        answer: "Enter latitude and longitude and test the resulting geo link.",
+      },
       {
         question: "What information does a location QR code contain?",
         answer:
@@ -2145,7 +2167,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a location QR code",
     introduction:
-      "Use this location QR code generator to share exact latitude and longitude for a venue, entrance, meeting point, delivery location, or travel destination. Qraftt validates the coordinates and creates a standard static geo URI locally without relying on one map provider or tracking anyone’s location. Create a coordinates QR code for a meeting point and test it in the intended map app.",
+      "Use this location QR code generator to make a QR code for a location such as a venue entrance or meeting point using its latitude and longitude. Qraftt validates the coordinates and creates a standard static geo URI locally without relying on one map provider or tracking anyone’s location.",
     label: "Location QR Generator",
     metaDescription:
       "Use our free location QR code generator to share exact latitude and longitude in a standard geo URI. Customize, test, and download PNG or SVG.",
@@ -2220,7 +2242,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I make a QR code for my Instagram profile?", answer: "Enter your username or official profile URL and test the resulting link." },
+      {
+        question: "How do I make a QR code for my Instagram profile?",
+        answer: "Enter your username or official profile URL and test the resulting link.",
+      },
       {
         question: "Should I enter an Instagram username or full URL?",
         answer:
@@ -2405,7 +2430,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "Can I use a Facebook account QR code generator for a business page?", answer: "Yes, enter the official public Facebook page URL." },
+      {
+        question: "Can I use a Facebook account QR code generator for a business page?",
+        answer: "Yes, enter the official public Facebook page URL.",
+      },
       {
         question: "Can I use a Facebook username or page URL?",
         answer:
@@ -2588,7 +2616,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I make a QR code for a YouTube video?", answer: "Paste the public video URL and download the static QR code." },
+      {
+        question: "How do I make a QR code for a YouTube video?",
+        answer: "Paste the public video URL and download the static QR code.",
+      },
       {
         question: "Which YouTube links can I use?",
         answer:
@@ -3385,7 +3416,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "google-review-qr-code-generator": {
     badge: "Direct Google review destination",
     faq: [
-      { question: "How do I get a QR code for Google reviews?", answer: "Copy your business review request link and generate a static code." },
+      {
+        question: "How do I get a QR code for Google reviews?",
+        answer: "Copy your business review request link and generate a static code.",
+      },
       {
         question: "Where do I get my Google review link?",
         answer:
@@ -3647,7 +3681,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I create a QR code for a menu?", answer: "Publish the menu online, paste its public link and test the downloaded code." },
+      {
+        question: "How do I create a QR code for a menu?",
+        answer: "Publish the menu online, paste its public link and test the downloaded code.",
+      },
       {
         question: "Does Qraftt host my restaurant menu?",
         answer:
@@ -3785,7 +3822,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a menu QR code",
     introduction:
-      "Create a restaurant menu QR code that takes guests to a public digital menu, hosted PDF, or ordering page. Qraftt validates the link and renders a static QR code. Scans open the destination directly, with no signup, menu-file upload, or Qraftt redirect. Make a QR code for a restaurant menu and test the menu link on a guest phone.",
+      "Create a restaurant menu QR code that takes guests to a public digital menu, hosted PDF, or ordering page. Qraftt validates the link and renders a static QR code. Scans open the destination directly, with no signup, menu-file upload, or Qraftt redirect.",
     label: "Menu QR Generator",
     metaDescription:
       "Use our free menu QR code generator to link a public digital menu, PDF, or ordering page, then customize and download PNG or SVG.",
@@ -3862,7 +3899,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I create a QR code for a Spotify playlist?", answer: "Copy the official playlist link and paste it into the generator." },
+      {
+        question: "How do I create a QR code for a Spotify playlist?",
+        answer: "Copy the official playlist link and paste it into the generator.",
+      },
       {
         question: "How do I generate a QR code for a Spotify playlist?",
         answer:
@@ -4282,8 +4322,14 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "Is there a free QR code generator for PDF files?", answer: "Yes, paste a direct public PDF URL to generate a static code." },
-      { question: "How do I convert a PDF link to a QR code?", answer: "Host the PDF first, paste its direct link and test access before printing." },
+      {
+        question: "Is there a free QR code generator for PDF files?",
+        answer: "Yes, paste a direct public PDF URL to generate a static code.",
+      },
+      {
+        question: "How do I convert a PDF link to a QR code?",
+        answer: "Host the PDF first, paste its direct link and test access before printing.",
+      },
       {
         question: "Does Qraftt upload or host my PDF?",
         answer:
@@ -4420,7 +4466,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a PDF QR code",
     introduction:
-      "Generate a QR code for a public PDF document, such as a brochure, restaurant menu, guide, résumé, or catalog. First host the PDF at a direct public URL ending in .pdf, then paste that link to create and test a static code. Qraftt does not upload, copy, host, or serve the PDF file itself. Turn a hosted PDF link into a QR code for a printed handout or product manual.",
+      "Generate a QR code for a public PDF document, such as a brochure, restaurant menu, guide, résumé, or catalog. First host the PDF at a direct public URL ending in .pdf, then paste that link to create and test a static code. Qraftt does not upload, copy, host, or serve the PDF file itself. For printed manuals, use a public URL you can keep active across updates.",
     label: "PDF QR Generator",
     metaDescription:
       "Create a free PDF QR code from a public document link. No PDF upload to Qraftt: paste the direct .pdf URL, test the scan, and download PNG or SVG.",
@@ -4690,7 +4736,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "Can I create a QR code for a calendar event?", answer: "Enter the event details and test calendar import on a compatible device." },
+      {
+        question: "Can I create a QR code for a calendar event?",
+        answer: "Enter the event details and test calendar import on a compatible device.",
+      },
       {
         question: "What does a calendar QR code contain?",
         answer:
@@ -4895,7 +4944,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I make a QR code for wedding RSVP?", answer: "Paste the public response page link and test it before printing invitations." },
+      {
+        question: "How do I make a QR code for wedding RSVP?",
+        answer: "Paste the public response page link and test it before printing invitations.",
+      },
       {
         question: "Does Qraftt collect or store RSVP responses?",
         answer:
@@ -5143,7 +5195,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I link a QR code to Google Forms?", answer: "Copy the published respondent URL, paste it into the generator and test the form as a visitor." },
+      {
+        question: "How do I link a QR code to Google Forms?",
+        answer: "Copy the published respondent URL, paste it into the generator and test the form as a visitor.",
+      },
       {
         question: "Which Google Forms links are accepted?",
         answer:
@@ -5362,7 +5417,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I create a QR code for a Google Doc?", answer: "Paste the document sharing URL and confirm visitors have permission." },
+      {
+        question: "How do I create a QR code for a Google Doc?",
+        answer: "Paste the document sharing URL and confirm visitors have permission.",
+      },
       {
         question: "How do I generate a QR code for a Google Doc?",
         answer:
@@ -5580,7 +5638,6 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I convert an image link to a QR code?", answer: "Use a public direct image URL; the code stores the link rather than the image itself." },
       {
         question: "Does Qraftt upload or host images?",
         answer:
@@ -5722,7 +5779,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an image QR code",
     introduction:
-      "Use this image QR code generator to share a photo or picture that already has a public direct URL. It works as a photo QR code generator for any supported direct photo link. Qraftt accepts links ending in PNG, JPG, JPEG, WebP, GIF, or AVIF and renders a static QR code for the address. It does not upload, host, store, or edit the destination image. Turn a public picture link into a QR code for a printed display.",
+      "Use this image QR code generator to turn a public picture link into a QR code. It works as a photo QR code generator for any supported direct photo link. Qraftt accepts links ending in PNG, JPG, JPEG, WebP, GIF, or AVIF and renders a static QR code for the address. It does not upload, host, store, or edit the destination image.",
     label: "Image QR Generator",
     metaDescription:
       "Use our free image QR code generator and photo QR code generator to link a public PNG, JPG, WebP, GIF, or AVIF, then download PNG or SVG.",
@@ -5798,8 +5855,14 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I create a QR code for music?", answer: "Paste a public direct MP3 or supported audio file link, then customize and download the code." },
-      { question: "Can I use the MP3 QR generator free of charge?", answer: "Yes, you can create a static code for a hosted audio link without signup." },
+      {
+        question: "How do I create a QR code for music?",
+        answer: "Paste a public direct MP3 or supported audio file link, then customize and download the code.",
+      },
+      {
+        question: "Can I make a free QR code for an MP3 file?",
+        answer: "Yes, you can create a static code for a hosted audio link without signup.",
+      },
       {
         question: "Does Qraftt upload or stream the recording?",
         answer:
@@ -5934,10 +5997,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an MP3 QR code",
     introduction:
-      "Turn an MP3 audio link into a QR code for listeners. Host the recording at a direct public URL first, then create, customize, and test a free static QR code. WAV, OGG, M4A, AAC, FLAC, and WebM links also work; Qraftt does not upload, host, or stream audio files. Make a QR code for a song or MP3 recording using its public direct audio link.",
+      "Turn an MP3 audio link into a QR code for listeners. Host the recording at a direct public URL first, then create, customize, and test a free static QR code. WAV, OGG, M4A, AAC, FLAC, and WebM links also work; Qraftt does not upload, host, or stream audio files.",
     label: "Audio QR Generator",
     metaDescription:
-      "Create a free MP3 QR code from a public audio URL. Supports WAV, OGG, M4A, AAC, FLAC and WebM links. Customize and download PNG or SVG.",
+      "Create a QR code for music, a podcast, or a voice recording. Paste a public MP3 or other supported audio link and download a free PNG or SVG.",
     related: [
       "spotify-qr-code-generator",
       "image-qr-code-generator",
@@ -6001,7 +6064,6 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I create a QR code for Google Sheets?", answer: "Paste the shared spreadsheet URL and verify access permissions." },
       {
         question: "How do I create a QR code for an Excel spreadsheet?",
         answer:
@@ -6148,7 +6210,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a QR code for a spreadsheet",
     introduction:
-      "Use this spreadsheet QR code generator for a public Excel, CSV, ODS, or Google Sheets destination. Qraftt validates the URL and renders a static QR code without fetching, reading, hosting, or editing the file. Create a QR code for an Excel file or Google Sheets link and verify visitor permissions.",
+      "Make a QR code for an Excel file, CSV, ODS, or Google Sheets link with this spreadsheet QR code generator. Qraftt validates the URL and renders a static QR code without fetching, reading, hosting, or editing the file.",
     label: "Spreadsheet QR Generator",
     metaDescription:
       "Use our free Spreadsheet QR code generator for a public Excel, CSV, ODS, or Google Sheets URL, then customize and download PNG or SVG.",
@@ -6830,7 +6892,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
-      { question: "How do I create a QR code for an app download?", answer: "Paste the official Apple App Store or Google Play listing URL." },
+      {
+        question: "How do I create a QR code for an app download?",
+        answer: "Paste the official Apple App Store or Google Play listing URL.",
+      },
       {
         question: "Which app store links are accepted?",
         answer:
