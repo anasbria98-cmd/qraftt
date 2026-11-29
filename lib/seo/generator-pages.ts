@@ -1261,7 +1261,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         title: "Check readability",
         description:
-          "Review spelling, line breaks, and length while the live QR preview updates locally in your browser.",
+          "Review spelling, line breaks, and length while the live QR preview updates when you make changes.",
       },
       {
         title: "Test and download",
@@ -1365,7 +1365,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Are email addresses or messages stored by Qraftt?",
         answer:
-          "No. The mailto destination is assembled and encoded locally in your browser, then stored directly in the downloaded static QR code.",
+          "No. The mailto destination is assembled from your fields and processed to render the static QR code, which stores the destination directly.",
       },
       {
         question: "Do I need an email app or account?",
@@ -2325,7 +2325,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an Instagram QR code",
     introduction:
-      "Create a static Instagram QR code from a username or official profile URL. Qraftt checks the direct instagram.com address and saves it locally. You can then connect printed material to your account.",
+      "Create a static Instagram QR code from a username or official profile URL. Qraftt checks the direct instagram.com address and renders a static QR code for it. You can then connect printed material to your account.",
     label: "Instagram QR Generator",
     metaDescription:
       "Use our free Instagram QR code generator to link a username or public profile, customize the design, and download PNG or SVG.",
@@ -2509,7 +2509,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Facebook QR code",
     introduction:
-      "Use this Facebook QR code generator for a public profile, business page, group, event, or post. Enter a username or official URL. Qraftt checks the direct destination and creates the static result locally without redirects or tracking parameters.",
+      "Use this Facebook QR code generator for a public profile, business page, group, event, or post. Enter a username or official URL. Qraftt checks the direct destination and renders a static QR code without redirects or tracking parameters.",
     label: "Facebook QR Generator",
     metaDescription:
       "Use our free Facebook QR code generator to link a public profile, page, group, event, or post, then customize and download PNG or SVG.",
@@ -2706,7 +2706,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a YouTube QR code",
     introduction:
-      "Use this YouTube QR code generator to share a public video, channel, playlist, Short, or live-stream link without making people type a long URL. Qraftt accepts official YouTube destinations and creates the static result locally with no upload, Qraftt redirect, or scan tracking.",
+      "Use this YouTube QR code generator to share a public video, channel, playlist, Short, or live-stream link without making people type a long URL. Qraftt accepts official YouTube destinations and renders a static QR code with no video upload, Qraftt redirect, or scan tracking.",
     label: "YouTube QR Generator",
     metaDescription:
       "Create a free YouTube video QR code for a video, Short, playlist, channel, or live stream. Paste the link, customize, and download PNG or SVG.",
@@ -2908,7 +2908,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a TikTok QR code",
     introduction:
-      "Use this TikTok QR code generator to share a public profile or official video link without asking people to type a username or long URL. Qraftt checks the TikTok destination and creates the static result locally with no account integration, redirect, or scan tracking.",
+      "Use this TikTok QR code generator to share a public profile or official video link without asking people to type a username or long URL. Qraftt checks the TikTok destination and renders a static QR code with no account integration, redirect, or scan tracking.",
     label: "TikTok QR Generator",
     metaDescription:
       "Use our free TikTok QR code generator for a username, public profile, or video link. Customize, test, and download the QR code as PNG or SVG.",
@@ -3110,7 +3110,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a LinkedIn QR code",
     introduction:
-      "Use this LinkedIn QR code generator for a profile, company page, post, or another official LinkedIn URL. Qraftt validates the domain and encodes the complete destination locally without account access, scan tracking, or a Qraftt redirect.",
+      "Use this LinkedIn QR code generator for a profile, company page, post, or another official LinkedIn URL. Qraftt validates the domain and renders a static QR code for the complete destination without account access, scan tracking, or a Qraftt redirect.",
     label: "LinkedIn QR Generator",
     metaDescription:
       "Use our free LinkedIn QR code generator to link a public profile, company page, or post, then customize and download PNG or SVG.",
@@ -3322,7 +3322,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Telegram QR code",
     introduction:
-      "Use this Telegram QR code generator to share a public profile, bot, group, channel, or official invitation link. Qraftt turns a username into a direct t.me address or accepts an official Telegram URL, then creates the static result locally with no redirect or scan tracking.",
+      "Use this Telegram QR code generator to share a public profile, bot, group, channel, or official invitation link. Qraftt turns a username into a direct t.me address or accepts an official Telegram URL, then renders a static QR code with no redirect or scan tracking.",
     label: "Telegram QR Generator",
     metaDescription:
       "Use our free Telegram QR code generator for a profile, group, channel, bot, or official invite link. Customize, test, and download PNG or SVG.",
@@ -3554,7 +3554,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Google Review QR code",
     introduction:
-      "Use this free Google Review QR code generator with no signup to send customers to the review flow for the correct Google Business Profile. Qraftt validates the official Google destination and encodes it locally in a static QR code, so scans open Google directly without exposing review activity to Qraftt or relying on a Qraftt redirect.",
+      "Use this free Google Review QR code generator with no signup to send customers to the review flow for the correct Google Business Profile. Qraftt validates the official Google destination and renders it as a static QR code, so scans open Google directly without exposing review activity to Qraftt or relying on a Qraftt redirect.",
     label: "Google Review QR Generator",
     metaDescription:
       "Create a free Google Review QR code from your Google Business Profile review link. Customize it for cards, receipts, or signs. Download PNG or SVG.",
@@ -3977,7 +3977,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Spotify QR code",
     introduction:
-      "Use this Spotify QR code generator for a track, album, playlist, artist, podcast show, or episode. Qraftt validates and encodes the open.spotify.com destination locally, so scans go directly to Spotify without a Qraftt redirect or account integration.",
+      "Use this Spotify QR code generator for a track, album, playlist, artist, podcast show, or episode. Qraftt validates the open.spotify.com destination and renders a static QR code for it, so scans go directly to Spotify without a Qraftt redirect or account integration.",
     label: "Spotify QR Generator",
     metaDescription:
       "Use our free Spotify QR code generator for a track, album, playlist, artist, show, or episode, then customize and download PNG or SVG.",
@@ -4189,7 +4189,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a PayPal QR code",
     introduction:
-      "Use this PayPal QR code generator to share an official PayPal.Me profile, payment, checkout, donation, or hosted-button link. Scanning opens that PayPal destination for review. Qraftt creates the static code locally and never processes payments, verifies transactions, receives funds, or handles account credentials.",
+      "Use this PayPal QR code generator to share an official PayPal.Me profile, payment, checkout, donation, or hosted-button link. Scanning opens that PayPal destination for review. Qraftt renders a static QR code for the payment link and never processes payments, verifies transactions, receives funds, or handles account credentials.",
     label: "PayPal QR Generator",
     metaDescription:
       "Use our free PayPal QR code generator for an official payment, PayPal.Me, checkout, or donation link. Customize, test, and download PNG or SVG.",
@@ -4268,7 +4268,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Does Qraftt upload or host my PDF?",
         answer:
-          "No—Qraftt does not upload or host PDF files. The document must already have a public URL ending in .pdf, which Qraftt validates and encodes locally.",
+          "No—Qraftt does not upload or host PDF files. The document must already have a public URL ending in .pdf, which Qraftt validates and processes to render a static QR code.",
       },
       {
         question: "What makes a PDF URL public?",
@@ -5263,7 +5263,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Google Forms QR code",
     introduction:
-      "Use this Google Forms QR code generator to turn an official respondent link into a customizable static code. It works for surveys, registrations, feedback forms, questionnaires, sign-ups, and classroom activities. Qraftt validates and encodes the destination locally without creating, hosting, or managing the form.",
+      "Use this Google Forms QR code generator to turn an official respondent link into a customizable static code. It works for surveys, registrations, feedback forms, questionnaires, sign-ups, and classroom activities. Qraftt validates the destination and renders a static QR code without creating, hosting, or managing the form.",
     label: "Google Forms QR Generator",
     metaDescription:
       "Create a free Google Forms QR code for a survey, RSVP, registration, or feedback form. Use a public respondent link and download PNG or SVG.",
@@ -5481,7 +5481,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Google Docs QR code",
     introduction:
-      "Use this Google Docs QR code generator to share a supported document URL from print or digital material. Qraftt validates the docs.google.com destination and builds the static code locally without copying, uploading, hosting, or editing the document.",
+      "Use this Google Docs QR code generator to share a supported document URL from print or digital material. Qraftt validates the docs.google.com destination and renders a static QR code without copying, uploading, hosting, or editing the document.",
     label: "Google Docs QR Generator",
     metaDescription:
       "Use our free Google Docs QR code generator to share an official document link, customize the design, and download PNG or SVG.",
@@ -5560,7 +5560,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Does Qraftt upload or host images?",
         answer:
-          "No. The image must already have a public direct URL. Qraftt encodes that address locally and never receives or stores the image file.",
+          "No. The image must already have a public direct URL. Qraftt renders a static QR code for that address and never receives or stores the image file.",
       },
       {
         question: "Which image formats are accepted?",
@@ -5698,7 +5698,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an image QR code",
     introduction:
-      "Use this image QR code generator to share a photo or picture that already has a public direct URL. It works as a photo QR code generator for any supported direct photo link. Qraftt accepts links ending in PNG, JPG, JPEG, WebP, GIF, or AVIF and encodes the address locally. It does not upload, host, store, or edit the destination image.",
+      "Use this image QR code generator to share a photo or picture that already has a public direct URL. It works as a photo QR code generator for any supported direct photo link. Qraftt accepts links ending in PNG, JPG, JPEG, WebP, GIF, or AVIF and renders a static QR code for the address. It does not upload, host, store, or edit the destination image.",
     label: "Image QR Generator",
     metaDescription:
       "Use our free image QR code generator and photo QR code generator to link a public PNG, JPG, WebP, GIF, or AVIF, then download PNG or SVG.",
@@ -6121,7 +6121,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a QR code for a spreadsheet",
     introduction:
-      "Use this spreadsheet QR code generator for a public Excel, CSV, ODS, or Google Sheets destination. Qraftt validates and encodes the URL locally without fetching, reading, hosting, or editing the file.",
+      "Use this spreadsheet QR code generator for a public Excel, CSV, ODS, or Google Sheets destination. Qraftt validates the URL and renders a static QR code without fetching, reading, hosting, or editing the file.",
     label: "Spreadsheet QR Generator",
     metaDescription:
       "Use our free Spreadsheet QR code generator for a public Excel, CSV, ODS, or Google Sheets URL, then customize and download PNG or SVG.",
@@ -6328,7 +6328,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Discord QR code",
     introduction:
-      "Use this Discord QR code generator for a supported invite, server, or channel URL. Qraftt validates and encodes the direct destination locally without a Qraftt redirect, account integration, membership approval, or scan tracking.",
+      "Use this Discord QR code generator for a supported invite, server, or channel URL. Qraftt validates the direct destination and renders a static QR code without a Qraftt redirect, account integration, membership approval, or scan tracking.",
     label: "Discord QR Generator",
     metaDescription:
       "Use our free Discord QR code generator for an official invite, server, or channel URL, then customize the design and download PNG or SVG.",
@@ -6540,7 +6540,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an Amazon QR code",
     introduction:
-      "Use this Amazon QR code generator for a public product, wish list, registry, storefront, or other supported page on an official regional domain. Qraftt validates and encodes the direct URL locally; it does not sell products, process purchases, or use an Amazon API.",
+      "Use this Amazon QR code generator for a public product, wish list, registry, storefront, or other supported page on an official regional domain. Qraftt validates the direct URL and renders a static QR code; it does not sell products, process purchases, or use an Amazon API.",
     label: "Amazon QR Generator",
     metaDescription:
       "Use our free Amazon QR code generator for an official product, storefront, or amzn.to link, then customize and download PNG or SVG.",
@@ -6607,7 +6607,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Does Qraftt access my Snapchat account?",
         answer:
-          "No. No login or account connection is used. The public Snapchat URL is validated and encoded locally in the static QR code.",
+          "No. No login or account connection is used. The public Snapchat URL is validated and processed to render a static QR code.",
       },
       {
         question: "Do I need a Snapchat account to open the QR code?",
@@ -6737,7 +6737,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a Snapchat QR code",
     introduction:
-      "Use this Snapchat QR code generator to turn an official profile, Lens, Spotlight, or supported shared destination URL into a customizable code. The link is validated and encoded locally, with no account connection or signup.",
+      "Use this Snapchat QR code generator to turn an official profile, Lens, Spotlight, or supported shared destination URL into a customizable code. The link is validated and rendered as a static QR code, with no account connection or signup.",
     label: "Snapchat QR Generator",
     metaDescription:
       "Use our free Snapchat QR code generator for an official profile, Lens, Spotlight, or shared link. Customize, test, and download PNG or SVG.",
