@@ -15,7 +15,7 @@ export function PremiumPromo() {
           <ButtonLink className="premium-promo-button" href="#qr-generator" variant="light"><T text="Create Your QR Code" />{" "}<span aria-hidden="true">→</span>
           </ButtonLink>
           <ul className="premium-promo-notes" aria-label="Qraftt design benefits">
-            <li><T text="Created locally" /></li>
+            <li><T text="Static QR codes" /></li>
             <li><T text="Scan-safe controls" /></li>
             <li><T text="PNG & SVG" /></li>
           </ul>
@@ -29,7 +29,7 @@ export function PremiumPromo() {
               priority={false}
               sizes="(min-width: 1440px) 720px, (min-width: 1024px) 52vw, 100vw"
               src="/images/qraftt-premium-sculpture.webp"
-              unoptimized
+              quality={70}
               width={1448}
             />
           </div>
