@@ -14,6 +14,7 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import {
   generatorPages,
+  generatorPageList,
   type GeneratorPageContent,
 } from "@/lib/seo/generator-pages";
 import {
@@ -98,6 +99,9 @@ function createPageSchema(
 export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
   const topic = page.topic ?? page.label;
   const relatedGuides = generatorRelatedGuides[page.slug] ?? [];
+  const visibleGeneratorLinks = page.slug === "qr-code-generator"
+    ? generatorPageList.filter((generator) => generator.slug !== page.slug).map((generator) => generator.slug)
+    : page.related;
   const breadcrumbs: BreadcrumbItem[] = [
     { href: "/", label: "Home" },
     ...(page.slug === "qr-code-generator"
@@ -288,11 +292,15 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
         <Container>
           <SectionHeading
             eyebrow="Keep creating"
-            title="Related QR generators"
-            description="Choose another focused generator for the information you need to share next."
+            title={page.slug === "qr-code-generator" ? "Explore all QR code generators" : "Related QR generators"}
+            description={
+              page.slug === "qr-code-generator"
+                ? "Browse every supported QR format, from WiFi and contact cards to PDFs, audio, menus, and social profiles."
+                : "Choose another focused generator for the information you need to share next."
+            }
           />
-          <nav aria-label="Related QR generators" className="seo-related-grid">
-            {page.related.map((slug) => {
+          <nav aria-label={page.slug === "qr-code-generator" ? "All QR code generators" : "Related QR generators"} className="seo-related-grid">
+            {visibleGeneratorLinks.map((slug) => {
               const related = generatorPages[slug];
               return (
                 <Link href={`/${related.slug}`} key={related.slug}>
