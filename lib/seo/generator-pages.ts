@@ -1274,14 +1274,14 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Use this text QR code generator to turn plain text into a static symbol that can be read without visiting a website. This text to QR code workflow stores the message directly and works well for short instructions, references, labels, and offline information.",
     label: "Text QR Generator",
     metaDescription:
-      "Use our free Text QR code generator to encode notes or instructions for offline reading, then customize and download PNG or SVG.",
+      "Convert text to a QR code for free. Encode notes, messages, or instructions that can be read offline. Customize and download PNG or SVG with no signup.",
     related: [
       "qr-code-generator",
       "url-qr-code-generator",
       "email-qr-code-generator",
       "sms-qr-code-generator",
     ],
-    seoTitle: "Free Text QR Code Generator — Works Offline",
+    seoTitle: "Free Text to QR Code Generator — No Signup",
     slug: "text-qr-code-generator",
     type: "text",
     useCases: [
@@ -2709,14 +2709,14 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Use this YouTube QR code generator to share a public video, channel, playlist, Short, or live-stream link without making people type a long URL. Qraftt accepts official YouTube destinations and creates the static result locally with no upload, Qraftt redirect, or scan tracking.",
     label: "YouTube QR Generator",
     metaDescription:
-      "Use our free YouTube QR code generator to share a video, channel, Short, playlist, or live stream. Customize, test, and download PNG or SVG.",
+      "Create a free YouTube video QR code for a video, Short, playlist, channel, or live stream. Paste the link, customize, and download PNG or SVG.",
     related: [
       "tiktok-qr-code-generator",
       "instagram-qr-code-generator",
       "facebook-qr-code-generator",
       "url-qr-code-generator",
     ],
-    seoTitle: "Free YouTube QR Code Generator for Videos",
+    seoTitle: "Free YouTube Video QR Code Generator",
     slug: "youtube-qr-code-generator",
     type: "youtube",
     useCases: [
@@ -3557,7 +3557,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Use this free Google Review QR code generator with no signup to send customers to the review flow for the correct Google Business Profile. Qraftt validates the official Google destination and encodes it locally in a static QR code, so scans open Google directly without exposing review activity to Qraftt or relying on a Qraftt redirect.",
     label: "Google Review QR Generator",
     metaDescription:
-      "Use our free Google Review QR code generator with no signup to turn an official Business Profile review link into a customizable PNG or SVG.",
+      "Create a free Google Review QR code from your Google Business Profile review link. Customize it for cards, receipts, or signs. Download PNG or SVG.",
     related: [
       "event-qr-code-generator",
       "location-qr-code-generator",
@@ -3565,7 +3565,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "menu-qr-code-generator",
       "whatsapp-qr-code-generator",
     ],
-    seoTitle: "Free Google Review QR Code Generator — No Signup",
+    seoTitle: "Free Google Review QR Code Generator for Businesses",
     slug: "google-review-qr-code-generator",
     type: "google-review",
     topic: "Google Review QR code",
@@ -5266,7 +5266,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Use this Google Forms QR code generator to turn an official respondent link into a customizable static code. It works for surveys, registrations, feedback forms, questionnaires, sign-ups, and classroom activities. Qraftt validates and encodes the destination locally without creating, hosting, or managing the form.",
     label: "Google Forms QR Generator",
     metaDescription:
-      "Use our free Google Forms QR code generator to share a public form or survey link, customize the design, and download PNG or SVG.",
+      "Create a free Google Forms QR code for a survey, RSVP, registration, or feedback form. Use a public respondent link and download PNG or SVG.",
     related: [
       "google-docs-qr-code-generator",
       "calendar-qr-code-generator",
@@ -5274,7 +5274,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "google-review-qr-code-generator",
       "rsvp-qr-code-generator",
     ],
-    seoTitle: "Free Google Forms QR Code Generator — No Signup",
+    seoTitle: "Free Google Forms QR Code Generator for Surveys",
     slug: "google-forms-qr-code-generator",
     type: "google-forms",
     useCases: [
