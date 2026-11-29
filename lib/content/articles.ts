@@ -2009,7 +2009,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
     ],
     title: "How to Create a QR Code for a PDF for Free",
     updatedAt: "2026-09-03",
-  },,
+  },
   "how-to-create-an-mp3-qr-code": {
     "description": "Learn how to make a free MP3 QR code from a public audio link, test playback on phones, and print a reliable static QR code without uploading audio to Qraftt.",
     "excerpt": "Turn a publicly hosted MP3 into a scannable link for a voice message, music sample, lesson, or audio guide—without confusing a QR code with audio hosting.",
@@ -2167,7 +2167,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         "label": "Chrome for Developers — Autoplay policy"
       }
     ]
-  }
+  },
 };
 
 const relatedArticleSlugs: Record<
