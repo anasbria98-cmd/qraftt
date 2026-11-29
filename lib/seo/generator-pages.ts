@@ -112,7 +112,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Should I download PNG or SVG?",
         answer:
-          "Choose PNG for websites, documents, and everyday sharing. Choose SVG when you need artwork that stays sharp at any size, especially for professional printing.",
+          "Choose PNG for websites, documents, and everyday sharing. For a high-resolution QR code for print, use SVG: its vector artwork scales without pixelation. If your printer requires PNG, export at a size appropriate for the final layout and avoid enlarging a small raster image. Always test a proof at the intended size.",
       },
       {
         question: "How do I keep a customized QR code easy to scan?",
