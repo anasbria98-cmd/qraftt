@@ -60,7 +60,8 @@ export type BlogArticleSlug =
   | "how-to-create-a-vcard-qr-code-for-a-digital-business-card"
   | "how-to-create-a-qr-code-menu-for-a-restaurant"
   | "how-to-create-a-qr-code-for-a-google-form"
-  | "how-to-create-a-qr-code-for-a-pdf";
+  | "how-to-create-a-qr-code-for-a-pdf"
+  | "how-to-create-an-mp3-qr-code";
 
 export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
   "how-to-create-a-qr-code": {
@@ -2008,7 +2009,165 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
     ],
     title: "How to Create a QR Code for a PDF for Free",
     updatedAt: "2026-09-03",
-  },
+  },,
+  "how-to-create-an-mp3-qr-code": {
+    "description": "Learn how to make a free MP3 QR code from a public audio link, test playback on phones, and print a reliable static QR code without uploading audio to Qraftt.",
+    "excerpt": "Turn a publicly hosted MP3 into a scannable link for a voice message, music sample, lesson, or audio guide—without confusing a QR code with audio hosting.",
+    "image": {
+      "alt": "Illustration of choosing QR content, creating a code and testing a scan",
+      "height": 630,
+      "src": "/images/blog/how-to-create-a-qr-code.svg",
+      "width": 1200
+    },
+    "generators": [
+      {
+        "description": "Paste a direct public MP3 or other supported audio-file URL and export a QR image.",
+        "href": "/audio-qr-code-generator",
+        "label": "Create a free MP3 QR code"
+      },
+      {
+        "description": "Link to a public listening page when you do not have a direct audio-file URL.",
+        "href": "/url-qr-code-generator",
+        "label": "Create a website URL QR code"
+      },
+      {
+        "description": "Share a track or playlist on the official Spotify website instead of a raw audio file.",
+        "href": "/spotify-qr-code-generator",
+        "label": "Create a Spotify QR code"
+      }
+    ],
+    "publishedAt": "2026-11-29",
+    "readingMinutes": 7,
+    "slug": "how-to-create-an-mp3-qr-code",
+    "title": "How to Create an MP3 QR Code for Free",
+    "updatedAt": "2026-11-29",
+    "sections": [
+      {
+        "id": "quick-answer",
+        "heading": "The quick answer: use a public MP3 URL",
+        "paragraphs": [
+          "To create an MP3 QR code for free, first put the recording on a stable HTTPS host and obtain its public direct file link. Open that link in a private browser window to check that other people can access it. Paste the URL into Qraftt's Audio QR Code Generator, customize the appearance, download the static PNG or SVG, and test the scan on a separate phone.",
+          "An ordinary QR code stores the web address of the audio file, not the MP3 bytes. That means the person scanning needs internet access to retrieve the recording. Qraftt does not host, upload, or stream the audio file: it generates a QR symbol containing the URL."
+        ],
+        "contextualLinks": [
+          {
+            "href": "/audio-qr-code-generator",
+            "label": "Open the free MP3 QR Code Generator",
+            "description": "Start with a public audio-file link; no account is required to download the QR code."
+          }
+        ]
+      },
+      {
+        "id": "choose-a-link",
+        "heading": "Direct MP3 file, listening page, or music platform?",
+        "paragraphs": [
+          "Choose the destination based on what your listener should see. A direct MP3 URL points to a hosted audio file and may open a player or a download depending on the browser and the host's response headers. A public listening page includes its own play button, artwork, or instructions, but is not the same as a direct MP3 file.",
+          "For a raw audio file, use Qraftt's Audio generator, which accepts public URLs ending in MP3, WAV, OGG, M4A, AAC, FLAC, or WebM. For a podcast website or a custom audio landing page, use the general URL generator. For music on Spotify or YouTube, use the corresponding platform generator. Qraftt does not convert an offline audio file into a hosted URL."
+        ],
+        "bullets": [
+          "Direct file: use an HTTPS link to a publicly accessible MP3 or supported audio format.",
+          "Listening page: use a normal URL QR code for a public page with a play button.",
+          "Streaming platform: choose a Spotify or YouTube QR code for an official destination.",
+          "Avoid private dashboard links, expiring file-sharing URLs, or destinations that require sign-in."
+        ]
+      },
+      {
+        "id": "prepare-hosting",
+        "heading": "Step 1: host and test the recording",
+        "paragraphs": [
+          "Upload the recording to a website or audio-file host you control. Keep the filename and public URL stable, and make sure visitors can open the exact link without belonging to your organization or logging into your account. If your host serves the file as a forced attachment, visitors may download it instead of hearing it in a browser player.",
+          "Test with an incognito window and at least one mobile device. Check the response with normal mobile data rather than only your office WiFi. A common mistake is to copy the edit or share-management address instead of the actual public file URL."
+        ],
+        "bullets": [
+          "Use HTTPS and a public, durable link ending in a supported audio extension.",
+          "Confirm it works while signed out and from a second phone.",
+          "Check that playback or download behavior matches what you want.",
+          "Compress large files where practical while keeping speech and music intelligible."
+        ]
+      },
+      {
+        "id": "create-and-download",
+        "heading": "Step 2: create and download your audio QR code",
+        "paragraphs": [
+          "Open the Audio QR Code Generator and paste the tested file URL. Qraftt validates the supported address format, then renders the QR preview and export. You can change colors, frames, patterns, and add an optional logo. These preview and export requests are processed by Qraftt's rendering server; the audio recording itself stays on the host you chose.",
+          "Keep the QR pattern dark against a light background, leave an unobstructed quiet zone, and avoid oversized logos. Download PNG for common documents and screens or SVG for scalable printing. Before you share or print many copies, scan the exported file at its final size."
+        ],
+        "contextualLinks": [
+          {
+            "href": "/audio-qr-code-generator",
+            "label": "Make your audio QR code",
+            "description": "Use the live generator for a public MP3, WAV, OGG, M4A, AAC, FLAC, or WebM link."
+          }
+        ]
+      },
+      {
+        "id": "test-real-phones",
+        "heading": "Step 3: test playback after scanning",
+        "paragraphs": [
+          "Scan with a current iPhone and Android device if possible. Confirm that the QR code opens the intended destination, the correct recording loads, the listener can see playback controls, and the file is not blocked by a permissions prompt. Browsers, operating systems, and web hosts can handle audio differently.",
+          "A QR scan does not guarantee automatic sound playback. Most users should expect to tap Play when the destination opens. For printed materials, put a small descriptive label such as 'Scan to listen to the guide' next to the code rather than promising autoplay."
+        ]
+      },
+      {
+        "id": "keep-it-working",
+        "heading": "Does an MP3 QR code expire or stop working?",
+        "paragraphs": [
+          "A downloaded static QR code does not have a built-in expiry date. It contains the URL as it existed when the symbol was created. If you delete the recording, revoke public access, change the file URL, or let the hosting expire, the printed QR code can still be scanned but the audio destination may fail.",
+          "You can update audio at the same unchanged URL if your hosting setup supports that workflow. If the public address changes, generate and publish a new QR code. Qraftt does not track scans of its downloaded static QR codes, and you cannot edit a printed QR destination inside Qraftt after exporting it."
+        ],
+        "contextualLinks": [
+          {
+            "href": "/blog/do-qr-codes-expire",
+            "label": "Do QR codes expire?",
+            "description": "Understand why static codes last but the destination they point to may not."
+          }
+        ]
+      },
+      {
+        "id": "mp3-faq",
+        "heading": "MP3 QR code questions",
+        "paragraphs": [
+          "The most common problems come from the audio link and the host's permissions rather than the QR pattern itself. Test the destination first, then test the printed code."
+        ],
+        "faqs": [
+          {
+            "question": "Can I upload an MP3 directly to Qraftt?",
+            "answer": "No. Qraftt's Audio QR tool accepts a public direct audio-file URL. Upload or host the recording elsewhere first; Qraftt does not store or stream your MP3."
+          },
+          {
+            "question": "Can I convert an MP3 into a QR code for free?",
+            "answer": "Yes. Host the MP3 at a stable public URL, paste that direct link into Qraftt's free Audio QR generator, and download a static PNG or SVG."
+          },
+          {
+            "question": "Will an audio QR code play the recording automatically?",
+            "answer": "Not necessarily. The scan opens the URL; phone and browser settings and the host determine whether playback starts, needs a tap, or results in a download."
+          },
+          {
+            "question": "Can I use an MP3 QR code for a voice note or language lesson?",
+            "answer": "Yes, if the recording is published at a public supported audio-file URL. First test playback on the devices your audience uses."
+          },
+          {
+            "question": "What happens if I move or delete the MP3?",
+            "answer": "The old QR code still contains its original URL, but that address may stop working. Keep the URL stable or generate a new QR code for the new location."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.qrcode.com/en/howto/generate.html",
+        "label": "DENSO WAVE — Generating a QR Code"
+      },
+      {
+        "href": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Disposition",
+        "label": "MDN — Content-Disposition and download handling"
+      },
+      {
+        "href": "https://developer.chrome.com/blog/autoplay/",
+        "label": "Chrome for Developers — Autoplay policy"
+      }
+    ]
+  }
 };
 
 const relatedArticleSlugs: Record<
@@ -2095,6 +2254,11 @@ const relatedArticleSlugs: Record<
     "qr-code-size-guide",
     "how-to-test-a-qr-code",
     "qr-code-color-contrast-guide",
+  ],
+  "how-to-create-an-mp3-qr-code": [
+    "how-to-test-a-qr-code",
+    "do-qr-codes-expire",
+    "how-to-create-a-qr-code",
   ],
 };
 
