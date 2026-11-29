@@ -329,6 +329,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Static codes do not depend on a QR provider",
         id: "static-codes",
         paragraphs: [
+          "Do free QR codes expire after printing? A free static QR code has no expiry date. Scan an old copy and check what the camera displays. If the URL appears correctly, check whether the page or invitation is still active before replacing the print.",
           "A static URL QR code stores the destination itself. When someone scans it, the scanner reads that address and offers to open it. The generator does not need to stay online after the file is downloaded, and there is no subscription check built into the symbol.",
           "Static does not mean the destination is permanent. If you encode https://example.com/menu and later delete that page, the QR code still decodes correctly—it simply points to a page that no longer works. Keeping the same stable URL while updating its content is the most practical way to preserve long-lived printed codes.",
         ],
@@ -453,7 +454,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         },
       },
       {
-        heading: "When static is the stronger choice",
+        heading: "When to use a static QR code",
         id: "choose-static",
         paragraphs: [
           "Static codes are a good fit when the content is final, the destination is stable, or the code should work without an ongoing QR vendor. Examples include WiFi access, plain text, phone and email actions, vCards, permanent website addresses, and documents hosted at a URL you control.",
@@ -476,7 +477,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         ],
       },
       {
-        heading: "A static code can still point to changeable content",
+        heading: "Can a static QR code be edited after printing?",
         id: "stable-url-strategy",
         paragraphs: [
           "If you control a website, encode a stable URL on your own domain and manage changes there. For example, yoursite.com/summer-menu can remain printed while you update the page or configure a server-side redirect under your control. The QR image stays static, but your web architecture provides flexibility.",
@@ -517,7 +518,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
   },
   "qr-code-size-guide": {
     description:
-      "Choose a practical QR code size for labels, cards, menus, flyers, posters, and signs while protecting module clarity and quiet space.",
+      "Choose a QR code size for business cards, stickers, and posters. Check print resolution, keep the quiet zone clear, and test an actual-size proof.",
     excerpt:
       "There is no single correct QR size. Use payload density, print quality, distance, material, and testing to choose one that scans reliably.",
     image: {
@@ -592,7 +593,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         ],
       },
       {
-        heading: "Choose the right export and production method",
+        heading: "Choose QR code print resolution and file format",
         id: "export-and-print",
         paragraphs: [
           "SVG is the safest format for professional printing because module edges remain crisp when the artwork is scaled. PNG works well for screens and office documents when used at sufficient resolution. Do not enlarge a small screenshot, apply smoothing, round the entire image, or convert it through a tool that introduces blur.",
@@ -696,7 +697,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         ],
       },
       {
-        heading: "Keep the logo centered and conservatively sized",
+        heading: "Choose a logo size that keeps the QR code readable",
         id: "safe-logo-size",
         paragraphs: [
           "The center is generally the safest location because it stays away from the three large finder patterns in the corners and the timing patterns that help a scanner understand the grid. Never cover a finder pattern, and avoid dragging artwork toward an edge simply to create a more unusual composition.",
@@ -812,6 +813,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Match the level to the environment",
         id: "match-environment",
         paragraphs: [
+          "For high error correction (H), make a second proof at the same dimensions using your original level. Compare the two on the phones you expect people to use. If H produces noticeably smaller squares and reads more slowly, try shortening the payload or enlarging the print.",
           "Consider how the code will be used. A digital code displayed at a generous size on a bright screen faces different risks from a label on outdoor equipment, a menu wiped several times a day, or packaging that can crease. Choose extra redundancy when partial physical damage is plausible, then increase print dimensions if the symbol becomes visibly denser.",
           "Error correction does not solve glare, weak foreground-to-background contrast, missing quiet space, camera blur, or a destination that no longer works. Those are separate layers of the scan experience. Address each directly rather than increasing the level and assuming the result is protected.",
         ],
@@ -828,6 +830,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Balance payload length, density, and size",
         id: "balance-density",
         paragraphs: [
+          "Start with the shortest payload that still delivers the right action. A business-card QR code with a phone number and email can be less dense than one with a long address and multiple contact fields.",
           "Shorter payloads generally need fewer modules. For a web destination, remove unnecessary tracking parameters or use a stable path on a domain you control. For contact or calendar information, include the fields people genuinely need instead of filling every optional property. Do not use an untrusted shortener simply to shrink a code; the reliability of that redirect becomes part of the scan path.",
           "If a high correction level produces a dense symbol, allocate more physical space rather than forcing it into a small label. Export SVG for professional print so the module edges remain sharp, preserve the quiet zone, and avoid image-processing steps that introduce blur or antialiasing around the grid.",
         ],
@@ -921,6 +924,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Cover devices, cameras, and apps",
         id: "device-coverage",
         paragraphs: [
+          "If a QR code is not scanning on iPhone or Android, try a clearly printed code you already know works with the same camera. If the other code scans, recheck the proof for glare, focus, low contrast, or a cropped border. If neither scans, check the camera settings or try another phone.",
           "Use more than one phone model and include both iOS and Android when they represent the audience. Older or lower-cost cameras can have more difficulty with dense modules, glare, autofocus, and low light. If the content relies on an installed app, also test what happens when that app is absent.",
           "Different scanners can interpret structured payloads differently. A calendar reader may display times in another zone, a contact app may rearrange fields, and a desktop computer may not have a phone or SMS handler. Define the supported experience before testing so platform limitations are not confused with an invalid QR symbol.",
         ],
@@ -1010,6 +1014,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "Use gradients conservatively",
         id: "safe-gradients",
         paragraphs: [
+          "To check whether a QR code on a dark background is readable, make a dark-on-light control using the same payload, size and finish. If only the control scans reliably, use a light panel around the code and preserve the quiet zone inside it.",
           "A simple gradient between two dark foreground colors is safer than one that crosses through pale or highly saturated areas. Keep the background uniform and light. Avoid gradients that create a bright stripe through a finder pattern or make one region of the data grid substantially weaker than the rest.",
           "Gradient direction changes which modules receive each color. Re-test whenever endpoints or direction change, and inspect the actual SVG as well as the raster PNG. Color-management and print conversion can shift values, especially when a design moves from an RGB screen workflow to commercial printing.",
         ],

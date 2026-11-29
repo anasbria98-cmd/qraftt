@@ -32,6 +32,7 @@ export const generatorRelatedGuides: Partial<
   ],
   "wifi-qr-code-generator": [
     { href: "/blog/how-to-create-a-wifi-qr-code", title: "How to create a WiFi QR code" },
+    { href: "/blog/qr-code-size-guide", title: "Choose a QR code size for a guest WiFi sign" },
     { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
   ],
   "vcard-qr-code-generator": [
