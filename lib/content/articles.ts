@@ -556,10 +556,10 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         ],
       },
       {
-        heading: "Practical starting sizes",
+        heading: "QR code sizes for business cards, stickers, and signs",
         id: "starting-sizes",
         paragraphs: [
-          "The ranges below are conservative starting points for short URL codes with strong contrast and normal phone cameras. They are not guarantees. Dense payloads, curved surfaces, poor lighting, greater scan distance, or low-quality printing may need substantially more space.",
+          "Use the table to make a first print proof for a short URL and strong contrast. For a vCard QR code on a business card, check the export with all contact fields filled in. The same printed width can make each square smaller when the code holds more data. On a curved sticker or glossy package, test the code on the finished item.",
         ],
         table: {
           caption: "Suggested starting widths before real-world testing",
@@ -580,7 +580,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         id: "quiet-zone",
         paragraphs: [
           "QR Code specifications require a clear margin four modules wide on every side. This quiet zone helps the scanner separate the symbol from surrounding text, images, borders, and patterns. It is part of the required code area, not optional whitespace that a designer can crop away.",
-          "Because the quiet zone is measured in modules, its physical width changes with the module size. Keep it a plain light color consistent with the background and avoid placing a decorative frame inside it. When handing an SVG to a designer or printer, explicitly ask them to preserve the margin.",
+          "Measure the quiet zone from the outside edge of the pattern. If each module prints 1 mm wide, leave 4 mm of clear space on each side. A 25-module pattern at that scale takes 33 mm including both margins. Keep that margin in the SVG you send to the printer.",
         ],
       },
       {
@@ -638,7 +638,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         label: "DENSO WAVE: Common reading problems",
       },
     ],
-    title: "QR Code Size Guide",
+    title: "QR Code Size Guide for Printing",
     updatedAt: "2026-11-29",
   },
   "how-to-add-a-logo-to-a-qr-code": {
