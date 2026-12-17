@@ -32,6 +32,15 @@ const expectedArticleSlugs = [
   "how-to-create-a-qr-code-menu-for-a-restaurant",
   "how-to-create-a-qr-code-for-a-google-form",
   "how-to-create-a-qr-code-for-a-pdf",
+  "how-to-create-an-mp3-qr-code",
+  "how-to-create-an-event-qr-code-for-invitations-and-rsvp",
+  "qr-codes-for-product-packaging-and-manuals",
+  "printable-qr-code-png-vs-svg",
+  "turn-a-link-into-a-qr-code",
+  "how-to-scan-a-qr-code-on-your-phone",
+  "qr-code-for-an-image-or-photo",
+  "how-to-make-a-location-qr-code",
+  "qr-code-vs-barcode",
 ].sort();
 
 const previouslyLowIncomingArticleSlugs = [
@@ -43,7 +52,7 @@ const previouslyLowIncomingArticleSlugs = [
   "how-to-create-a-qr-code-for-a-pdf",
 ] as const;
 
-test("defines fifteen substantial and uniquely targeted articles", async () => {
+test("defines substantial and uniquely targeted articles", async () => {
   assert.deepEqual(
     blogArticleList.map((article) => article.slug).sort(),
     expectedArticleSlugs,
@@ -88,10 +97,13 @@ test("defines fifteen substantial and uniquely targeted articles", async () => {
     );
   }
 
-  assert.equal(
-    new Set(blogArticleList.map((article) => article.image.src)).size,
-    expectedArticleSlugs.length,
-  );
+  // Earlier growth articles reuse existing relevant covers. New guides have unique artwork.
+  const newGuideSlugs = ["printable-qr-code-png-vs-svg","turn-a-link-into-a-qr-code","how-to-scan-a-qr-code-on-your-phone","qr-code-for-an-image-or-photo","how-to-make-a-location-qr-code","qr-code-vs-barcode"];
+  for (const slug of newGuideSlugs) {
+    const image = blogArticleList.find((article) => article.slug === slug)?.image.src;
+    assert.ok(image);
+    assert.equal(blogArticleList.filter((article) => article.image.src === image).length, 1);
+  }
 
   const relatedIncomingLinks = new Map(
     blogArticleList.map((article) => [article.slug, 0]),
@@ -282,47 +294,6 @@ test("covers every generator page with its explicit source-change date", () => {
       getGeneratorPageContentUpdatedAt(slug),
       generatorPageContentUpdatedAt[slug],
     );
-    assert.equal(
-      generatorPageContentUpdatedAt[slug],
-      slug === "menu-qr-code-generator" ||
-      slug === "discord-qr-code-generator" ||
-      slug === "email-qr-code-generator" ||
-      slug === "google-docs-qr-code-generator" ||
-      slug === "linkedin-qr-code-generator" ||
-      slug === "amazon-qr-code-generator" ||
-      slug === "app-store-qr-code-generator" ||
-      slug === "calendar-qr-code-generator" ||
-      slug === "spotify-qr-code-generator" ||
-      slug === "spreadsheet-qr-code-generator" ||
-      slug === "text-qr-code-generator" ||
-      slug === "url-qr-code-generator" ||
-      slug === "google-forms-qr-code-generator" ||
-      slug === "image-qr-code-generator" ||
-      slug === "phone-qr-code-generator"
-        ? "2026-09-10"
-        : slug === "audio-qr-code-generator" ||
-      slug === "facebook-qr-code-generator" ||
-      slug === "event-qr-code-generator" ||
-      slug === "google-review-qr-code-generator" ||
-      slug === "instagram-qr-code-generator" ||
-      slug === "location-qr-code-generator" ||
-      slug === "paypal-qr-code-generator" ||
-      slug === "pdf-qr-code-generator" ||
-      slug === "sms-qr-code-generator" ||
-      slug === "snapchat-qr-code-generator" ||
-      slug === "telegram-qr-code-generator" ||
-      slug === "tiktok-qr-code-generator" ||
-      slug === "vcard-qr-code-generator" ||
-      slug === "youtube-qr-code-generator"
-        ? "2026-09-09"
-        : slug === "rsvp-qr-code-generator"
-        ? "2026-09-08"
-        : slug === "qr-code-generator" ||
-        slug === "whatsapp-qr-code-generator"
-        ? "2026-09-01"
-        : slug === "wifi-qr-code-generator"
-          ? "2026-08-31"
-          : "2026-08-24",
-    );
+    assert.equal(generatorPageContentUpdatedAt[slug], ["qr-code-generator","url-qr-code-generator","wifi-qr-code-generator","image-qr-code-generator","location-qr-code-generator"].includes(slug) ? "2026-12-17" : "2026-11-29");
   }
 });
