@@ -1,8 +1,8 @@
 # Qraftt
 
-> Qraftt is a free browser-based static QR code generator at https://www.qraftt.com
+> Qraftt is a free online static QR code generator at https://www.qraftt.com
 
-Qraftt supports 30 QR types, live preview, design customization, local logo use, and PNG and SVG export. QR payloads and downloads are generated locally in the browser whenever possible. No signup, subscription, account, hosted redirect, scan-tracking backend, or file hosting is required. Downloaded static QR codes encode their destination or content directly and do not depend on Qraftt after download.
+Qraftt offers 30 QR content types, live previews, custom designs, center logos, and PNG, JPG, SVG, PDF and EPS exports. Creation and exports are free, unlimited and do not require an account. Raster exports support up to 2000 × 2000 pixels. Optional accounts can save up to 100 designs with 250 MB storage. The browser prepares QR payloads; the render API processes the payload, design and optional logo to generate previews and exports. Designs are saved to an account only when the user explicitly saves them. Downloaded static codes encode their destination or content directly, do not use a Qraftt redirect, and do not depend on Qraftt after download. Static codes cannot be remotely edited and Qraftt does not track scans. Linked destinations must remain accessible. See the privacy policy for data processing details.
 
 ## Core pages
 
@@ -25,6 +25,13 @@ Qraftt supports 30 QR types, live preview, design customization, local logo use,
 ## Guides and policies
 
 - [QR code guides](https://www.qraftt.com/blog)
+- [Do QR codes expire?](https://www.qraftt.com/blog/do-qr-codes-expire)
+- [Static vs dynamic QR codes](https://www.qraftt.com/blog/static-vs-dynamic-qr-codes)
+- [Printable QR formats](https://www.qraftt.com/blog/printable-qr-code-png-vs-svg)
+- [Turn a link into a QR code](https://www.qraftt.com/blog/turn-a-link-into-a-qr-code)
+- [How to scan a QR code](https://www.qraftt.com/blog/how-to-scan-a-qr-code-on-your-phone)
+- [Restaurant menu guide](https://www.qraftt.com/blog/how-to-create-a-qr-code-menu-for-a-restaurant)
+- [WiFi guide](https://www.qraftt.com/blog/how-to-create-a-wifi-qr-code)
 - [Privacy policy](https://www.qraftt.com/privacy-policy)
 - [Terms of use](https://www.qraftt.com/terms)
 - [Cookie policy](https://www.qraftt.com/cookie-policy)
