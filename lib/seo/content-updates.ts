@@ -3,7 +3,7 @@ import type { GeneratorPageSlug } from "./generator-pages.ts";
 export const pageContentUpdatedAt = {
   about: "2026-08-24",
   contact: "2026-09-04",
-  homepage: "2026-11-29",
+  homepage: "2026-12-17",
 } as const;
 
 /**
