@@ -202,7 +202,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
     },
     generators: [
       {
-        description: "Enter the SSID, security type, and password locally in your browser.",
+        description: "Enter the SSID, security type, and password in your browser; the render API processes the QR payload.",
         href: "/wifi-qr-code-generator",
         label: "Create a WiFi QR code",
       },
@@ -244,10 +244,10 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         ],
       },
       {
-        heading: "Generate the code locally",
+        heading: "Generate and preview the code",
         id: "generate-locally",
         paragraphs: [
-          "Open the WiFi generator, enter the details, and watch the preview update. Qraftt escapes punctuation that has a special meaning in WiFi QR payloads, such as semicolons and backslashes. The completed code is created in the browser; the network name and password are not sent to a Qraftt database.",
+          "Open the WiFi generator, enter the details, and watch the preview update. Qraftt escapes punctuation that has a special meaning in WiFi QR payloads, such as semicolons and backslashes. The browser prepares the WiFi payload and sends it to the Qraftt render API for previews and exports. The render request does not save a design to your dashboard; save a design only if you intend to store those details.",
           "Choose a high-contrast foreground and background. If the code will sit near a kitchen, workshop, reception desk, or outdoor area where it may become dirty, a higher error-correction level can help—but it can also make the symbol denser, so allow more physical space.",
         ],
       },
@@ -290,7 +290,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a WiFi QR Code",
-    updatedAt: "2026-11-29",
+    updatedAt: "2026-12-17",
   },
   "do-qr-codes-expire": {
     description:
@@ -657,7 +657,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       "A logo can make a QR code recognizable, but only when its size, placement, error correction, and final testing protect the data underneath.",
     generators: [
       {
-        description: "Upload a logo locally and export the finished design as PNG or SVG.",
+        description: "Choose a logo file and export the finished design as PNG or SVG.",
         href: "/qr-code-generator",
         label: "Create a QR code with a logo",
       },
@@ -712,7 +712,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
           "There is no universal safe percentage for every QR code. Payload length, symbol version, error-correction level, module style, print size, and scanner quality all affect tolerance. Start smaller than the editor permits, increase only when necessary for recognition, and treat any logo-size warning as a reason to run more demanding tests rather than as a cosmetic suggestion.",
         ],
         note:
-          "Qraftt keeps uploaded logos in the browser. The file is used to render your preview and export; it is not uploaded to a Qraftt account or media library.",
+          "Qraftt sends the chosen logo and design to its render API for previews and exports. A render request does not save the design to your account; saving a design is an explicit action.",
       },
       {
         heading: "Choose error correction deliberately",
@@ -757,7 +757,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Add a Logo to a QR Code Safely",
-    updatedAt: "2026-11-29",
+    updatedAt: "2026-12-17",
   },
   "qr-code-error-correction-guide": {
     description:
@@ -1217,7 +1217,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         heading: "The quickest no-signup method",
         id: "direct-answer",
         paragraphs: [
-          "To create a WhatsApp QR code for free, enter a WhatsApp-registered phone number in full international format, add an optional prefilled message, preview the result, and download PNG or SVG. Qraftt creates the static code locally in your browser, requires no signup, and encodes a direct wa.me destination rather than sending scanners through a Qraftt redirect.",
+          "To create a WhatsApp QR code for free, enter a WhatsApp-registered phone number in full international format, add an optional prefilled message, preview the result, and download PNG or SVG. Qraftt creates the static code without signup and encodes a direct wa.me destination rather than sending scanners through a Qraftt redirect.",
           "When someone scans the code, WhatsApp can open the matching conversation in the installed app or hand the link to WhatsApp Web or a browser. The message is placed in the compose field for review; scanning does not send it automatically. The recipient number must have an active WhatsApp account for the intended chat to open.",
         ],
         contextualLinks: [
@@ -1331,13 +1331,13 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a WhatsApp QR Code for Free",
-    updatedAt: "2026-09-03",
+    updatedAt: "2026-12-17",
   },
   "how-to-create-a-vcard-qr-code-for-a-digital-business-card": {
     description:
       "Learn how to create a vCard QR code for a digital business card, choose useful contact fields, protect private details, and export a reliable PNG or SVG.",
     excerpt:
-      "Build a scannable digital business card that opens a saveable contact record—free, static, and created locally without signup.",
+      "Build a scannable digital business card that opens a saveable contact record—free, static, and created without signup.",
     image: {
       alt: "Digital business card with a vCard QR code and saveable contact details",
       height: 630,
@@ -1434,7 +1434,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         id: "privacy-and-static-limits",
         paragraphs: [
           "Every contact field is encoded directly inside the QR symbol. Anyone who photographs, scans, or decodes a publicly shared card can read those details, even if they never save the contact. Do not include a private home address, personal number, confidential note, password, or any information you would not publish openly.",
-          "Generation happens locally in the browser, and the downloaded code does not depend on Qraftt. However, static independence removes remote editing: if the phone number, role, email, company, or website changes, the old printed code still contains the old record. Create a replacement and update every physical and digital placement you control.",
+          "The browser prepares the vCard payload, and the render API creates the image. The downloaded code does not depend on Qraftt. However, static independence removes remote editing: if the phone number, role, email, company, or website changes, the old printed code still contains the old record. Create a replacement and update every physical and digital placement you control.",
           "A vCard QR code can be read without internet access because the contact data is inside the symbol. Opening the encoded website, sending email, calling, or synchronizing the saved contact may still require connectivity and suitable device services.",
         ],
       },
@@ -1492,7 +1492,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a vCard QR Code for a Digital Business Card",
-    updatedAt: "2026-09-03",
+    updatedAt: "2026-12-17",
   },
   "how-to-create-a-qr-code-menu-for-a-restaurant": {
     description:
@@ -1534,7 +1534,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         paragraphs: [
           "To make a QR code for a restaurant menu, publish the menu at a stable public address before creating the code for table cards.",
           "To create a QR code menu for a restaurant, publish the menu at a public mobile-friendly URL or PDF address, paste that destination into a menu QR generator, verify the live preview, customize the design, and download PNG or SVG. Place the finished code where guests can scan it comfortably and test the complete journey on real phones before printing in quantity.",
-          "Qraftt creates the static restaurant menu QR code locally in your browser without signup. The downloaded symbol stores your menu URL directly and does not rely on a Qraftt redirect. Guests still need internet access to load the external menu, and the destination must remain public, available, and readable on their device.",
+          "Qraftt creates the static restaurant menu QR code without signup. The downloaded symbol stores your menu URL directly and does not rely on a Qraftt redirect. Guests still need internet access to load the external menu, and the destination must remain public, available, and readable on their device.",
         ],
         contextualLinks: [
           {
@@ -1678,7 +1678,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a QR Code Menu for a Restaurant",
-    updatedAt: "2026-11-29",
+    updatedAt: "2026-12-17",
   },
   "how-to-create-a-qr-code-for-a-google-form": {
     description:
@@ -1720,7 +1720,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         paragraphs: [
           "To link a QR code to a Google Form, use the published respondent link rather than the editor address and test access as a visitor.",
           "To create a QR code for a Google Form, publish the form, copy its responder link rather than its editor link, paste that URL into a Google Forms QR generator, scan the preview while signed out, and download PNG or SVG. The finished code should open the page where your intended audience can answer the form—not the private workspace used to build it.",
-          "Qraftt validates supported forms.gle and public Google Forms destinations and generates the static code locally without signup. The downloaded QR stores the Google URL directly and does not depend on a Qraftt redirect. Respondents need internet access, and Google’s publishing, access, login, and response settings still determine who can open and submit the form.",
+          "Qraftt validates supported forms.gle and public Google Forms destinations and generates the static code without signup. The downloaded QR stores the Google URL directly and does not depend on a Qraftt redirect. Respondents need internet access, and Google’s publishing, access, login, and response settings still determine who can open and submit the form.",
         ],
         contextualLinks: [
           {
@@ -1855,7 +1855,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a QR Code for a Google Form",
-    updatedAt: "2026-11-29",
+    updatedAt: "2026-12-17",
   },
   "how-to-create-a-qr-code-for-a-pdf": {
     description:
@@ -1896,7 +1896,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         id: "direct-answer",
         paragraphs: [
           "To create a QR code for a PDF for free, upload the document to a trusted host you control, make the file publicly accessible, copy its direct HTTPS address ending in .pdf, paste it into a PDF QR generator, test the preview, and download PNG or SVG. The PDF itself is not stored inside the QR code because a normal document is far larger than a practical QR payload.",
-          "Qraftt creates the static code locally in your browser without signup and encodes the PDF URL directly. The downloaded symbol does not rely on a Qraftt redirect, account, or file library after export. Scanners still need internet access to retrieve the document, and the external host controls whether it previews, downloads, remains available, or requires permission.",
+          "Qraftt creates the static code without signup and encodes the PDF URL directly. The downloaded symbol does not rely on a Qraftt redirect, account, or file library after export. Scanners still need internet access to retrieve the document, and the external host controls whether it previews, downloads, remains available, or requires permission.",
         ],
         contextualLinks: [
           {
@@ -1976,7 +1976,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
         id: "privacy-and-static-limits",
         paragraphs: [
           "The PDF address is visible to anyone who scans or decodes a public QR code. Do not treat an obscure URL as access control, and do not use a public PDF QR code for confidential records, private customer files, internal manuals, or documents containing sensitive personal information. Apply appropriate permissions at the host when access must be restricted.",
-          "Qraftt generates the link and image locally but does not control the external file. Your hosting provider may log visits, set cookies, require login, enforce download rules, or remove content under its own terms. Review that provider’s privacy and availability behavior before distributing the code.",
+          "Qraftt prepares the link in the browser and renders the image through its API, but does not control the external file. Your hosting provider may log visits, set cookies, require login, enforce download rules, or remove content under its own terms. Review that provider’s privacy and availability behavior before distributing the code.",
           "The static code keeps the original URL permanently. It cannot provide a Qraftt-managed redirect, replace the destination remotely, restore an expired link, or report scan analytics. If the destination changes, generate a new code and replace all affected copies.",
         ],
       },
@@ -2039,7 +2039,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a QR Code for a PDF for Free",
-    updatedAt: "2026-09-03",
+    updatedAt: "2026-12-17",
   },
   "how-to-create-an-mp3-qr-code": {
     "description": "Learn how to make a free MP3 QR code from a public audio link, test playback on phones, and print a reliable static QR code without uploading audio to Qraftt.",
