@@ -41,6 +41,16 @@ const expectedArticleSlugs = [
   "qr-code-for-an-image-or-photo",
   "how-to-make-a-location-qr-code",
   "qr-code-vs-barcode",
+  "discord-qr-code-for-community-events",
+  "spotify-qr-code-for-playlists-and-events",
+  "google-sheets-qr-code-for-public-schedules",
+  "linkedin-qr-code-for-networking-cards",
+  "sms-qr-code-for-customer-support",
+  "email-qr-code-for-feedback-and-enquiries",
+  "app-store-qr-code-for-app-launch-posters",
+  "google-docs-qr-code-for-training-handouts",
+  "snapchat-qr-code-for-public-content",
+  "tiktok-qr-code-for-creator-media-kits",
 ].sort();
 
 const previouslyLowIncomingArticleSlugs = [

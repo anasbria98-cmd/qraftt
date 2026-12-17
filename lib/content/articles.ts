@@ -1,5 +1,6 @@
 import { growthArticles } from "./growth-articles";
 import { competitorArticles } from "./competitor-articles";
+import { decemberGuides } from "./december-guides";
 
 export interface ContentLink {
   description: string;
@@ -72,7 +73,17 @@ export type BlogArticleSlug =
   | "how-to-scan-a-qr-code-on-your-phone"
   | "qr-code-for-an-image-or-photo"
   | "how-to-make-a-location-qr-code"
-  | "qr-code-vs-barcode";
+  | "qr-code-vs-barcode"
+  | "discord-qr-code-for-community-events"
+  | "spotify-qr-code-for-playlists-and-events"
+  | "google-sheets-qr-code-for-public-schedules"
+  | "linkedin-qr-code-for-networking-cards"
+  | "sms-qr-code-for-customer-support"
+  | "email-qr-code-for-feedback-and-enquiries"
+  | "app-store-qr-code-for-app-launch-posters"
+  | "google-docs-qr-code-for-training-handouts"
+  | "snapchat-qr-code-for-public-content"
+  | "tiktok-qr-code-for-creator-media-kits";
 
 export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
   "how-to-create-a-qr-code": {
@@ -2201,6 +2212,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
   },
   ...growthArticles,
   ...competitorArticles,
+  ...decemberGuides,
 };
 
 const relatedArticleSlugs: Record<
@@ -2255,8 +2267,7 @@ const relatedArticleSlugs: Record<
     "qr-code-size-guide",
     "qr-code-color-contrast-guide",
     "do-qr-codes-expire",
-    "how-to-create-a-qr-code-for-a-pdf",
-  ],
+    "how-to-create-a-qr-code-for-a-pdf", "email-qr-code-for-feedback-and-enquiries",],
   "qr-code-color-contrast-guide": [
     "how-to-add-a-logo-to-a-qr-code",
     "how-to-test-a-qr-code",
@@ -2270,13 +2281,11 @@ const relatedArticleSlugs: Record<
   "how-to-create-a-whatsapp-qr-code-for-free": [
     "how-to-create-a-qr-code",
     "how-to-test-a-qr-code",
-    "qr-code-size-guide",
-  ],
+    "qr-code-size-guide", "sms-qr-code-for-customer-support",],
   "how-to-create-a-vcard-qr-code-for-a-digital-business-card": [
     "how-to-create-a-qr-code",
     "qr-code-size-guide",
-    "how-to-test-a-qr-code",
-  ],
+    "how-to-test-a-qr-code", "linkedin-qr-code-for-networking-cards",],
   "how-to-create-a-qr-code-menu-for-a-restaurant": [
     "qr-code-size-guide",
     "how-to-test-a-qr-code",
@@ -2285,25 +2294,21 @@ const relatedArticleSlugs: Record<
   "how-to-create-a-qr-code-for-a-google-form": [
     "how-to-create-a-qr-code",
     "how-to-test-a-qr-code",
-    "qr-code-size-guide",
-  ],
+    "qr-code-size-guide", "google-sheets-qr-code-for-public-schedules",],
   "how-to-create-a-qr-code-for-a-pdf": [
     "qr-code-size-guide",
     "how-to-test-a-qr-code",
-    "qr-code-color-contrast-guide",
-  ],
+    "qr-code-color-contrast-guide", "google-docs-qr-code-for-training-handouts",],
   "how-to-create-an-mp3-qr-code": [
     "how-to-test-a-qr-code",
     "do-qr-codes-expire",
-    "how-to-create-a-qr-code",
-  ],
+    "how-to-create-a-qr-code", "spotify-qr-code-for-playlists-and-events",],
   "how-to-create-an-event-qr-code-for-invitations-and-rsvp": [
     "how-to-make-a-location-qr-code",
     "how-to-create-a-qr-code-for-a-google-form",
     "qr-code-size-guide",
     "how-to-test-a-qr-code",
-    "do-qr-codes-expire",
-  ],
+    "do-qr-codes-expire", "discord-qr-code-for-community-events",],
   "qr-codes-for-product-packaging-and-manuals": [
     "qr-code-vs-barcode",
     "how-to-create-a-qr-code-for-a-pdf",
@@ -2311,12 +2316,22 @@ const relatedArticleSlugs: Record<
     "how-to-test-a-qr-code",
     "do-qr-codes-expire",
   ],
-  "printable-qr-code-png-vs-svg": ["qr-code-size-guide","how-to-test-a-qr-code","qr-code-color-contrast-guide"],
-  "turn-a-link-into-a-qr-code": ["how-to-create-a-qr-code","do-qr-codes-expire","how-to-test-a-qr-code"],
+  "printable-qr-code-png-vs-svg": ["qr-code-size-guide","how-to-test-a-qr-code","qr-code-color-contrast-guide", "app-store-qr-code-for-app-launch-posters",],
+  "turn-a-link-into-a-qr-code": ["how-to-create-a-qr-code","do-qr-codes-expire","how-to-test-a-qr-code", "snapchat-qr-code-for-public-content", "tiktok-qr-code-for-creator-media-kits",],
   "how-to-scan-a-qr-code-on-your-phone": ["how-to-test-a-qr-code","qr-code-size-guide","static-vs-dynamic-qr-codes"],
   "qr-code-for-an-image-or-photo": ["how-to-add-a-logo-to-a-qr-code","how-to-create-a-qr-code-for-a-pdf","turn-a-link-into-a-qr-code"],
   "how-to-make-a-location-qr-code": ["how-to-create-an-event-qr-code-for-invitations-and-rsvp","turn-a-link-into-a-qr-code","how-to-test-a-qr-code"],
   "qr-code-vs-barcode": ["how-to-create-a-qr-code","qr-codes-for-product-packaging-and-manuals","printable-qr-code-png-vs-svg"],
+  "discord-qr-code-for-community-events": ["how-to-create-an-event-qr-code-for-invitations-and-rsvp", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
+  "spotify-qr-code-for-playlists-and-events": ["how-to-create-an-mp3-qr-code", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
+  "google-sheets-qr-code-for-public-schedules": ["how-to-create-a-qr-code-for-a-google-form", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
+  "linkedin-qr-code-for-networking-cards": ["how-to-create-a-vcard-qr-code-for-a-digital-business-card", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
+  "sms-qr-code-for-customer-support": ["how-to-create-a-whatsapp-qr-code-for-free", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
+  "email-qr-code-for-feedback-and-enquiries": ["how-to-test-a-qr-code", "how-to-create-a-qr-code", "do-qr-codes-expire"],
+  "app-store-qr-code-for-app-launch-posters": ["printable-qr-code-png-vs-svg", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
+  "google-docs-qr-code-for-training-handouts": ["how-to-create-a-qr-code-for-a-pdf", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
+  "snapchat-qr-code-for-public-content": ["turn-a-link-into-a-qr-code", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
+  "tiktok-qr-code-for-creator-media-kits": ["turn-a-link-into-a-qr-code", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
 };
 
 export const blogArticleList = Object.values(blogArticles);
