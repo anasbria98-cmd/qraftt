@@ -77,12 +77,12 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Is this QR code generator free with no signup?",
         answer:
-          "Yes—Qraftt is free to use without signup, a subscription, a watermark, or a scan limit. Create, customize, and download as many static QR codes as you need.",
+          "Yes—Qraftt is free to use without signup, a subscription, a watermark, or a scan limit. Create, customize and download unlimited static QR codes. An optional free account is only needed to save designs to the dashboard, with up to 100 designs and 250 MB of storage.",
       },
       {
         question: "Can I create a custom QR code with a logo for free?",
         answer:
-          "Yes—you can upload a logo locally, adjust its size, and remove or replace it without an account. Qraftt applies high error correction while a logo is present, but you should still test the final design before publishing.",
+          "Yes—you can choose a logo file, adjust its size, and remove or replace it without an account. The selected logo is processed by the render API for previews and exports. Qraftt applies high error correction while a logo is present, but you should still test the final design before publishing.",
       },
       {
         question: "Which QR code types can I create?",
@@ -112,7 +112,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Should I download PNG or SVG for printing a QR code?",
         answer:
-          "Choose PNG for websites, documents, and everyday sharing. For print, an SVG keeps the QR pattern sharp at any size. If your printer requires PNG, export at a size appropriate for the final layout and avoid enlarging a small raster image. Always test a proof at the intended size.",
+          "Choose PNG for websites, documents, and everyday sharing. Qraftt also exports JPG, SVG, PDF and EPS for free without an account, with raster sizes of 512, 1000 or 2000 pixels. For print, an SVG keeps the QR pattern sharp at any size. If your printer requires PNG, export at a size appropriate for the final layout and avoid enlarging a small raster image. Always test a proof at the intended size.",
       },
       {
         question: "How do I keep a customized QR code easy to scan?",
