@@ -13,7 +13,7 @@ import { createPageMetadata } from "@/lib/seo/metadata";
 
 const homepageTitle = "Free QR Code Generator Online — Qraftt";
 const homepageDescription =
-  "Create QR codes online for free with 30 types, including WiFi, PDF links and vCard. Add a logo, customize the design, and download PNG or SVG with no signup.";
+  "Create QR codes online for free with 30 types, including WiFi, PDF links and vCard. Add a logo, customize the design, and download PNG, JPG, SVG, PDF or EPS with no signup.";
 
 export const metadata: Metadata = {
   ...createPageMetadata({
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 
 const principles = [
   ["Free by default", "Create and download without a plan, trial, or account."],
-  ["Private by design", "Your content stays in your browser whenever possible."],
+  ["Private by design", "QR previews and exports are processed by our render API. Designs are saved to your account only when you choose to save them."],
   [
     "Direct by design",
     "Downloaded static QR codes encode their destination or content directly and do not depend on Qraftt redirects.",
