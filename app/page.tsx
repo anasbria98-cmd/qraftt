@@ -24,6 +24,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.qraftt.com/" },
   title: { absolute: homepageTitle },
   other: {
+    "msvalidate.01": "DFBB5F9CF6F30E7D8900D61E1CA7C1FB",
     "directree-verify": "directree-verify=05b68ffd774fd0d8d488a7a14d53978f",
   },
 };
