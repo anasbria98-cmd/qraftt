@@ -14,6 +14,8 @@ export const generatorRelatedGuides: Partial<
   Record<GeneratorPageSlug, readonly RelatedGuide[]>
 > = {
   "qr-code-generator": [
+    { href: "/blog/qr-code-vs-barcode", title: "QR Code vs Barcode: Which One Should You Use?" },
+    { href: "/blog/printable-qr-code-png-vs-svg", title: "Printable QR Codes: PNG vs SVG for Flyers, Labels and Signs" },
     { href: "/blog/how-to-create-a-qr-code", title: "How to create a QR code" },
     { href: "/blog/how-to-add-a-logo-to-a-qr-code", title: "How to add a logo to a QR code" },
     { href: "/blog/qr-code-size-guide", title: "Choose the best QR code size for printing" },
@@ -25,12 +27,14 @@ export const generatorRelatedGuides: Partial<
     { href: "/blog/how-to-create-a-qr-code-for-a-pdf", title: "Make a QR code for a public PDF document" },
   ],
   "url-qr-code-generator": [
+    { href: "/blog/turn-a-link-into-a-qr-code", title: "How to Turn a Website Link into a QR Code for Free" },
     { href: "/blog/qr-codes-for-product-packaging-and-manuals", title: "Use QR codes for product support and packaging" },
     { href: "/blog/how-to-create-a-qr-code", title: "How to create a QR code" },
     { href: "/blog/do-qr-codes-expire", title: "Do static QR codes expire?" },
     { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
   ],
   "wifi-qr-code-generator": [
+    { href: "/blog/how-to-scan-a-qr-code-on-your-phone", title: "How to Scan a QR Code on iPhone or Android" },
     { href: "/blog/how-to-create-a-wifi-qr-code", title: "How to create a WiFi QR code" },
     { href: "/blog/qr-code-size-guide", title: "Choose a QR code size for a guest WiFi sign" },
     { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
@@ -93,5 +97,11 @@ export const generatorRelatedGuides: Partial<
   "youtube-qr-code-generator": [
     { href: "/blog/how-to-create-a-qr-code", title: "How to create a QR code" },
     { href: "/blog/how-to-test-a-qr-code", title: "Test your video QR code" },
+  ],
+  "image-qr-code-generator": [
+    { href: "/blog/qr-code-for-an-image-or-photo", title: "How to Create a QR Code for an Image or Photo" },
+  ],
+  "location-qr-code-generator": [
+    { href: "/blog/how-to-make-a-location-qr-code", title: "How to Make a Location QR Code for Google Maps or an Address" },
   ],
 };
