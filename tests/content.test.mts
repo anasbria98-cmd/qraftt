@@ -294,6 +294,15 @@ test("covers every generator page with its explicit source-change date", () => {
       getGeneratorPageContentUpdatedAt(slug),
       generatorPageContentUpdatedAt[slug],
     );
-    assert.equal(generatorPageContentUpdatedAt[slug], ["qr-code-generator","url-qr-code-generator","wifi-qr-code-generator","image-qr-code-generator","location-qr-code-generator"].includes(slug) ? "2026-12-17" : "2026-11-29");
+    assert.equal(generatorPageContentUpdatedAt[slug], ["url-qr-code-generator","sms-qr-code-generator","instagram-qr-code-generator","youtube-qr-code-generator","tiktok-qr-code-generator","telegram-qr-code-generator","google-review-qr-code-generator","paypal-qr-code-generator","pdf-qr-code-generator","google-forms-qr-code-generator","image-qr-code-generator","audio-qr-code-generator","qr-code-generator","wifi-qr-code-generator","location-qr-code-generator"].includes(slug) ? "2026-12-17" : "2026-11-29");
+  }
+});
+
+
+test("all seven crawl-priority tools have contextual incoming links", () => {
+  const targets = ["amazon", "discord", "snapchat", "spotify", "spreadsheet", "tiktok", "vcard"].map((type) => `${type}-qr-code-generator`);
+  for (const target of targets) {
+    const incoming = generatorPageList.filter((page) => page.related.some((slug) => slug === target));
+    assert.ok(incoming.length >= 2, `Insufficient relevant links to ${target}`);
   }
 });
