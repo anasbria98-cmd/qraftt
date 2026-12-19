@@ -6,6 +6,12 @@ import {
   pageContentUpdatedAt,
 } from "@/lib/seo/content-updates";
 import { generatorPageList } from "@/lib/seo/generator-pages";
+import {
+  frenchGeneratorSlugs,
+  generatorAlternates,
+  generatorPath,
+  type FrenchGeneratorSlug,
+} from "@/lib/seo/localized-pages";
 import { siteConfig } from "@/lib/site";
 
 const trustPages = [
@@ -45,6 +51,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: contentDate(getGeneratorPageContentUpdatedAt(page.slug)),
       priority: page.slug === "qr-code-generator" ? 0.9 : 0.8,
       url: `${siteConfig.url}/${page.slug}`,
+      ...(generatorAlternates(page.slug, siteConfig.url)
+        ? { alternates: { languages: generatorAlternates(page.slug, siteConfig.url) } }
+        : {}),
+    })),
+    {
+      alternates: {
+        languages: {
+          en: `${siteConfig.url}/`,
+          fr: `${siteConfig.url}/fr`,
+          "x-default": `${siteConfig.url}/`,
+        },
+      },
+      changeFrequency: "weekly" as const,
+      lastModified: contentDate(pageContentUpdatedAt.homepage),
+      priority: 0.9,
+      url: `${siteConfig.url}/fr`,
+    },
+    ...(Object.keys(frenchGeneratorSlugs) as FrenchGeneratorSlug[]).map((slug) => ({
+      alternates: { languages: generatorAlternates(slug, siteConfig.url) },
+      changeFrequency: "monthly" as const,
+      lastModified: contentDate(getGeneratorPageContentUpdatedAt(slug)),
+      priority: 0.8,
+      url: `${siteConfig.url}${generatorPath(slug, "fr")}`,
     })),
     {
       changeFrequency: "weekly",

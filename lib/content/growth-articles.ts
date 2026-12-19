@@ -498,6 +498,116 @@ export const growthArticles = {
       }
     ]
   },
+  "are-qr-codes-safe": {
+    "slug": "are-qr-codes-safe",
+    "title": "Are QR Codes Safe? How to Spot Fake QR Codes and Scan Securely",
+    "description": "A QR code is only a link or text. Learn how QR scams work, how to check a link before opening it, and how to make safer codes for your own business.",
+    "excerpt": "QR codes are not dangerous by themselves, but the destination can be. Use this checklist before you scan, and before you print your own.",
+    "image": {
+      "src": "/images/blog/are-qr-codes-safe.svg",
+      "alt": "Illustration of a phone previewing a link before opening a scanned QR code",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/url-qr-code-generator",
+        "label": "URL QR Code Generator",
+        "description": "Encode a public HTTPS address you control."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Create and test a static QR code."
+      },
+      {
+        "href": "/menu-qr-code-generator",
+        "label": "Menu QR Code Generator",
+        "description": "Link a restaurant menu you host yourself."
+      }
+    ],
+    "sections": [
+      {
+        "id": "short-answer",
+        "heading": "Are QR codes safe to scan?",
+        "paragraphs": [
+          "A QR code is just a way to store text, most often a web address. Scanning it does not by itself harm your phone: the code is read by the camera, and the phone normally shows you the link or asks before opening it. The risk comes from where the code sends you. A fake page can imitate a bank, a parking payment screen or a delivery service and ask for passwords or card details.",
+          "So the useful question is not whether QR codes are safe, but whether this particular code comes from a source you trust and leads to the place you expect. Treat a QR code the way you treat a link in a message: fine when it comes from a known source, worth checking when it arrives unexpectedly."
+        ]
+      },
+      {
+        "id": "how-scams-work",
+        "heading": "How QR code scams work",
+        "paragraphs": [
+          "Most scams fall into a few patterns. Someone sticks a different code over a real one, for example on a parking sign or a poster. Someone sends a code by text or email and pushes you to act quickly. Someone puts a code on an unexpected package or letter. In each case the aim is to get you to a look-alike site where you type a password, card number or personal details. This is often called quishing, short for QR phishing.",
+          "The US Federal Trade Commission has warned about codes placed over real ones at parking payment points, and advises caution with codes you did not ask for. The common thread is urgency and surprise: a code that asks you to pay now, verify your account or claim a prize should make you slow down rather than speed up."
+        ]
+      },
+      {
+        "id": "before-you-scan",
+        "heading": "A checklist before you open a scanned link",
+        "paragraphs": [
+          "Look at the preview. Most phone cameras show the web address before opening it. Read it, and watch for misspelled brand names, extra words, odd endings or a completely different domain from the business you expected. If the address is long or hidden behind a shortener, treat it with more care.",
+          "Check the physical code. If it is a sticker on a sign, a meter or a menu, see whether it looks stuck on top of something else or has been peeled. When you can, use the business's own website or app instead of a code in a public place.",
+          "Be careful with anything that asks for sensitive details. Do not enter a password, card number or one-time code on a page you reached from an unexpected code. Go to the official site by typing its address yourself, and keep your phone's operating system and browser updated."
+        ]
+      },
+      {
+        "id": "making-safe-codes",
+        "heading": "How to make QR codes your customers can trust",
+        "paragraphs": [
+          "If you print QR codes for a business, you can make them easier to trust. Link to a page on your own website, on a domain customers already know, rather than to a long unfamiliar address. Add a short line of text next to the code that says what it opens, such as the menu, the WiFi guide or the review page.",
+          "Choose a static code that stores your destination directly. Qraftt static codes do not send people through a Qraftt redirect, so the address in the code is the address people reach. Inspect your printed codes now and then, especially in public places, and replace any that look damaged or tampered with. Always scan a final proof before printing, and keep the destination page working for as long as the code is in use."
+        ]
+      },
+      {
+        "id": "if-you-scanned-a-bad-code",
+        "heading": "What to do if you scanned a suspicious code",
+        "paragraphs": [
+          "If you only opened the page and did not type anything, close it. If you entered a password, change it on the real site and on any other site where you reuse it, and turn on two-step verification. If you entered card details, contact your bank or card provider and report the attempt. If an app was installed, remove it and check your phone's security settings.",
+          "Report the fake code to the business that owns the location and, where available, to your national consumer-fraud agency. A quick report helps others avoid the same code."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common concerns about scanning and creating QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Can a QR code hack my phone just by scanning it?",
+            "answer": "Scanning only reads the stored text. Harm usually needs a further step, such as opening a malicious page, entering information or installing something. Keep your phone updated and review the link before you open it."
+          },
+          {
+            "question": "Can I tell if a QR code is fake by looking at it?",
+            "answer": "Not from the pattern alone. Check the web address in the preview, look for stickers placed over another code, and consider whether you expected the code at all."
+          },
+          {
+            "question": "Are codes I create with Qraftt safe for my customers?",
+            "answer": "Qraftt creates static codes that contain exactly the destination you enter. Their safety depends on that destination, so link only to pages you control and test the printed result."
+          },
+          {
+            "question": "Should I avoid QR codes that arrive by email or text?",
+            "answer": "Be cautious with unexpected ones, especially when they create urgency. Open the official website or app yourself instead."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet",
+        "label": "FTC — See a QR code parked somewhere? Don't scan it…yet!"
+      },
+      {
+        "href": "https://www.qrcode.com/en/about/index.html",
+        "label": "DENSO WAVE — About the QR Code"
+      }
+    ]
+  },
   "wifi-qr-code-for-airbnb-and-guest-rooms": {
     "slug": "wifi-qr-code-for-airbnb-and-guest-rooms",
     "title": "WiFi QR Code for Airbnb and Guest Rooms: Setup, Placement and Safety",
@@ -607,4 +717,4 @@ export const growthArticles = {
       }
     ]
   }
-} satisfies Record<"how-to-create-an-event-qr-code-for-invitations-and-rsvp" | "qr-codes-for-product-packaging-and-manuals" | "wifi-qr-code-for-airbnb-and-guest-rooms", BlogArticle>;
+} satisfies Record<"how-to-create-an-event-qr-code-for-invitations-and-rsvp" | "qr-codes-for-product-packaging-and-manuals" | "are-qr-codes-safe" | "wifi-qr-code-for-airbnb-and-guest-rooms", BlogArticle>;
