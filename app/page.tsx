@@ -9,6 +9,7 @@ import { UseCaseGallery } from "@/components/marketing/use-case-gallery";
 import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { homeAlternates } from "@/lib/seo/localized-pages";
 import { createPageMetadata } from "@/lib/seo/metadata";
 import { JsonLd } from "@/components/seo/json-ld";
 import { webApplicationSchema } from "@/lib/seo/schema";
@@ -25,11 +26,7 @@ export const metadata: Metadata = {
   }),
   alternates: {
     canonical: "https://www.qraftt.com/",
-    languages: {
-      en: "https://www.qraftt.com/",
-      fr: "https://www.qraftt.com/fr",
-      "x-default": "https://www.qraftt.com/",
-    },
+    languages: homeAlternates("https://www.qraftt.com"),
   },
   title: { absolute: homepageTitle },
   other: {

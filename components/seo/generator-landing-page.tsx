@@ -24,10 +24,10 @@ import {
 import { getGeneratorTechnicalCitations } from "@/lib/seo/technical-citations";
 import { generatorRelatedGuides } from "@/lib/seo/related-guides";
 import { generatorPageLabels } from "@/lib/seo/generator-page-labels";
-import { frenchGeneratorPages } from "@/lib/seo/fr/generator-pages-fr";
+import { translatedGeneratorPages } from "@/lib/seo/translated-pages";
 import {
-  frenchGeneratorSlugs,
   generatorPath,
+  translatedGeneratorSlugList,
   type PageLocale,
 } from "@/lib/seo/localized-pages";
 import { siteConfig } from "@/lib/site";
@@ -108,21 +108,19 @@ function createPageSchema(
 
 export function GeneratorLandingPage({ locale = "en", page }: GeneratorLandingPageProps) {
   const copy = generatorPageLabels[locale];
-  const isFrench = locale === "fr";
+  const isTranslated = locale !== "en";
   const topic = page.topic ?? page.label;
-  // The related guides are English blog posts, so French pages only link to French pages.
-  const relatedGuides = isFrench ? [] : generatorRelatedGuides[page.slug] ?? [];
-  const visibleGeneratorLinks = isFrench
-    ? (Object.keys(frenchGeneratorSlugs) as Array<keyof typeof frenchGeneratorSlugs>).filter(
-        (slug) => slug !== page.slug,
-      )
+  // The related guides are English blog posts, so translated pages only link to translated pages.
+  const relatedGuides = isTranslated ? [] : generatorRelatedGuides[page.slug] ?? [];
+  const visibleGeneratorLinks = isTranslated
+    ? translatedGeneratorSlugList.filter((slug) => slug !== page.slug)
     : page.slug === "qr-code-generator"
       ? generatorPageList.filter((generator) => generator.slug !== page.slug).map((generator) => generator.slug)
       : page.related;
-  const pagesBySlug = isFrench ? frenchGeneratorPages : generatorPages;
-  const breadcrumbs: BreadcrumbItem[] = isFrench
+  const pagesBySlug = isTranslated ? translatedGeneratorPages[locale] : generatorPages;
+  const breadcrumbs: BreadcrumbItem[] = isTranslated
     ? [
-        { href: "/fr", label: copy.home },
+        { href: `/${locale}`, label: copy.home },
         { href: generatorPath(page.slug, locale), label: page.label },
       ]
     : [
@@ -315,14 +313,14 @@ export function GeneratorLandingPage({ locale = "en", page }: GeneratorLandingPa
         <Container>
           <SectionHeading
             eyebrow={copy.relatedEyebrow}
-            title={!isFrench && page.slug === "qr-code-generator" ? "Explore all QR code generators" : copy.relatedTitle}
+            title={!isTranslated && page.slug === "qr-code-generator" ? "Explore all QR code generators" : copy.relatedTitle}
             description={
-              !isFrench && page.slug === "qr-code-generator"
+              !isTranslated && page.slug === "qr-code-generator"
                 ? "Browse every supported QR format, from WiFi and contact cards to PDFs, audio, menus, and social profiles."
                 : copy.relatedDescription
             }
           />
-          <nav aria-label={!isFrench && page.slug === "qr-code-generator" ? "All QR code generators" : copy.relatedAria} className="seo-related-grid">
+          <nav aria-label={!isTranslated && page.slug === "qr-code-generator" ? "All QR code generators" : copy.relatedAria} className="seo-related-grid">
             {visibleGeneratorLinks.map((slug) => {
               const related = pagesBySlug[slug as keyof typeof pagesBySlug];
               if (!related) return null;

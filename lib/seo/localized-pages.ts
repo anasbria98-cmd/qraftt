@@ -1,37 +1,77 @@
 import type { GeneratorPageSlug } from "./generator-pages.ts";
 
-export type PageLocale = "en" | "fr";
+export type PageLocale = "en" | "fr" | "ar";
+export type TranslatedLocale = Exclude<PageLocale, "en">;
 
-/** French URL slugs for the generator pages that have a French translation. */
-export const frenchGeneratorSlugs = {
-  "wifi-qr-code-generator": "generateur-qr-code-wifi",
-  "google-review-qr-code-generator": "generateur-qr-code-avis-google",
-  "pdf-qr-code-generator": "generateur-qr-code-pdf",
-  "menu-qr-code-generator": "generateur-qr-code-menu-restaurant",
-  "vcard-qr-code-generator": "generateur-qr-code-vcard",
-} as const satisfies Partial<Record<GeneratorPageSlug, string>>;
+/** URL slugs (after /fr or /ar) for the generator pages that have a translation. */
+export const localizedGeneratorSlugs = {
+  fr: {
+    "wifi-qr-code-generator": "generateur-qr-code-wifi",
+    "google-review-qr-code-generator": "generateur-qr-code-avis-google",
+    "pdf-qr-code-generator": "generateur-qr-code-pdf",
+    "menu-qr-code-generator": "generateur-qr-code-menu-restaurant",
+    "vcard-qr-code-generator": "generateur-qr-code-vcard",
+  },
+  // Arabic URLs keep readable Latin slugs, so links stay short and shareable.
+  ar: {
+    "wifi-qr-code-generator": "wifi-qr-code-generator",
+    "google-review-qr-code-generator": "google-review-qr-code-generator",
+    "pdf-qr-code-generator": "pdf-qr-code-generator",
+    "menu-qr-code-generator": "menu-qr-code-generator",
+    "vcard-qr-code-generator": "vcard-qr-code-generator",
+  },
+} as const satisfies Record<TranslatedLocale, Partial<Record<GeneratorPageSlug, string>>>;
 
-export type FrenchGeneratorSlug = keyof typeof frenchGeneratorSlugs;
+export const translatedLocales = ["fr", "ar"] as const satisfies readonly TranslatedLocale[];
 
-export function hasFrenchPage(slug: GeneratorPageSlug): slug is FrenchGeneratorSlug {
-  return Object.hasOwn(frenchGeneratorSlugs, slug);
+export const frenchGeneratorSlugs = localizedGeneratorSlugs.fr;
+export type TranslatedGeneratorSlug = keyof typeof localizedGeneratorSlugs.fr;
+export type FrenchGeneratorSlug = TranslatedGeneratorSlug;
+
+export const translatedGeneratorSlugList = Object.keys(
+  localizedGeneratorSlugs.fr,
+) as TranslatedGeneratorSlug[];
+
+export function hasTranslatedPage(slug: GeneratorPageSlug): slug is TranslatedGeneratorSlug {
+  return Object.hasOwn(localizedGeneratorSlugs.fr, slug);
 }
 
-export function englishSlugFromFrench(frenchSlug: string): FrenchGeneratorSlug | undefined {
-  return (Object.keys(frenchGeneratorSlugs) as FrenchGeneratorSlug[]).find(
-    (slug) => frenchGeneratorSlugs[slug] === frenchSlug,
+export function englishSlugFromLocalized(
+  locale: TranslatedLocale,
+  localizedSlug: string,
+): TranslatedGeneratorSlug | undefined {
+  return translatedGeneratorSlugList.find(
+    (slug) => localizedGeneratorSlugs[locale][slug] === localizedSlug,
   );
 }
 
+export function englishSlugFromFrench(frenchSlug: string) {
+  return englishSlugFromLocalized("fr", frenchSlug);
+}
+
 export function generatorPath(slug: GeneratorPageSlug, locale: PageLocale = "en"): `/${string}` {
-  return locale === "fr" && hasFrenchPage(slug)
-    ? `/fr/${frenchGeneratorSlugs[slug]}`
+  return locale !== "en" && hasTranslatedPage(slug)
+    ? `/${locale}/${localizedGeneratorSlugs[locale][slug]}`
     : `/${slug}`;
 }
 
-/** hreflang alternates for a page that exists in English and French. */
+/** hreflang alternates for a page that exists in English, French and Arabic. */
 export function generatorAlternates(slug: GeneratorPageSlug, siteUrl: string) {
-  if (!hasFrenchPage(slug)) return undefined;
+  if (!hasTranslatedPage(slug)) return undefined;
   const en = `${siteUrl}/${slug}`;
-  return { en, fr: `${siteUrl}${generatorPath(slug, "fr")}`, "x-default": en };
+  return {
+    ar: `${siteUrl}${generatorPath(slug, "ar")}`,
+    en,
+    fr: `${siteUrl}${generatorPath(slug, "fr")}`,
+    "x-default": en,
+  };
+}
+
+export function homeAlternates(siteUrl: string) {
+  return {
+    ar: `${siteUrl}/ar`,
+    en: `${siteUrl}/`,
+    fr: `${siteUrl}/fr`,
+    "x-default": `${siteUrl}/`,
+  };
 }
