@@ -41,6 +41,7 @@ const expectedArticleSlugs = [
   "qr-code-for-an-image-or-photo",
   "how-to-make-a-location-qr-code",
   "qr-code-vs-barcode",
+  "are-qr-codes-safe",
   "discord-qr-code-for-community-events",
   "spotify-qr-code-for-playlists-and-events",
   "google-sheets-qr-code-for-public-schedules",
@@ -108,7 +109,7 @@ test("defines substantial and uniquely targeted articles", async () => {
   }
 
   // Earlier growth articles reuse existing relevant covers. New guides have unique artwork.
-  const newGuideSlugs = ["printable-qr-code-png-vs-svg","turn-a-link-into-a-qr-code","how-to-scan-a-qr-code-on-your-phone","qr-code-for-an-image-or-photo","how-to-make-a-location-qr-code","qr-code-vs-barcode"];
+  const newGuideSlugs = ["printable-qr-code-png-vs-svg","turn-a-link-into-a-qr-code","how-to-scan-a-qr-code-on-your-phone","qr-code-for-an-image-or-photo","how-to-make-a-location-qr-code","qr-code-vs-barcode","are-qr-codes-safe"];
   for (const slug of newGuideSlugs) {
     const image = blogArticleList.find((article) => article.slug === slug)?.image.src;
     assert.ok(image);
