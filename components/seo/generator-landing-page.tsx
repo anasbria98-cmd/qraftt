@@ -23,17 +23,26 @@ import {
 } from "@/lib/seo/schema";
 import { getGeneratorTechnicalCitations } from "@/lib/seo/technical-citations";
 import { generatorRelatedGuides } from "@/lib/seo/related-guides";
+import { generatorPageLabels } from "@/lib/seo/generator-page-labels";
+import { frenchGeneratorPages } from "@/lib/seo/fr/generator-pages-fr";
+import {
+  frenchGeneratorSlugs,
+  generatorPath,
+  type PageLocale,
+} from "@/lib/seo/localized-pages";
 import { siteConfig } from "@/lib/site";
 
 interface GeneratorLandingPageProps {
+  locale?: PageLocale;
   page: GeneratorPageContent;
 }
 
 function createPageSchema(
   page: GeneratorPageContent,
   breadcrumbs: ReadonlyArray<BreadcrumbItem>,
+  locale: PageLocale,
 ) {
-  const url = `${siteConfig.url}/${page.slug}`;
+  const url = `${siteConfig.url}${generatorPath(page.slug, locale)}`;
   const breadcrumb = createBreadcrumbSchema(breadcrumbs);
   const mainEntities = createPageMainEntityReferences(url);
   const topic = page.topic ?? page.label;
@@ -55,6 +64,7 @@ function createPageSchema(
         breadcrumb: { "@id": breadcrumb["@id"] },
         ...citationProperty,
         description: page.metaDescription,
+        inLanguage: locale,
         mainEntity: [mainEntities.howTo, mainEntities.faqPage],
         name: page.seoTitle,
         url,
@@ -96,23 +106,36 @@ function createPageSchema(
   };
 }
 
-export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
+export function GeneratorLandingPage({ locale = "en", page }: GeneratorLandingPageProps) {
+  const copy = generatorPageLabels[locale];
+  const isFrench = locale === "fr";
   const topic = page.topic ?? page.label;
-  const relatedGuides = generatorRelatedGuides[page.slug] ?? [];
-  const visibleGeneratorLinks = page.slug === "qr-code-generator"
-    ? generatorPageList.filter((generator) => generator.slug !== page.slug).map((generator) => generator.slug)
-    : page.related;
-  const breadcrumbs: BreadcrumbItem[] = [
-    { href: "/", label: "Home" },
-    ...(page.slug === "qr-code-generator"
-      ? []
-      : [{ href: "/qr-code-generator", label: "QR Code Generator" }]),
-    { href: `/${page.slug}`, label: page.label },
-  ];
+  // The related guides are English blog posts, so French pages only link to French pages.
+  const relatedGuides = isFrench ? [] : generatorRelatedGuides[page.slug] ?? [];
+  const visibleGeneratorLinks = isFrench
+    ? (Object.keys(frenchGeneratorSlugs) as Array<keyof typeof frenchGeneratorSlugs>).filter(
+        (slug) => slug !== page.slug,
+      )
+    : page.slug === "qr-code-generator"
+      ? generatorPageList.filter((generator) => generator.slug !== page.slug).map((generator) => generator.slug)
+      : page.related;
+  const pagesBySlug = isFrench ? frenchGeneratorPages : generatorPages;
+  const breadcrumbs: BreadcrumbItem[] = isFrench
+    ? [
+        { href: "/fr", label: copy.home },
+        { href: generatorPath(page.slug, locale), label: page.label },
+      ]
+    : [
+        { href: "/", label: copy.home },
+        ...(page.slug === "qr-code-generator"
+          ? []
+          : [{ href: "/qr-code-generator", label: copy.generatorCrumb }]),
+        { href: `/${page.slug}`, label: page.label },
+      ];
 
   return (
     <main id="main-content">
-      <JsonLd data={createPageSchema(page, breadcrumbs)} />
+      <JsonLd data={createPageSchema(page, breadcrumbs, locale)} />
 
       <section className="hero-section generator-landing-hero">
         <Container className="hero-grid">
@@ -121,10 +144,10 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
             <Badge>{page.badge}</Badge>
             <h1>{page.h1}</h1>
             <p className="hero-lede">{page.introduction}</p>
-            <ul className="hero-notes" aria-label="Generator benefits">
-              <li>Static QR code</li>
-              <li>No signup</li>
-              <li>PNG &amp; SVG</li>
+            <ul className="hero-notes" aria-label={copy.benefitsAria}>
+              {copy.benefits.map((benefit) => (
+                <li key={benefit}>{benefit}</li>
+              ))}
             </ul>
           </div>
           <QrGenerator initialType={page.type} key={page.slug} />
@@ -140,12 +163,12 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
         <Container>
           <SectionHeading
             align="center"
-            eyebrow="Three simple steps"
+            eyebrow={copy.stepsEyebrow}
             title={
               page.howToTitle ??
               (page.slug === "qr-code-generator"
                 ? "How to create a QR code"
-                : `How to create your ${topic}`)
+                : copy.howToTitle(topic))
             }
           />
           <ol className="steps-grid seo-steps">
@@ -164,7 +187,7 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
         <section className="section">
           <Container>
             <SectionHeading
-              eyebrow="From scan to response"
+              eyebrow={copy.explainerEyebrow}
               title={page.explainer.title}
               description={page.explainer.description}
             />
@@ -189,7 +212,7 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
         <section className={`section${page.explainer ? " section-muted" : ""}`}>
           <Container>
             <SectionHeading
-              eyebrow="Before you publish"
+              eyebrow={copy.guidanceEyebrow}
               title={page.guidance.title}
               description={page.guidance.description}
             />
@@ -231,8 +254,8 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
       <section className="section">
         <Container>
           <SectionHeading
-            eyebrow="Practical ideas"
-            title={`Useful ways to use your ${topic}`}
+            eyebrow={copy.useCasesEyebrow}
+            title={copy.useCasesTitle(topic)}
           />
           <div className="format-grid seo-use-cases">
             {page.useCases.map((useCase, index) => (
@@ -253,9 +276,9 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
       <section className="section section-muted">
         <Container className="seo-faq-layout">
           <SectionHeading
-            eyebrow="Helpful answers"
-            title={page.faqTitle ?? `${topic} FAQ`}
-            description="Clear answers to the questions people usually ask before creating and sharing this type of QR code."
+            eyebrow={copy.faqEyebrow}
+            title={page.faqTitle ?? copy.faqTitle(topic)}
+            description={copy.faqDescription}
           />
           <div className="seo-faq-list">
             {page.faq.map((item) => (
@@ -272,11 +295,11 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
         <section className="section seo-related-section">
           <Container>
             <SectionHeading
-              eyebrow="Learn more"
-              title={`Practical ${topic} guides`}
-              description="Get step-by-step setup help, real-world testing advice, and answers before sharing or printing your QR code."
+              eyebrow={copy.guidesEyebrow}
+              title={copy.guidesTitle(topic)}
+              description={copy.guidesDescription}
             />
-            <nav aria-label="Related QR code guides" className="seo-related-grid">
+            <nav aria-label={copy.guidesAria} className="seo-related-grid">
               {relatedGuides.map((guide) => (
                 <Link href={guide.href} key={guide.href}>
                   <span>{guide.title}</span>
@@ -291,19 +314,20 @@ export function GeneratorLandingPage({ page }: GeneratorLandingPageProps) {
       <section className="section seo-related-section">
         <Container>
           <SectionHeading
-            eyebrow="Keep creating"
-            title={page.slug === "qr-code-generator" ? "Explore all QR code generators" : "Related QR generators"}
+            eyebrow={copy.relatedEyebrow}
+            title={!isFrench && page.slug === "qr-code-generator" ? "Explore all QR code generators" : copy.relatedTitle}
             description={
-              page.slug === "qr-code-generator"
+              !isFrench && page.slug === "qr-code-generator"
                 ? "Browse every supported QR format, from WiFi and contact cards to PDFs, audio, menus, and social profiles."
-                : "Choose another focused generator for the information you need to share next."
+                : copy.relatedDescription
             }
           />
-          <nav aria-label={page.slug === "qr-code-generator" ? "All QR code generators" : "Related QR generators"} className="seo-related-grid">
+          <nav aria-label={!isFrench && page.slug === "qr-code-generator" ? "All QR code generators" : copy.relatedAria} className="seo-related-grid">
             {visibleGeneratorLinks.map((slug) => {
-              const related = generatorPages[slug];
+              const related = pagesBySlug[slug as keyof typeof pagesBySlug];
+              if (!related) return null;
               return (
-                <Link href={`/${related.slug}`} key={related.slug}>
+                <Link href={generatorPath(related.slug, locale)} key={related.slug}>
                   <span>{related.label}</span>
                   <span aria-hidden="true">→</span>
                 </Link>

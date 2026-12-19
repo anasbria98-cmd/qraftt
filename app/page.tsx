@@ -23,7 +23,14 @@ export const metadata: Metadata = {
     path: "/",
     title: homepageTitle,
   }),
-  alternates: { canonical: "https://www.qraftt.com/" },
+  alternates: {
+    canonical: "https://www.qraftt.com/",
+    languages: {
+      en: "https://www.qraftt.com/",
+      fr: "https://www.qraftt.com/fr",
+      "x-default": "https://www.qraftt.com/",
+    },
+  },
   title: { absolute: homepageTitle },
   other: {
     "msvalidate.01": "DFBB5F9CF6F30E7D8900D61E1CA7C1FB",

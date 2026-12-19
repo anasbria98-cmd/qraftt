@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { defaultOgImage } from "@/lib/seo/metadata";
+import { generatorAlternates } from "@/lib/seo/localized-pages";
+import { siteConfig } from "@/lib/site";
 import { GeneratorLandingPage } from "@/components/seo/generator-landing-page";
 import {
   generatorPageList,
@@ -25,6 +27,7 @@ export async function generateMetadata({
   return {
     alternates: {
       canonical: `/${page.slug}`,
+      languages: generatorAlternates(page.slug, siteConfig.url),
     },
     description: page.metaDescription,
     openGraph: {
