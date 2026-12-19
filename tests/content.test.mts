@@ -54,6 +54,17 @@ const expectedArticleSlugs = [
   "google-docs-qr-code-for-training-handouts",
   "snapchat-qr-code-for-public-content",
   "tiktok-qr-code-for-creator-media-kits",
+  "facebook-qr-code-for-business-pages",
+  "youtube-qr-code-for-channels-and-videos",
+  "telegram-qr-code-for-channels-and-groups",
+  "paypal-qr-code-for-payment-requests",
+  "phone-number-qr-code-for-click-to-call",
+  "calendar-qr-code-for-adding-events",
+  "text-qr-code-for-short-notes-and-labels",
+  "amazon-qr-code-for-product-and-wishlist-links",
+  "wedding-qr-code-for-rsvp-and-guest-photos",
+  "qr-code-for-real-estate-signs-and-listings",
+  "qr-code-for-business-cards",
 ].sort();
 
 const previouslyLowIncomingArticleSlugs = [
