@@ -17,6 +17,9 @@ export function Footer() {
             <a className="directree-badge" href="https://www.directree.io" rel="noopener noreferrer" target="_blank">
               <Image alt="Verified on directree" height={22} src="https://www.directree.io/badge/directree-badge-lightmode.svg" unoptimized style={{ width: "auto", height: 22 }} width={120} />
             </a>
+            <a className="directree-badge" href="https://fazier.com/launches/www.qraftt.com" rel="noopener noreferrer" style={{ marginLeft: 12 }} target="_blank">
+              <Image alt="Fazier badge" height={44} src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" unoptimized style={{ width: "auto", height: 44 }} width={120} />
+            </a>
           </div>
           <nav className="footer-links" aria-label="Footer navigation">
             <div className="footer-link-group">

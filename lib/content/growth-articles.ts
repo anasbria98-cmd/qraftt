@@ -497,5 +497,341 @@ export const growthArticles = {
         "label": "Google Docs Editors Help — Publish and share a form"
       }
     ]
+  },
+  "are-qr-codes-safe": {
+    "slug": "are-qr-codes-safe",
+    "title": "Are QR Codes Safe? How to Spot Fake QR Codes and Scan Securely",
+    "description": "A QR code is only a link or text. Learn how QR scams work, how to check a link before opening it, and how to make safer codes for your own business.",
+    "excerpt": "QR codes are not dangerous by themselves, but the destination can be. Use this checklist before you scan, and before you print your own.",
+    "image": {
+      "src": "/images/blog/are-qr-codes-safe.svg",
+      "alt": "Illustration of a phone previewing a link before opening a scanned QR code",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/url-qr-code-generator",
+        "label": "URL QR Code Generator",
+        "description": "Encode a public HTTPS address you control."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Create and test a static QR code."
+      },
+      {
+        "href": "/menu-qr-code-generator",
+        "label": "Menu QR Code Generator",
+        "description": "Link a restaurant menu you host yourself."
+      }
+    ],
+    "sections": [
+      {
+        "id": "short-answer",
+        "heading": "Are QR codes safe to scan?",
+        "paragraphs": [
+          "A QR code is just a way to store text, most often a web address. Scanning it does not by itself harm your phone: the code is read by the camera, and the phone normally shows you the link or asks before opening it. The risk comes from where the code sends you. A fake page can imitate a bank, a parking payment screen or a delivery service and ask for passwords or card details.",
+          "So the useful question is not whether QR codes are safe, but whether this particular code comes from a source you trust and leads to the place you expect. Treat a QR code the way you treat a link in a message: fine when it comes from a known source, worth checking when it arrives unexpectedly."
+        ]
+      },
+      {
+        "id": "how-scams-work",
+        "heading": "How QR code scams work",
+        "paragraphs": [
+          "Most scams fall into a few patterns. Someone sticks a different code over a real one, for example on a parking sign or a poster. Someone sends a code by text or email and pushes you to act quickly. Someone puts a code on an unexpected package or letter. In each case the aim is to get you to a look-alike site where you type a password, card number or personal details. This is often called quishing, short for QR phishing.",
+          "The US Federal Trade Commission has warned about codes placed over real ones at parking payment points, and advises caution with codes you did not ask for. The common thread is urgency and surprise: a code that asks you to pay now, verify your account or claim a prize should make you slow down rather than speed up."
+        ]
+      },
+      {
+        "id": "before-you-scan",
+        "heading": "A checklist before you open a scanned link",
+        "paragraphs": [
+          "Look at the preview. Most phone cameras show the web address before opening it. Read it, and watch for misspelled brand names, extra words, odd endings or a completely different domain from the business you expected. If the address is long or hidden behind a shortener, treat it with more care.",
+          "Check the physical code. If it is a sticker on a sign, a meter or a menu, see whether it looks stuck on top of something else or has been peeled. When you can, use the business's own website or app instead of a code in a public place.",
+          "Be careful with anything that asks for sensitive details. Do not enter a password, card number or one-time code on a page you reached from an unexpected code. Go to the official site by typing its address yourself, and keep your phone's operating system and browser updated."
+        ]
+      },
+      {
+        "id": "making-safe-codes",
+        "heading": "How to make QR codes your customers can trust",
+        "paragraphs": [
+          "If you print QR codes for a business, you can make them easier to trust. Link to a page on your own website, on a domain customers already know, rather than to a long unfamiliar address. Add a short line of text next to the code that says what it opens, such as the menu, the WiFi guide or the review page.",
+          "Choose a static code that stores your destination directly. Qraftt static codes do not send people through a Qraftt redirect, so the address in the code is the address people reach. Inspect your printed codes now and then, especially in public places, and replace any that look damaged or tampered with. Always scan a final proof before printing, and keep the destination page working for as long as the code is in use."
+        ]
+      },
+      {
+        "id": "if-you-scanned-a-bad-code",
+        "heading": "What to do if you scanned a suspicious code",
+        "paragraphs": [
+          "If you only opened the page and did not type anything, close it. If you entered a password, change it on the real site and on any other site where you reuse it, and turn on two-step verification. If you entered card details, contact your bank or card provider and report the attempt. If an app was installed, remove it and check your phone's security settings.",
+          "Report the fake code to the business that owns the location and, where available, to your national consumer-fraud agency. A quick report helps others avoid the same code."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common concerns about scanning and creating QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Can a QR code hack my phone just by scanning it?",
+            "answer": "Scanning only reads the stored text. Harm usually needs a further step, such as opening a malicious page, entering information or installing something. Keep your phone updated and review the link before you open it."
+          },
+          {
+            "question": "Can I tell if a QR code is fake by looking at it?",
+            "answer": "Not from the pattern alone. Check the web address in the preview, look for stickers placed over another code, and consider whether you expected the code at all."
+          },
+          {
+            "question": "Are codes I create with Qraftt safe for my customers?",
+            "answer": "Qraftt creates static codes that contain exactly the destination you enter. Their safety depends on that destination, so link only to pages you control and test the printed result."
+          },
+          {
+            "question": "Should I avoid QR codes that arrive by email or text?",
+            "answer": "Be cautious with unexpected ones, especially when they create urgency. Open the official website or app yourself instead."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet",
+        "label": "FTC — See a QR code parked somewhere? Don't scan it…yet!"
+      },
+      {
+        "href": "https://www.qrcode.com/en/about/index.html",
+        "label": "DENSO WAVE — About the QR Code"
+      }
+    ]
+  },
+  "wifi-qr-code-for-airbnb-and-guest-rooms": {
+    "slug": "wifi-qr-code-for-airbnb-and-guest-rooms",
+    "title": "WiFi QR Code for Airbnb and Guest Rooms: Setup, Placement and Safety",
+    "description": "Put a WiFi QR code in your Airbnb, rental or guest room so visitors can connect without typing a password. Setup, printing, placement and safety tips.",
+    "excerpt": "A printed WiFi QR code saves hosts the same question every check-in. Here is how to set it up, where to place it and how to keep your network safe.",
+    "image": {
+      "src": "/images/blog/wifi-qr-code-for-airbnb-and-guest-rooms.svg",
+      "alt": "Illustration of a guest room card with a WiFi QR code beside a welcome note",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/wifi-qr-code-generator",
+        "label": "WiFi QR Code Generator",
+        "description": "Create a static code for your guest network."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Create other codes for your guidebook."
+      },
+      {
+        "href": "/pdf-qr-code-generator",
+        "label": "PDF QR Code Generator",
+        "description": "Link a house manual hosted at a public address."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "Why hosts use a WiFi QR code",
+        "paragraphs": [
+          "Almost every guest asks for the WiFi name and password within minutes of arriving. Long passwords are easy to mistype, and a card on the wall that only needs a scan removes the question. A WiFi QR code stores the network name, the security type and the password, so a compatible phone camera can offer to join the network without typing.",
+          "The code is static. It contains the details directly, so it works without an internet connection and does not depend on any website staying online. The trade-off is that it cannot be edited after printing: if you change the password, you print a new card."
+        ]
+      },
+      {
+        "id": "set-up",
+        "heading": "How to create the code",
+        "paragraphs": [
+          "Open your router settings and copy the exact network name (SSID) and password. Case, spaces and symbols all matter, and one wrong character is the most common reason a code fails. Choose the same security type as your router, usually WPA/WPA2, and mark the network as hidden only if it really does not broadcast its name.",
+          "Create the code in the Qraftt WiFi generator, download it as SVG for printing or PNG for a message, and scan the file with a phone that has never joined your network. Check that it connects to the right network before printing anything."
+        ]
+      },
+      {
+        "id": "guest-network",
+        "heading": "Use a separate guest network",
+        "paragraphs": [
+          "Anyone who scans or decodes the code can read the password, so share only a network meant for guests. Most modern routers offer a guest network that is separate from your own devices, cameras and smart-home equipment. Turn it on, give it its own password, and put that one in the code.",
+          "Change the password between longer stays or if you suspect it has been shared widely, then replace the printed card. Keeping the code on a guest network limits the damage if the password spreads."
+        ]
+      },
+      {
+        "id": "placement",
+        "heading": "Where to place and print it",
+        "paragraphs": [
+          "Put the card where guests look first: the welcome folder, the kitchen counter, beside the TV or on the back of the front door. Add a short line such as 'Scan to join the WiFi' and print the network name in plain text too, for devices that cannot scan.",
+          "Print at least about 25 to 30 millimetres wide for close scanning, with a clear border and strong contrast between the dark modules and the background. Use a matte finish or laminate with a non-glossy surface so lights do not reflect, and test the final card in the room's real lighting."
+        ]
+      },
+      {
+        "id": "troubleshooting",
+        "heading": "If a guest cannot connect",
+        "paragraphs": [
+          "Ask whether the phone camera recognised the code. Older phones and some scanner apps show the details without offering to join, so keep the typed name and password on the card as a backup. Confirm the router is online and that the guest network has not reached a device limit.",
+          "If the code stops working after you changed router settings, generate and print a new one. A code for a corporate or login-portal network may not work, because the standard WiFi format cannot carry extra sign-in steps."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common host questions."
+        ],
+        "faqs": [
+          {
+            "question": "Does the guest need internet to scan the code?",
+            "answer": "No. The network details are stored in the code, so a compatible phone can read them offline."
+          },
+          {
+            "question": "Can I change the password without reprinting?",
+            "answer": "No. The printed code keeps the original details. Create and print a new code when the network name, security type or password changes."
+          },
+          {
+            "question": "Is it safe to show a WiFi password in a QR code?",
+            "answer": "It is as visible as the password itself. Use a guest network and replace the code if the password leaks."
+          },
+          {
+            "question": "Does it work on iPhone and Android?",
+            "answer": "Most recent versions of both read the standard WiFi format from the camera. Test on the devices your guests typically use."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://github.com/zxing/zxing/wiki/Barcode-Contents",
+        "label": "ZXing — Barcode contents (WiFi network config format)"
+      },
+      {
+        "href": "https://www.qrcode.com/en/howto/trouble.html",
+        "label": "DENSO WAVE — Troubleshooting QR Code reading"
+      }
+    ]
+  },
+  "instagram-qr-code-for-business-profiles": {
+      "slug": "instagram-qr-code-for-business-profiles",
+      "title": "Instagram QR Code for Your Business Profile: Create, Design and Print",
+      "description": "Make a custom Instagram QR code that opens your profile or a post link. Learn how it differs from the in-app code, how to design it and where to print it.",
+      "excerpt": "A QR code on your packaging, window or menu turns a passer-by into a follower in one scan. Here is how to make a clean Instagram code and print it well.",
+      "image": {
+          "src": "/images/blog/instagram-qr-code-for-business-profiles.svg",
+          "alt": "Illustration of a shop counter card with a QR code that opens an Instagram profile",
+          "width": 1200,
+          "height": 630
+      },
+      "publishedAt": "2026-12-19",
+      "updatedAt": "2026-12-19",
+      "readingMinutes": 6,
+      "generators": [
+          {
+              "href": "/instagram-qr-code-generator",
+              "label": "Instagram QR Code Generator",
+              "description": "Create a code that opens your profile link."
+          },
+          {
+              "href": "/qr-code-generator",
+              "label": "Free QR Code Generator",
+              "description": "Add your logo, colours and a frame."
+          },
+          {
+              "href": "/menu-qr-code-generator",
+              "label": "Menu QR Code Generator",
+              "description": "Pair your profile code with a menu code."
+          }
+      ],
+      "sections": [
+          {
+              "id": "why",
+              "heading": "Why put an Instagram QR code on printed material",
+              "paragraphs": [
+                  "People rarely type a username from a poster or a receipt. They are far more likely to scan, so a QR code is the shortest path from a physical place to your profile. Cafes, salons, market stalls, shops and freelancers use it on windows, packaging, menus, business cards and flyers.",
+                  "A code also removes spelling mistakes. Handles often contain underscores, dots or numbers that are easy to mistype, and a scan opens the exact profile you intended."
+              ]
+          },
+          {
+              "id": "in-app-vs-custom",
+              "heading": "Instagram's own code versus a custom code",
+              "paragraphs": [
+                  "Instagram can show a QR code for your profile inside the app, as part of your profile card, and that is a quick way to share your account with someone standing next to you. It is designed to be scanned from your screen and shared as a card, so you have little control over its size, colours or placement on a print layout.",
+                  "A custom code encodes your public profile address, such as instagram.com followed by your username, as ordinary link content. Because you create it yourself, you choose the colours, add your logo, pick a frame with a short call to action and export it as SVG or a high-resolution PNG for professional printing. That is the better route when the code will sit on a shop window, a banner or a printed menu."
+              ]
+          },
+          {
+              "id": "create",
+              "heading": "How to create your Instagram code",
+              "paragraphs": [
+                  "Open Instagram, go to your profile, choose Share profile and copy the link. Paste that address into the Qraftt Instagram generator, or into the URL field of the main generator if you want to link to a specific post or reel instead of the whole profile.",
+                  "Add your logo in the centre if it is simple and high contrast, choose colours with strong contrast between the dark modules and the light background, and add a short frame such as 'Follow us'. Download it as SVG for print or PNG for screens, then scan it with at least two phones before using it anywhere."
+              ]
+          },
+          {
+              "id": "design",
+              "heading": "Design choices that keep it scannable",
+              "paragraphs": [
+                  "Dark modules on a light background are the safest combination. Gradients and brand colours work as long as the dark and light areas stay clearly different, and inverted codes with light modules on a dark background fail on some scanners.",
+                  "Keep the logo small, because it covers part of the code and relies on error correction to recover the hidden data. Leave the quiet border around the code empty, and avoid placing text or patterns right up against it. A short line such as 'Scan to follow us on Instagram' tells people what will happen and explains why they should scan."
+              ]
+          },
+          {
+              "id": "print",
+              "heading": "Size, placement and printing",
+              "paragraphs": [
+                  "For close scanning on a card, flyer or packaging, about 2.5 to 3 centimetres wide is a reasonable minimum. On a shop window or poster, scale up with the distance: a code scanned from a metre away needs to be considerably larger than one held in the hand.",
+                  "Put the code at eye or hand height, on a flat surface that does not curve or reflect light. Matte stock prevents glare, and a final test of the printed copy in the real lighting is more reliable than checking the screen version."
+              ]
+          },
+          {
+              "id": "profile-changes",
+              "heading": "What happens if your username changes",
+              "paragraphs": [
+                  "A custom code is static, so it stores the profile address you gave it. If you later change your Instagram username, the old address no longer points to your profile and the printed code will stop working. Decide on a username you intend to keep before printing in volume.",
+                  "If you need flexibility, print the code on items that are cheap to replace first, such as flyers or table cards, and save the permanent surfaces such as signs and packaging for when your handle is settled. Our guide to static and dynamic codes explains the trade-off in more detail."
+              ]
+          },
+          {
+              "id": "faq",
+              "heading": "Quick answers",
+              "paragraphs": [
+                  "Short answers to common questions about Instagram QR codes."
+              ],
+              "faqs": [
+                  {
+                      "question": "Is the Instagram QR code free?",
+                      "answer": "Yes. Qraftt creates static Instagram QR codes for free, with no account, and the downloads have no watermark."
+                  },
+                  {
+                      "question": "Can I link to a post or reel instead of my profile?",
+                      "answer": "Yes. Copy the share link of the post or reel and paste it into the URL generator. The code then opens that item."
+                  },
+                  {
+                      "question": "Will it work with the normal phone camera?",
+                      "answer": "Most recent phones read link codes from the camera and offer to open the link. Test on the devices your customers use."
+                  },
+                  {
+                      "question": "Does the code expire?",
+                      "answer": "A static code does not expire, but it only works while the profile address it contains remains valid."
+                  }
+              ]
+          }
+      ],
+      "sources": [
+          {
+              "href": "https://techcrunch.com/2024/10/15/instagrams-latest-feature-is-a-digital-business-card-for-your-profile",
+              "label": "TechCrunch — Instagram profile cards with a QR code"
+          },
+          {
+              "href": "https://www.qrcode.com/en/howto/trouble.html",
+              "label": "DENSO WAVE — Troubleshooting QR Code reading"
+          }
+      ]
   }
-} satisfies Record<"how-to-create-an-event-qr-code-for-invitations-and-rsvp" | "qr-codes-for-product-packaging-and-manuals", BlogArticle>;
+} satisfies Record<"how-to-create-an-event-qr-code-for-invitations-and-rsvp" | "qr-codes-for-product-packaging-and-manuals" | "are-qr-codes-safe" | "wifi-qr-code-for-airbnb-and-guest-rooms" | "instagram-qr-code-for-business-profiles", BlogArticle>;

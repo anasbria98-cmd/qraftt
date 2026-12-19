@@ -74,6 +74,9 @@ export type BlogArticleSlug =
   | "qr-code-for-an-image-or-photo"
   | "how-to-make-a-location-qr-code"
   | "qr-code-vs-barcode"
+  | "are-qr-codes-safe"
+  | "wifi-qr-code-for-airbnb-and-guest-rooms"
+  | "instagram-qr-code-for-business-profiles"
   | "discord-qr-code-for-community-events"
   | "spotify-qr-code-for-playlists-and-events"
   | "google-sheets-qr-code-for-public-schedules"
@@ -2227,6 +2230,8 @@ const relatedArticleSlugs: Record<
     "how-to-create-a-whatsapp-qr-code-for-free",
   ],
   "how-to-create-a-wifi-qr-code": [
+    "wifi-qr-code-for-airbnb-and-guest-rooms",
+    "instagram-qr-code-for-business-profiles",
     "how-to-test-a-qr-code",
     "qr-code-size-guide",
     "do-qr-codes-expire",
@@ -2318,9 +2323,13 @@ const relatedArticleSlugs: Record<
   ],
   "printable-qr-code-png-vs-svg": ["qr-code-size-guide","how-to-test-a-qr-code","qr-code-color-contrast-guide", "app-store-qr-code-for-app-launch-posters",],
   "turn-a-link-into-a-qr-code": ["how-to-create-a-qr-code","do-qr-codes-expire","how-to-test-a-qr-code", "snapchat-qr-code-for-public-content", "tiktok-qr-code-for-creator-media-kits",],
-  "how-to-scan-a-qr-code-on-your-phone": ["how-to-test-a-qr-code","qr-code-size-guide","static-vs-dynamic-qr-codes"],
+  "how-to-scan-a-qr-code-on-your-phone": [
+    "are-qr-codes-safe","how-to-test-a-qr-code","qr-code-size-guide","static-vs-dynamic-qr-codes"],
   "qr-code-for-an-image-or-photo": ["how-to-add-a-logo-to-a-qr-code","how-to-create-a-qr-code-for-a-pdf","turn-a-link-into-a-qr-code"],
   "how-to-make-a-location-qr-code": ["how-to-create-an-event-qr-code-for-invitations-and-rsvp","turn-a-link-into-a-qr-code","how-to-test-a-qr-code"],
+  "wifi-qr-code-for-airbnb-and-guest-rooms": ["how-to-create-a-wifi-qr-code","how-to-test-a-qr-code","qr-code-size-guide","do-qr-codes-expire"],
+  "instagram-qr-code-for-business-profiles": ["how-to-add-a-logo-to-a-qr-code","qr-code-color-contrast-guide","how-to-test-a-qr-code","static-vs-dynamic-qr-codes","tiktok-qr-code-for-creator-media-kits"],
+  "are-qr-codes-safe": ["how-to-scan-a-qr-code-on-your-phone","how-to-test-a-qr-code","do-qr-codes-expire","static-vs-dynamic-qr-codes"],
   "qr-code-vs-barcode": ["how-to-create-a-qr-code","qr-codes-for-product-packaging-and-manuals","printable-qr-code-png-vs-svg"],
   "discord-qr-code-for-community-events": ["how-to-create-an-event-qr-code-for-invitations-and-rsvp", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
   "spotify-qr-code-for-playlists-and-events": ["how-to-create-an-mp3-qr-code", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
