@@ -8,6 +8,7 @@ import { frenchGeneratorPages } from "@/lib/seo/fr/generator-pages-fr";
 import {
   frenchGeneratorSlugs,
   generatorPath,
+  homeAlternates,
   type FrenchGeneratorSlug,
 } from "@/lib/seo/localized-pages";
 import { createPageMetadata } from "@/lib/seo/metadata";
@@ -22,11 +23,7 @@ export const metadata: Metadata = {
   ...createPageMetadata({ description, path: "/fr", title }),
   alternates: {
     canonical: `${siteConfig.url}/fr`,
-    languages: {
-      en: `${siteConfig.url}/`,
-      fr: `${siteConfig.url}/fr`,
-      "x-default": `${siteConfig.url}/`,
-    },
+    languages: homeAlternates(siteConfig.url),
   },
   title: { absolute: title },
 };

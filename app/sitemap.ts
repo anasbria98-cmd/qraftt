@@ -7,10 +7,11 @@ import {
 } from "@/lib/seo/content-updates";
 import { generatorPageList } from "@/lib/seo/generator-pages";
 import {
-  frenchGeneratorSlugs,
   generatorAlternates,
   generatorPath,
-  type FrenchGeneratorSlug,
+  homeAlternates,
+  translatedGeneratorSlugList,
+  translatedLocales,
 } from "@/lib/seo/localized-pages";
 import { siteConfig } from "@/lib/site";
 
@@ -57,24 +58,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     {
       alternates: {
-        languages: {
-          en: `${siteConfig.url}/`,
-          fr: `${siteConfig.url}/fr`,
-          "x-default": `${siteConfig.url}/`,
-        },
+        languages: homeAlternates(siteConfig.url),
       },
       changeFrequency: "weekly" as const,
       lastModified: contentDate(pageContentUpdatedAt.homepage),
       priority: 0.9,
       url: `${siteConfig.url}/fr`,
     },
-    ...(Object.keys(frenchGeneratorSlugs) as FrenchGeneratorSlug[]).map((slug) => ({
-      alternates: { languages: generatorAlternates(slug, siteConfig.url) },
-      changeFrequency: "monthly" as const,
-      lastModified: contentDate(getGeneratorPageContentUpdatedAt(slug)),
-      priority: 0.8,
-      url: `${siteConfig.url}${generatorPath(slug, "fr")}`,
-    })),
+    {
+      alternates: { languages: homeAlternates(siteConfig.url) },
+      changeFrequency: "weekly" as const,
+      lastModified: contentDate(pageContentUpdatedAt.homepage),
+      priority: 0.9,
+      url: `${siteConfig.url}/ar`,
+    },
+    ...translatedLocales.flatMap((locale) =>
+      translatedGeneratorSlugList.map((slug) => ({
+        alternates: { languages: generatorAlternates(slug, siteConfig.url) },
+        changeFrequency: "monthly" as const,
+        lastModified: contentDate(getGeneratorPageContentUpdatedAt(slug)),
+        priority: 0.8,
+        url: `${siteConfig.url}${generatorPath(slug, locale)}`,
+      })),
+    ),
     {
       changeFrequency: "weekly",
       lastModified: contentDate(blogIndexUpdatedAt),
