@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 
+export const defaultOgImage = "/opengraph-image";
+
 interface PageMetadataInput {
   description: string;
   image?: `/${string}`;
@@ -17,24 +19,23 @@ export function createPageMetadata({
   title,
   type = "website",
 }: PageMetadataInput): Metadata {
+  const ogImage = image ?? defaultOgImage;
   return {
     alternates: { canonical: path },
     description,
     openGraph: {
       description,
-      images: image ? [{ alt: imageAlt ?? title, url: image }] : undefined,
+      images: [{ alt: imageAlt ?? title, url: ogImage }],
       title,
       type,
       url: path,
     },
-    twitter: image
-      ? {
-          card: "summary_large_image",
-          description,
-          images: [image],
-          title,
-        }
-      : undefined,
+    twitter: {
+      card: "summary_large_image",
+      description,
+      images: [ogImage],
+      title,
+    },
     title,
   };
 }

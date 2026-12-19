@@ -10,6 +10,8 @@ import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { createPageMetadata } from "@/lib/seo/metadata";
+import { JsonLd } from "@/components/seo/json-ld";
+import { webApplicationSchema } from "@/lib/seo/schema";
 
 const homepageTitle = "Free QR Code Generator Online — Qraftt";
 const homepageDescription =
@@ -41,6 +43,7 @@ const principles = [
 export default function Home() {
   return (
     <main id="main-content">
+      <JsonLd data={{ "@context": "https://schema.org", ...webApplicationSchema }} />
       <section className="home-hero" aria-labelledby="home-hero-title">
         <Container className="home-hero-inner">
           <h1 id="home-hero-title"><T text="Create & Customize QR Codes for" />{" "}<span><T text="FREE" /></span>
