@@ -214,8 +214,8 @@ export const competitorArticles = {
   },
   "how-to-scan-a-qr-code-on-your-phone": {
     "slug": "how-to-scan-a-qr-code-on-your-phone",
-    "title": "How to Scan a QR Code on iPhone or Android",
-    "description": "Learn how to scan a printed QR code with your phone, read codes in photos on compatible devices, and check a destination before opening it.",
+    "title": "How to Scan a QR Code on Your Phone (iPhone & Android)",
+    "description": "How to scan a QR code on your phone with the iPhone or Android camera, and how to scan a QR code that is already on your phone screen from a screenshot or photo.",
     "excerpt": "A device-first guide to scanning QR codes, recognizing a link and troubleshooting common camera problems.",
     "image": {
       "src": "/images/blog/how-to-scan-a-qr-code-on-your-phone.svg",
@@ -224,8 +224,8 @@ export const competitorArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-17",
-    "updatedAt": "2026-12-17",
-    "readingMinutes": 3,
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 4,
     "generators": [
       {
         "href": "/qr-code-generator",
@@ -262,9 +262,11 @@ export const competitorArticles = {
       },
       {
         "id": "saved-image",
-        "heading": "Read a QR code in an image or screenshot",
+        "heading": "How to scan a QR code that is on your phone",
         "paragraphs": [
-          "When a QR is already on your phone, pointing the camera at the same screen is inconvenient. On compatible Android devices, open the saved image in Google Photos and use Lens to identify the QR content. On other devices, check whether the photo viewer can detect the symbol or use a second device to scan the displayed image.",
+          "When the QR code is already on your own phone, for example in an email, a chat or a web page, you cannot point the same camera at it. Take a screenshot first, then read the code from that image.",
+          "On iPhone, open the screenshot in Photos. On recent iOS versions, the phone can detect the QR code in the image: touch and hold the code, or tap the detection icon when it appears, to see the link. On Android, open the screenshot in Google Photos and tap Lens, or use Circle to Search on supported phones, to read the code without a second device.",
+          "If your phone does not detect it, show the code on screen and scan it with another phone or tablet. Some apps that display QR codes, such as banking or ticket apps, are meant to be scanned by someone else rather than opened on your own phone.",
           "Do not assume every photo viewer or operating system version supports this. A low-resolution crop can remove parts of the symbol. Keep the full square and surrounding margin in the original screenshot."
         ]
       },
