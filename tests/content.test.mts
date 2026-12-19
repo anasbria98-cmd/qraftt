@@ -43,6 +43,7 @@ const expectedArticleSlugs = [
   "qr-code-vs-barcode",
   "are-qr-codes-safe",
   "wifi-qr-code-for-airbnb-and-guest-rooms",
+  "instagram-qr-code-for-business-profiles",
   "discord-qr-code-for-community-events",
   "spotify-qr-code-for-playlists-and-events",
   "google-sheets-qr-code-for-public-schedules",
