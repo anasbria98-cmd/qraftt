@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { defaultOgImage } from "@/lib/seo/metadata";
 import { GeneratorLandingPage } from "@/components/seo/generator-landing-page";
 import {
   generatorPageList,
@@ -28,11 +29,18 @@ export async function generateMetadata({
     description: page.metaDescription,
     openGraph: {
       description: page.metaDescription,
+      images: [{ alt: page.seoTitle, url: defaultOgImage }],
       title: page.seoTitle,
       type: "website",
       url: `/${page.slug}`,
     },
     title: page.seoTitle,
+    twitter: {
+      card: "summary_large_image",
+      description: page.metaDescription,
+      images: [defaultOgImage],
+      title: page.seoTitle,
+    },
   };
 }
 

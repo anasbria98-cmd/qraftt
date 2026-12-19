@@ -23,6 +23,7 @@ export const metadata: Metadata = {
     template: "%s | Qraftt",
   },
   description: siteConfig.description,
+  twitter: { card: "summary_large_image" },
   other: adSenseClientId
     ? { "google-adsense-account": adSenseClientId }
     : undefined,

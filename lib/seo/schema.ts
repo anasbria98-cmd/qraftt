@@ -39,6 +39,21 @@ export const websiteSchema = {
   url: siteConfig.url,
 } as const;
 
+export const webApplicationSchema = {
+  "@id": `${siteConfig.url}/#webapp`,
+  "@type": "WebApplication",
+  applicationCategory: "UtilitiesApplication",
+  browserRequirements: "Requires JavaScript and a modern web browser.",
+  description:
+    "Free online QR code generator with 30 QR types, logo and design customization, and PNG, JPG, SVG, PDF and EPS downloads with no signup.",
+  isAccessibleForFree: true,
+  name: "Qraftt QR Code Generator",
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  operatingSystem: "Any",
+  publisher: schemaReferences.organization,
+  url: `${siteConfig.url}/`,
+} as const;
+
 export function createWebPageSchemaConnections() {
   return {
     about: [schemaReferences.organization],
