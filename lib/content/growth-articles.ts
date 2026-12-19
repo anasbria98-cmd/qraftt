@@ -607,5 +607,114 @@ export const growthArticles = {
         "label": "DENSO WAVE — About the QR Code"
       }
     ]
+  },
+  "wifi-qr-code-for-airbnb-and-guest-rooms": {
+    "slug": "wifi-qr-code-for-airbnb-and-guest-rooms",
+    "title": "WiFi QR Code for Airbnb and Guest Rooms: Setup, Placement and Safety",
+    "description": "Put a WiFi QR code in your Airbnb, rental or guest room so visitors can connect without typing a password. Setup, printing, placement and safety tips.",
+    "excerpt": "A printed WiFi QR code saves hosts the same question every check-in. Here is how to set it up, where to place it and how to keep your network safe.",
+    "image": {
+      "src": "/images/blog/wifi-qr-code-for-airbnb-and-guest-rooms.svg",
+      "alt": "Illustration of a guest room card with a WiFi QR code beside a welcome note",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/wifi-qr-code-generator",
+        "label": "WiFi QR Code Generator",
+        "description": "Create a static code for your guest network."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Create other codes for your guidebook."
+      },
+      {
+        "href": "/pdf-qr-code-generator",
+        "label": "PDF QR Code Generator",
+        "description": "Link a house manual hosted at a public address."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "Why hosts use a WiFi QR code",
+        "paragraphs": [
+          "Almost every guest asks for the WiFi name and password within minutes of arriving. Long passwords are easy to mistype, and a card on the wall that only needs a scan removes the question. A WiFi QR code stores the network name, the security type and the password, so a compatible phone camera can offer to join the network without typing.",
+          "The code is static. It contains the details directly, so it works without an internet connection and does not depend on any website staying online. The trade-off is that it cannot be edited after printing: if you change the password, you print a new card."
+        ]
+      },
+      {
+        "id": "set-up",
+        "heading": "How to create the code",
+        "paragraphs": [
+          "Open your router settings and copy the exact network name (SSID) and password. Case, spaces and symbols all matter, and one wrong character is the most common reason a code fails. Choose the same security type as your router, usually WPA/WPA2, and mark the network as hidden only if it really does not broadcast its name.",
+          "Create the code in the Qraftt WiFi generator, download it as SVG for printing or PNG for a message, and scan the file with a phone that has never joined your network. Check that it connects to the right network before printing anything."
+        ]
+      },
+      {
+        "id": "guest-network",
+        "heading": "Use a separate guest network",
+        "paragraphs": [
+          "Anyone who scans or decodes the code can read the password, so share only a network meant for guests. Most modern routers offer a guest network that is separate from your own devices, cameras and smart-home equipment. Turn it on, give it its own password, and put that one in the code.",
+          "Change the password between longer stays or if you suspect it has been shared widely, then replace the printed card. Keeping the code on a guest network limits the damage if the password spreads."
+        ]
+      },
+      {
+        "id": "placement",
+        "heading": "Where to place and print it",
+        "paragraphs": [
+          "Put the card where guests look first: the welcome folder, the kitchen counter, beside the TV or on the back of the front door. Add a short line such as 'Scan to join the WiFi' and print the network name in plain text too, for devices that cannot scan.",
+          "Print at least about 25 to 30 millimetres wide for close scanning, with a clear border and strong contrast between the dark modules and the background. Use a matte finish or laminate with a non-glossy surface so lights do not reflect, and test the final card in the room's real lighting."
+        ]
+      },
+      {
+        "id": "troubleshooting",
+        "heading": "If a guest cannot connect",
+        "paragraphs": [
+          "Ask whether the phone camera recognised the code. Older phones and some scanner apps show the details without offering to join, so keep the typed name and password on the card as a backup. Confirm the router is online and that the guest network has not reached a device limit.",
+          "If the code stops working after you changed router settings, generate and print a new one. A code for a corporate or login-portal network may not work, because the standard WiFi format cannot carry extra sign-in steps."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common host questions."
+        ],
+        "faqs": [
+          {
+            "question": "Does the guest need internet to scan the code?",
+            "answer": "No. The network details are stored in the code, so a compatible phone can read them offline."
+          },
+          {
+            "question": "Can I change the password without reprinting?",
+            "answer": "No. The printed code keeps the original details. Create and print a new code when the network name, security type or password changes."
+          },
+          {
+            "question": "Is it safe to show a WiFi password in a QR code?",
+            "answer": "It is as visible as the password itself. Use a guest network and replace the code if the password leaks."
+          },
+          {
+            "question": "Does it work on iPhone and Android?",
+            "answer": "Most recent versions of both read the standard WiFi format from the camera. Test on the devices your guests typically use."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://github.com/zxing/zxing/wiki/Barcode-Contents",
+        "label": "ZXing — Barcode contents (WiFi network config format)"
+      },
+      {
+        "href": "https://www.qrcode.com/en/howto/trouble.html",
+        "label": "DENSO WAVE — Troubleshooting QR Code reading"
+      }
+    ]
   }
-} satisfies Record<"how-to-create-an-event-qr-code-for-invitations-and-rsvp" | "qr-codes-for-product-packaging-and-manuals" | "are-qr-codes-safe", BlogArticle>;
+} satisfies Record<"how-to-create-an-event-qr-code-for-invitations-and-rsvp" | "qr-codes-for-product-packaging-and-manuals" | "are-qr-codes-safe" | "wifi-qr-code-for-airbnb-and-guest-rooms", BlogArticle>;
