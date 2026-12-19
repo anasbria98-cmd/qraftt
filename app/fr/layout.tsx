@@ -6,7 +6,7 @@ import frenchMessages from "@/public/locales/fr.json";
 export default function FrenchLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <LanguageProvider initialLocale="fr" initialMessages={frenchMessages as Messages}>
-      {children}
+      <div lang="fr">{children}</div>
     </LanguageProvider>
   );
 }

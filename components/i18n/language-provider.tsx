@@ -15,7 +15,7 @@ const LanguageContext = createContext<LanguageContextValue>({ locale: "en", load
 
 // Localized route prefixes (e.g. /fr/...) force their language so crawlers and visitors get the same page.
 function localeFromPath(pathname: string | null): Locale | null {
-  const match = pathname?.match(/^\/(fr)(?:\/|$)/);
+  const match = pathname?.match(/^\/(fr|ar)(?:\/|$)/);
   return match && isLocale(match[1]) ? match[1] : null;
 }
 
@@ -69,6 +69,7 @@ export function LanguageProvider({
     if (initialLocale && initialMessages) {
       // Server already rendered this language: only keep the document language in sync.
       document.documentElement.lang = initialLocale;
+      document.documentElement.dir = localeDirection(initialLocale);
       return;
     }
     if (forcedLocale) {
