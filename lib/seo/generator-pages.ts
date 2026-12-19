@@ -4329,12 +4329,8 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     },
     faq: [
       {
-        question: "Is there a free QR code generator for PDF files?",
+        question: "Is there a free PDF QR code generator?",
         answer: "Yes, paste a direct public PDF URL to generate a static code.",
-      },
-      {
-        question: "How do I convert a PDF link to a QR code?",
-        answer: "Host the PDF first, paste its direct link and test access before printing.",
       },
       {
         question: "Does Qraftt upload or host my PDF?",
@@ -4357,11 +4353,6 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "No—the PDF QR code does not expire on its own. It stops working if the host removes the document, changes its URL, or restricts public access.",
       },
       {
-        question: "Is the PDF embedded in the QR code?",
-        answer:
-          "No—the QR code stores the PDF URL, not the document itself. Scanning requests the file from its existing public host.",
-      },
-      {
         question: "Do Google Drive or cloud PDF links work?",
         answer:
           "Only direct public PDF links work. The URL must end in .pdf and open without login or private permission; standard cloud sharing and viewer links often lead to an HTML page instead.",
@@ -4369,17 +4360,17 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Why does my PDF not open?",
         answer:
-          "A private or indirect file URL is the most common cause. Check permissions, link expiry, moved or deleted files, login or viewer redirects, and the .pdf ending. Large documents may also fail on limited mobile connections.",
+          "A private or indirect file URL is the most common cause. Check permissions, link expiry, moved or deleted files, login redirects, and the .pdf ending. Large documents may also fail on slow mobile connections.",
       },
       {
         question: "Does scanning require internet access?",
         answer:
-          "Yes—internet access is required to retrieve the PDF from its public host. The phone can recognize the QR pattern offline, while the host, browser, and device determine whether the file previews or downloads.",
+          "Yes—internet access is required to retrieve the PDF from its public host. The phone can recognize the QR pattern offline. The host, browser, and device decide whether the file previews or downloads.",
       },
       {
         question: "How do I generate a QR code for a PDF document?",
         answer:
-          "Publish the document at a direct public URL ending in .pdf, paste that address into Qraftt, and customize the design. Download PNG or SVG, scan the exported file, and test a printed proof before sharing it.",
+          "Publish the document at a direct public URL ending in .pdf. Paste that address into Qraftt and customize the design. Download PNG or SVG, scan the exported file, and test a printed proof before sharing it.",
       },
       {
         question: "Can Qraftt convert a PDF file into a QR code?",
@@ -4389,7 +4380,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "What should I test before printing a PDF QR code?",
         answer:
-          "Check the exported PNG or SVG on several phones and a normal mobile connection. Confirm the correct document opens, no login is required, text is readable, and the printed size and contrast support an easy scan.",
+          "Check the exported PNG or SVG on several phones and a normal mobile connection. Confirm the correct document opens. Make sure no login is required and the text is readable. The printed size and contrast should support an easy scan.",
       },
     ],
     guidance: {
@@ -4475,7 +4466,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Generate a QR code for a public PDF document, such as a brochure, restaurant menu, guide, résumé, or catalog. First host the PDF at a direct public URL ending in .pdf, then paste that link to create and test a static code. Qraftt does not upload, copy, host, or serve the PDF file itself. For printed manuals, use a public URL you can keep active across updates.",
     label: "PDF QR Generator",
     metaDescription:
-      "Turn a public PDF link into a free static QR code. Customize with a logo and download PNG, SVG or PDF. No signup or subscription; your file stays at its host.",
+      "Free PDF QR code generator: turn a public PDF link into a static QR code. Add a logo and download PNG, SVG or PDF. No signup; your file stays at its host.",
     related: [
       "menu-qr-code-generator",
       "url-qr-code-generator",
@@ -4483,7 +4474,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "spreadsheet-qr-code-generator",
       "audio-qr-code-generator",
     ],
-    seoTitle: "Free PDF to QR Code Generator — No Signup",
+    seoTitle: "Free PDF QR Code Generator — No Signup",
     slug: "pdf-qr-code-generator",
     type: "pdf-link",
     topic: "PDF QR code",
