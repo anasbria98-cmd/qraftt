@@ -1,6 +1,7 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import { isLocale, languageStorageKey, localeDirection, resolveLocale, translate, type Locale, type Messages } from "@/lib/i18n/locales";
 
 type LanguageContextValue = {
@@ -12,9 +13,29 @@ type LanguageContextValue = {
 };
 const LanguageContext = createContext<LanguageContextValue>({ locale: "en", loading: false, error: false, setLocale: async () => {}, t: (key, values) => translate({}, key, values) });
 
-export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  // English is identical on server and first client render: no locale hydration mismatch.
-  const [state, setState] = useState<{ locale: Locale; messages: Messages }>({ locale: "en", messages: {} });
+// Localized route prefixes (e.g. /fr/...) force their language so crawlers and visitors get the same page.
+function localeFromPath(pathname: string | null): Locale | null {
+  const match = pathname?.match(/^\/(fr)(?:\/|$)/);
+  return match && isLocale(match[1]) ? match[1] : null;
+}
+
+export function LanguageProvider({
+  children,
+  initialLocale,
+  initialMessages,
+}: {
+  children: React.ReactNode;
+  /** Server-rendered locale for localized routes; skips browser-language detection. */
+  initialLocale?: Locale;
+  initialMessages?: Messages;
+}) {
+  // Without props, English is identical on server and first client render: no locale hydration mismatch.
+  const [state, setState] = useState<{ locale: Locale; messages: Messages }>({
+    locale: initialLocale ?? "en",
+    messages: initialMessages ?? {},
+  });
+  const pathname = usePathname();
+  const forcedLocale = initialLocale ?? localeFromPath(pathname);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(false);
   const request = useRef(0);
@@ -45,6 +66,16 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     } finally { if (revision === request.current && !current.signal.aborted) setLoading(false); }
   }, []);
   useEffect(() => {
+    if (initialLocale && initialMessages) {
+      // Server already rendered this language: only keep the document language in sync.
+      document.documentElement.lang = initialLocale;
+      return;
+    }
+    if (forcedLocale) {
+      // Same deferral as browser-language detection below: no synchronous setState in the effect body.
+      const forced = window.setTimeout(() => { void change(forcedLocale, false); }, 0);
+      return () => { window.clearTimeout(forced); controller.current?.abort(); };
+    }
     let saved: unknown;
     try { saved = window.localStorage.getItem(languageStorageKey); } catch { /* Browser language remains available. */ }
     // Resolve browser preferences after the matching English hydration has committed.
@@ -54,7 +85,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     };
     window.addEventListener("storage", sync);
     return () => { window.clearTimeout(initial); controller.current?.abort(); window.removeEventListener("storage", sync); };
-  }, [change]);
+  }, [change, forcedLocale, initialLocale, initialMessages]);
   const setLocale = useCallback((locale: Locale) => change(locale, true), [change]);
   const t = useCallback((key: string, values?: Readonly<Record<string, string | number>>) => translate(state.messages, key, values), [state.messages]);
   const value = useMemo(() => ({ locale: state.locale, loading, error, setLocale, t }), [state.locale, loading, error, setLocale, t]);
