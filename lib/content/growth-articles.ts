@@ -716,5 +716,122 @@ export const growthArticles = {
         "label": "DENSO WAVE — Troubleshooting QR Code reading"
       }
     ]
+  },
+  "instagram-qr-code-for-business-profiles": {
+      "slug": "instagram-qr-code-for-business-profiles",
+      "title": "Instagram QR Code for Your Business Profile: Create, Design and Print",
+      "description": "Make a custom Instagram QR code that opens your profile or a post link. Learn how it differs from the in-app code, how to design it and where to print it.",
+      "excerpt": "A QR code on your packaging, window or menu turns a passer-by into a follower in one scan. Here is how to make a clean Instagram code and print it well.",
+      "image": {
+          "src": "/images/blog/instagram-qr-code-for-business-profiles.svg",
+          "alt": "Illustration of a shop counter card with a QR code that opens an Instagram profile",
+          "width": 1200,
+          "height": 630
+      },
+      "publishedAt": "2026-12-19",
+      "updatedAt": "2026-12-19",
+      "readingMinutes": 6,
+      "generators": [
+          {
+              "href": "/instagram-qr-code-generator",
+              "label": "Instagram QR Code Generator",
+              "description": "Create a code that opens your profile link."
+          },
+          {
+              "href": "/qr-code-generator",
+              "label": "Free QR Code Generator",
+              "description": "Add your logo, colours and a frame."
+          },
+          {
+              "href": "/menu-qr-code-generator",
+              "label": "Menu QR Code Generator",
+              "description": "Pair your profile code with a menu code."
+          }
+      ],
+      "sections": [
+          {
+              "id": "why",
+              "heading": "Why put an Instagram QR code on printed material",
+              "paragraphs": [
+                  "People rarely type a username from a poster or a receipt. They are far more likely to scan, so a QR code is the shortest path from a physical place to your profile. Cafes, salons, market stalls, shops and freelancers use it on windows, packaging, menus, business cards and flyers.",
+                  "A code also removes spelling mistakes. Handles often contain underscores, dots or numbers that are easy to mistype, and a scan opens the exact profile you intended."
+              ]
+          },
+          {
+              "id": "in-app-vs-custom",
+              "heading": "Instagram's own code versus a custom code",
+              "paragraphs": [
+                  "Instagram can show a QR code for your profile inside the app, as part of your profile card, and that is a quick way to share your account with someone standing next to you. It is designed to be scanned from your screen and shared as a card, so you have little control over its size, colours or placement on a print layout.",
+                  "A custom code encodes your public profile address, such as instagram.com followed by your username, as ordinary link content. Because you create it yourself, you choose the colours, add your logo, pick a frame with a short call to action and export it as SVG or a high-resolution PNG for professional printing. That is the better route when the code will sit on a shop window, a banner or a printed menu."
+              ]
+          },
+          {
+              "id": "create",
+              "heading": "How to create your Instagram code",
+              "paragraphs": [
+                  "Open Instagram, go to your profile, choose Share profile and copy the link. Paste that address into the Qraftt Instagram generator, or into the URL field of the main generator if you want to link to a specific post or reel instead of the whole profile.",
+                  "Add your logo in the centre if it is simple and high contrast, choose colours with strong contrast between the dark modules and the light background, and add a short frame such as 'Follow us'. Download it as SVG for print or PNG for screens, then scan it with at least two phones before using it anywhere."
+              ]
+          },
+          {
+              "id": "design",
+              "heading": "Design choices that keep it scannable",
+              "paragraphs": [
+                  "Dark modules on a light background are the safest combination. Gradients and brand colours work as long as the dark and light areas stay clearly different, and inverted codes with light modules on a dark background fail on some scanners.",
+                  "Keep the logo small, because it covers part of the code and relies on error correction to recover the hidden data. Leave the quiet border around the code empty, and avoid placing text or patterns right up against it. A short line such as 'Scan to follow us on Instagram' tells people what will happen and explains why they should scan."
+              ]
+          },
+          {
+              "id": "print",
+              "heading": "Size, placement and printing",
+              "paragraphs": [
+                  "For close scanning on a card, flyer or packaging, about 2.5 to 3 centimetres wide is a reasonable minimum. On a shop window or poster, scale up with the distance: a code scanned from a metre away needs to be considerably larger than one held in the hand.",
+                  "Put the code at eye or hand height, on a flat surface that does not curve or reflect light. Matte stock prevents glare, and a final test of the printed copy in the real lighting is more reliable than checking the screen version."
+              ]
+          },
+          {
+              "id": "profile-changes",
+              "heading": "What happens if your username changes",
+              "paragraphs": [
+                  "A custom code is static, so it stores the profile address you gave it. If you later change your Instagram username, the old address no longer points to your profile and the printed code will stop working. Decide on a username you intend to keep before printing in volume.",
+                  "If you need flexibility, print the code on items that are cheap to replace first, such as flyers or table cards, and save the permanent surfaces such as signs and packaging for when your handle is settled. Our guide to static and dynamic codes explains the trade-off in more detail."
+              ]
+          },
+          {
+              "id": "faq",
+              "heading": "Quick answers",
+              "paragraphs": [
+                  "Short answers to common questions about Instagram QR codes."
+              ],
+              "faqs": [
+                  {
+                      "question": "Is the Instagram QR code free?",
+                      "answer": "Yes. Qraftt creates static Instagram QR codes for free, with no account, and the downloads have no watermark."
+                  },
+                  {
+                      "question": "Can I link to a post or reel instead of my profile?",
+                      "answer": "Yes. Copy the share link of the post or reel and paste it into the URL generator. The code then opens that item."
+                  },
+                  {
+                      "question": "Will it work with the normal phone camera?",
+                      "answer": "Most recent phones read link codes from the camera and offer to open the link. Test on the devices your customers use."
+                  },
+                  {
+                      "question": "Does the code expire?",
+                      "answer": "A static code does not expire, but it only works while the profile address it contains remains valid."
+                  }
+              ]
+          }
+      ],
+      "sources": [
+          {
+              "href": "https://techcrunch.com/2024/10/15/instagrams-latest-feature-is-a-digital-business-card-for-your-profile",
+              "label": "TechCrunch — Instagram profile cards with a QR code"
+          },
+          {
+              "href": "https://www.qrcode.com/en/howto/trouble.html",
+              "label": "DENSO WAVE — Troubleshooting QR Code reading"
+          }
+      ]
   }
-} satisfies Record<"how-to-create-an-event-qr-code-for-invitations-and-rsvp" | "qr-codes-for-product-packaging-and-manuals" | "are-qr-codes-safe" | "wifi-qr-code-for-airbnb-and-guest-rooms", BlogArticle>;
+} satisfies Record<"how-to-create-an-event-qr-code-for-invitations-and-rsvp" | "qr-codes-for-product-packaging-and-manuals" | "are-qr-codes-safe" | "wifi-qr-code-for-airbnb-and-guest-rooms" | "instagram-qr-code-for-business-profiles", BlogArticle>;
