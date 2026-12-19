@@ -41,6 +41,7 @@ const expectedArticleSlugs = [
   "qr-code-for-an-image-or-photo",
   "how-to-make-a-location-qr-code",
   "qr-code-vs-barcode",
+  "wifi-qr-code-for-airbnb-and-guest-rooms",
   "discord-qr-code-for-community-events",
   "spotify-qr-code-for-playlists-and-events",
   "google-sheets-qr-code-for-public-schedules",
