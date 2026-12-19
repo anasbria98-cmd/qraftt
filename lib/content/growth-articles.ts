@@ -833,5 +833,1204 @@ export const growthArticles = {
               "label": "DENSO WAVE — Troubleshooting QR Code reading"
           }
       ]
+  },
+  "facebook-qr-code-for-business-pages": {
+    "slug": "facebook-qr-code-for-business-pages",
+    "title": "Facebook QR Code for Business Pages, Groups and Events",
+    "description": "Create a Facebook QR code that opens your page, group or event. Learn what link to use, how to design the code and where to place it for more followers.",
+    "excerpt": "One scan can take a customer from your shop window to your Facebook page. Here is how to choose the right link, design the code and print it well.",
+    "image": {
+      "src": "/images/blog/facebook-qr-code-for-business-pages.svg",
+      "alt": "Illustration of a shop window sticker with a QR code that opens a Facebook page",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/facebook-qr-code-generator",
+        "label": "Facebook QR Code Generator",
+        "description": "Link to a page, group or event."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Add your logo, colours and a frame."
+      },
+      {
+        "href": "/event-qr-code-generator",
+        "label": "Event QR Code Generator",
+        "description": "Share event details on invitations."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "Why use a QR code for Facebook",
+        "paragraphs": [
+          "People rarely search for a business name on their phone while standing in front of a sign. A QR code removes that step: one scan opens your page, and the visitor can follow it, read recent posts or send a message.",
+          "It works best where a physical visit can turn into an online relationship, such as shop windows, receipts, packaging, flyers, market stalls and event posters."
+        ]
+      },
+      {
+        "id": "which-link",
+        "heading": "Choose the right Facebook link",
+        "paragraphs": [
+          "Decide what you want people to do. A page address is right for general follows and updates. A group address suits communities and clubs. An event address suits a one-off gathering, and a link to a single post suits a specific offer or announcement.",
+          "Copy the public link from your browser or the Share option in Facebook and test it in a private window. If it asks you to log in or says the content is unavailable, visitors will have the same problem, so check the privacy settings of the page, group or event first."
+        ]
+      },
+      {
+        "id": "create",
+        "heading": "Create the code in a few steps",
+        "paragraphs": [
+          "Open the Qraftt Facebook generator, paste the public link and preview the code. Choose dark modules on a light background, add a short frame such as 'Follow us on Facebook' and, if you want, a small logo in the centre.",
+          "Download an SVG for professional printing or a high-resolution PNG for screens and home printers. Scan the result with at least two different phones before using it anywhere."
+        ]
+      },
+      {
+        "id": "design",
+        "heading": "Design and placement",
+        "paragraphs": [
+          "Keep strong contrast between the code and its background, leave the quiet border empty and keep any logo small, because it covers modules that error correction must rebuild. A call to action next to the code tells people why to scan.",
+          "Place the code at eye or hand height on a flat, matte surface. Counters, door stickers, table cards and delivery bags work well. Avoid curved or glossy materials that reflect light."
+        ]
+      },
+      {
+        "id": "maintenance",
+        "heading": "Keep the destination working",
+        "paragraphs": [
+          "A static code stores the exact link you entered. If you rename the page or delete the event, the printed code will point to something that no longer exists. Pick the page or group address you plan to keep before printing in volume.",
+          "For short-lived events, print on cheap, replaceable material and remove the code once the event has passed. Our guide to static and dynamic codes explains the trade-off."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about Facebook QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Is a Facebook QR code free to make?",
+            "answer": "Yes. Qraftt creates static codes for free with no account and no watermark."
+          },
+          {
+            "question": "Can I link to a Facebook group?",
+            "answer": "Yes, as long as the group is public or the people scanning already have access. Private groups ask visitors to request to join."
+          },
+          {
+            "question": "Will the code open the Facebook app?",
+            "answer": "On most phones the link opens in the app if it is installed, otherwise in the browser. Test on the devices your customers use."
+          },
+          {
+            "question": "Does the code expire?",
+            "answer": "A static code does not expire, but it works only while the Facebook link it contains remains valid."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.qrcode.com/en/howto/code.html",
+        "label": "DENSO WAVE — How to use QR Codes"
+      },
+      {
+        "href": "https://www.qrcode.com/en/howto/trouble.html",
+        "label": "DENSO WAVE — Troubleshooting QR Code reading"
+      }
+    ]
+  },
+  "youtube-qr-code-for-channels-and-videos": {
+    "slug": "youtube-qr-code-for-channels-and-videos",
+    "title": "YouTube QR Code: Link Print to a Video, Playlist or Channel",
+    "description": "Make a YouTube QR code for a video, playlist or channel. Learn which link to use, how to add it to packaging, manuals and posters, and how to test it.",
+    "excerpt": "A QR code can put a demo video exactly where people need it. Here is how to link a video, playlist or channel and print the code so it scans first time.",
+    "image": {
+      "src": "/images/blog/youtube-qr-code-for-channels-and-videos.svg",
+      "alt": "Illustration of a product manual page with a QR code that opens a how-to video",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/youtube-qr-code-generator",
+        "label": "YouTube QR Code Generator",
+        "description": "Open a video, playlist or channel."
+      },
+      {
+        "href": "/pdf-qr-code-generator",
+        "label": "PDF QR Code Generator",
+        "description": "Pair a video with a printable guide."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Add your logo, colours and a frame."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "Where a YouTube code is useful",
+        "paragraphs": [
+          "Video explains what a paragraph cannot. Assembly steps, cleaning routines, recipes, exercise moves and software tutorials are all easier to follow when you can watch them, and a QR code puts the video one scan away from the object it explains.",
+          "Typical places are product manuals, packaging inserts, equipment labels, classroom handouts, gym posters, conference slides and event programmes."
+        ]
+      },
+      {
+        "id": "video-playlist-channel",
+        "heading": "Video, playlist or channel?",
+        "paragraphs": [
+          "Link to a single video when the print item covers one task. Link to a playlist when there are several related steps, such as a full set-up series, so viewers can move on without searching. Link to the channel when the goal is subscribers or a general introduction.",
+          "Before printing, play the link in a private window. Make sure the video is public or unlisted, not private, and that it is not restricted by age, region or embedding settings that could block your audience."
+        ]
+      },
+      {
+        "id": "create",
+        "heading": "How to create the code",
+        "paragraphs": [
+          "Copy the share link from the YouTube Share button, paste it into the Qraftt YouTube generator and check the preview. Add a short frame such as 'Watch the setup video' so people know what to expect.",
+          "Export an SVG for print or a PNG for slides, and scan it with two phones, both from the camera app and, if you can, from a scanner app."
+        ]
+      },
+      {
+        "id": "print",
+        "heading": "Printing and placement",
+        "paragraphs": [
+          "Give the code enough size for the viewing distance: about 2.5 to 3 centimetres works for a manual or label held in the hand, and a poster scanned from a metre away needs a much larger code. Keep dark modules on a light background and leave the quiet zone empty.",
+          "Put the code next to the step or product part it explains, not on a separate back page. If the item will be used without signal, such as in a basement or on a trail, add the key steps in text as a backup."
+        ]
+      },
+      {
+        "id": "maintenance",
+        "heading": "Keeping the link alive",
+        "paragraphs": [
+          "A static code points at one address. If you delete the video, change its visibility to private or replace it with a new upload, printed codes will break. Update an existing video where possible instead of deleting it, and keep a list of which printed items use which link.",
+          "For a series that changes often, link to a playlist and edit the playlist, so the printed code never has to change."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about YouTube QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Is it free?",
+            "answer": "Yes. Qraftt generates static YouTube QR codes at no cost, with no account and no watermark."
+          },
+          {
+            "question": "Can I link to a specific time in a video?",
+            "answer": "Yes, if the share link includes a start time. Copy it from the Share option with the start-at box ticked and paste it into the generator."
+          },
+          {
+            "question": "Does the viewer need the YouTube app?",
+            "answer": "No. The link opens in the app if installed, otherwise in the phone's browser."
+          },
+          {
+            "question": "Will the code stop working if I rename the channel?",
+            "answer": "Video links keep working after a channel rename, but links built on a channel handle can change, so test them after any rename."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.qrcode.com/en/howto/code.html",
+        "label": "DENSO WAVE — How to use QR Codes"
+      },
+      {
+        "href": "https://www.qrcode.com/en/howto/trouble.html",
+        "label": "DENSO WAVE — Troubleshooting QR Code reading"
+      }
+    ]
+  },
+  "telegram-qr-code-for-channels-and-groups": {
+    "slug": "telegram-qr-code-for-channels-and-groups",
+    "title": "Telegram QR Code for Channels, Groups and Bots",
+    "description": "Create a Telegram QR code that opens your channel, group, bot or username. Learn which link to use, how to design the code and how to keep invite links safe.",
+    "excerpt": "Telegram links are short, but a QR code is faster still. This guide covers channels, groups, bots and usernames, and how to avoid common mistakes.",
+    "image": {
+      "src": "/images/blog/telegram-qr-code-for-channels-and-groups.svg",
+      "alt": "Illustration of a poster with a QR code that opens a Telegram channel",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/telegram-qr-code-generator",
+        "label": "Telegram QR Code Generator",
+        "description": "Open a channel, group, bot or username."
+      },
+      {
+        "href": "/url-qr-code-generator",
+        "label": "URL QR Code Generator",
+        "description": "Turn any web address into a code."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Add your logo, colours and a frame."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "When a Telegram code helps",
+        "paragraphs": [
+          "Channels, groups and bots are easy to find once you know the name, but typing an @username from a poster invites mistakes. A QR code opens the right destination straight away, which is why clubs, communities, local services and event organisers print them on posters, flyers and stands.",
+          "It is also useful for support: a code on a product or in a venue can open a bot that answers common questions."
+        ]
+      },
+      {
+        "id": "link-types",
+        "heading": "The kinds of Telegram link",
+        "paragraphs": [
+          "A public channel, group, bot or user has a short t.me address based on its username. Private groups and channels use an invite link, which anyone holding it can use to join.",
+          "Telegram documents these link formats for developers. Use the public address for anything you want everyone to find, and treat an invite link as a key: anyone who scans the code can join, so only print it where that is acceptable."
+        ]
+      },
+      {
+        "id": "create",
+        "heading": "Create the code",
+        "paragraphs": [
+          "Copy the t.me link from the channel, group or profile info screen. Paste it into the Qraftt Telegram generator, check the preview and add a frame such as 'Join our channel'.",
+          "Download an SVG for print or a PNG for screens. Test with a phone that has Telegram installed and, if you can, one that does not, to see what a new user would experience."
+        ]
+      },
+      {
+        "id": "safety",
+        "heading": "Keep it safe",
+        "paragraphs": [
+          "Never print an invite link for a private group on public material unless you are ready for anyone to join. If a link leaks, revoke it in Telegram and replace the printed codes.",
+          "Visitors should also be able to trust the code. Stick it where only you control the surface, because stickers placed over a real code are a known scam. The FTC warns people to be careful with codes in public places, so a short line naming your channel next to the code builds trust."
+        ]
+      },
+      {
+        "id": "design",
+        "heading": "Design and placement",
+        "paragraphs": [
+          "Use dark modules on a light background, keep the border clear and make the logo small. Put the code at eye level and add one line telling people what they will join.",
+          "For events, place the code on a registration desk, programme or screen, and show the channel name beside it in text."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about Telegram QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Is a Telegram QR code free?",
+            "answer": "Yes. Qraftt creates it for free, with no account and no watermark."
+          },
+          {
+            "question": "Does the scanner need Telegram?",
+            "answer": "If the app is installed the link opens there. Otherwise it opens a web page that prompts the visitor to install or use the web version."
+          },
+          {
+            "question": "Can I link to my personal profile?",
+            "answer": "You can link to a public username, but think about whether you want strangers to message you before printing it widely."
+          },
+          {
+            "question": "What if I change my username?",
+            "answer": "The old link stops working, so decide on a stable username before printing in volume."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://core.telegram.org/api/links",
+        "label": "Telegram — Deep links documentation"
+      },
+      {
+        "href": "https://www.consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet",
+        "label": "FTC — Consumer alert on QR codes in public places"
+      }
+    ]
+  },
+  "paypal-qr-code-for-payment-requests": {
+    "slug": "paypal-qr-code-for-payment-requests",
+    "title": "PayPal QR Code: Safe Ways to Share a Payment Link",
+    "description": "Learn how to make a QR code that opens an official PayPal payment or donation link, where to use it and how to keep customers safe from fake codes.",
+    "excerpt": "A printed PayPal code can speed up small payments, but only if customers trust it. This guide covers the link to use, the design and the safety basics.",
+    "image": {
+      "src": "/images/blog/paypal-qr-code-for-payment-requests.svg",
+      "alt": "Illustration of a counter card with a QR code that links to a PayPal payment page",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/paypal-qr-code-generator",
+        "label": "PayPal QR Code Generator",
+        "description": "Link to an official PayPal destination."
+      },
+      {
+        "href": "/url-qr-code-generator",
+        "label": "URL QR Code Generator",
+        "description": "Turn any web address into a code."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Add your logo, colours and a frame."
+      }
+    ],
+    "sections": [
+      {
+        "id": "what",
+        "heading": "What the code does",
+        "paragraphs": [
+          "A PayPal QR code made with Qraftt is a static code that stores a link. When someone scans it, their phone opens that PayPal page and they complete the payment inside PayPal. Qraftt never handles the money, sees the payment or needs your account.",
+          "That makes it a convenient way to put a payment route on an invoice, a market stall sign, a counter card or a donation poster."
+        ]
+      },
+      {
+        "id": "link",
+        "heading": "Use an official link",
+        "paragraphs": [
+          "Use only an official PayPal link that you created or copied from your own PayPal account, such as a payment-request or donation link. Open it in a private browser window and check that it shows your name or business and the correct purpose.",
+          "If you share a general profile link, customers may have to type the amount themselves. If you create a request for a fixed amount, the amount is clearer, but you need a separate code for each price."
+        ]
+      },
+      {
+        "id": "create",
+        "heading": "Create and test",
+        "paragraphs": [
+          "Paste the link into the Qraftt PayPal generator, add a short frame such as 'Pay with PayPal' and download the code. Scan it with two phones and make sure the payment page loads with the right details. Stop before completing any payment unless you want to test with a small amount you can refund.",
+          "Print the code in black on white or another high-contrast combination and keep it large enough to scan from a counter."
+        ]
+      },
+      {
+        "id": "trust",
+        "heading": "Make it trustworthy",
+        "paragraphs": [
+          "Payment codes are a favourite target for scammers, who stick fake codes over real ones. Place your code on a surface you control, check regularly that no sticker has been added on top and print the business name in text next to the code.",
+          "Tell customers what the code does and what they should see on the payment page, so a different name or amount looks suspicious. The FTC has guidance on spotting unexpected codes in public places."
+        ]
+      },
+      {
+        "id": "alternatives",
+        "heading": "Offer more than one option",
+        "paragraphs": [
+          "Not everyone wants to pay by phone, so keep other payment methods available. Treat the code as an extra convenience, not the only way to pay.",
+          "For recurring services, keep records of who paid what in your PayPal account rather than relying on the code alone."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about PayPal QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Does Qraftt take any fee?",
+            "answer": "No. Qraftt is free and does not process payments. PayPal's own fees apply to payments made through PayPal."
+          },
+          {
+            "question": "Can I change the amount later?",
+            "answer": "A static code keeps the link you entered. To change the amount or destination, create and print a new code."
+          },
+          {
+            "question": "Is it safe?",
+            "answer": "A code from your own PayPal link is as safe as the link itself. Protect it from tampering and check it regularly."
+          },
+          {
+            "question": "Do customers need a PayPal account?",
+            "answer": "That depends on the PayPal page you link to and the options enabled in your account."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet",
+        "label": "FTC — Consumer alert on QR codes in public places"
+      },
+      {
+        "href": "https://www.qrcode.com/en/howto/trouble.html",
+        "label": "DENSO WAVE — Troubleshooting QR Code reading"
+      }
+    ]
+  },
+  "phone-number-qr-code-for-click-to-call": {
+    "slug": "phone-number-qr-code-for-click-to-call",
+    "title": "Phone Number QR Code: Add a One-Tap Call to Print",
+    "description": "Create a phone number QR code that starts a call when scanned. Learn the correct number format, where to use it and how it differs from vCard and SMS codes.",
+    "excerpt": "Dialling from a printed number invites typos. A phone QR code lets people call with one scan. Here is how to format, design and place it.",
+    "image": {
+      "src": "/images/blog/phone-number-qr-code-for-click-to-call.svg",
+      "alt": "Illustration of a shop sign with a QR code that starts a phone call",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 5,
+    "generators": [
+      {
+        "href": "/phone-qr-code-generator",
+        "label": "Phone QR Code Generator",
+        "description": "Start a call with one scan."
+      },
+      {
+        "href": "/sms-qr-code-generator",
+        "label": "SMS QR Code Generator",
+        "description": "Open a pre-filled text message."
+      },
+      {
+        "href": "/vcard-qr-code-generator",
+        "label": "vCard QR Code Generator",
+        "description": "Share a full contact card."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "Why a phone code beats a printed number",
+        "paragraphs": [
+          "Reading a number from a sign and typing it into a phone takes time and often goes wrong. A phone QR code opens the dialler with the number already filled in, so the caller only has to press call.",
+          "It suits situations where people are standing in front of the sign: shop windows, property boards, equipment labels, vehicles and service stickers."
+        ]
+      },
+      {
+        "id": "format",
+        "heading": "Use the international format",
+        "paragraphs": [
+          "Write the number in international form: a plus sign, the country code, then the number without spaces or brackets, for example +212 followed by the local digits. This is the style set out in the E.164 numbering plan and the tel URI standard.",
+          "International format works for callers in any country, while a local number may fail for someone scanning from abroad or from a roaming phone."
+        ]
+      },
+      {
+        "id": "create",
+        "heading": "Create and test the code",
+        "paragraphs": [
+          "Enter the number in the Qraftt phone generator and check the preview. Add a frame such as 'Call us' and download an SVG or PNG.",
+          "Scan with an iPhone and an Android phone. The scanner should offer to call the number. Check that the digits shown are the ones you expect before printing."
+        ]
+      },
+      {
+        "id": "which",
+        "heading": "Phone, SMS or vCard?",
+        "paragraphs": [
+          "A phone code starts a voice call. An SMS code opens a pre-filled text message, which is better for support requests you can answer later. A vCard code saves the full contact, including name, email and address, so people can find you again.",
+          "Many businesses print two codes, such as call and save contact, but a single clear option is often better on a small card."
+        ]
+      },
+      {
+        "id": "placement",
+        "heading": "Placement and size",
+        "paragraphs": [
+          "Put the code where callers stand: at eye level on a window or at hand height on a label. For a handheld card, about 2.5 to 3 centimetres is the minimum, and larger for a sign scanned from further away.",
+          "Print the number in text beside the code as a backup for people who prefer to dial by hand."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about phone QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Does the code call automatically?",
+            "answer": "No. The phone shows the number and asks the user to confirm the call."
+          },
+          {
+            "question": "Can I use a landline?",
+            "answer": "Yes. Any number that can be dialled works, as long as you enter it in international format."
+          },
+          {
+            "question": "What if my number changes?",
+            "answer": "A static code keeps the old number, so reprint it. Choose a stable number for permanent signs."
+          },
+          {
+            "question": "Is it free?",
+            "answer": "Yes. Qraftt creates phone QR codes for free with no account and no watermark."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.rfc-editor.org/rfc/rfc3966.html",
+        "label": "IETF RFC 3966 — The tel URI for telephone numbers"
+      },
+      {
+        "href": "https://www.itu.int/rec/T-REC-E.164/en",
+        "label": "ITU — Recommendation E.164 on international phone numbers"
+      }
+    ]
+  },
+  "calendar-qr-code-for-adding-events": {
+    "slug": "calendar-qr-code-for-adding-events",
+    "title": "Calendar QR Code: Let Guests Save Your Event in One Scan",
+    "description": "Create a calendar QR code that lets people add a dated event to their phone. Learn what to include, how it differs from an RSVP code and how to test it.",
+    "excerpt": "Posters get photographed and forgotten. A calendar QR code lets people save the date straight into their phone. Here is how to set it up properly.",
+    "image": {
+      "src": "/images/blog/calendar-qr-code-for-adding-events.svg",
+      "alt": "Illustration of an event poster with a QR code that adds the event to a phone calendar",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/calendar-qr-code-generator",
+        "label": "Calendar QR Code Generator",
+        "description": "Let people save a dated event."
+      },
+      {
+        "href": "/event-qr-code-generator",
+        "label": "Event QR Code Generator",
+        "description": "Share event details on invitations."
+      },
+      {
+        "href": "/rsvp-qr-code-generator",
+        "label": "RSVP QR Code Generator",
+        "description": "Collect replies from a form."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "Why add a calendar code to an event",
+        "paragraphs": [
+          "People intend to come to your event, then forget the time. A calendar code lets them save the date, time and location to their phone calendar in a single action, so the reminder lives where they already look.",
+          "It is useful for conferences, classes, webinars, appointments, rehearsals and community meetings."
+        ]
+      },
+      {
+        "id": "what",
+        "heading": "What the code contains",
+        "paragraphs": [
+          "A calendar code stores the event details in the code itself, using the iCalendar format described in RFC 5545: a title, start and end time, a location and an optional description. Nothing is fetched from a server, so it works even when the signal is weak.",
+          "Qraftt encodes the time, but it does not send reminders or create notifications. Once the event is saved, the phone's calendar app handles alerts."
+        ]
+      },
+      {
+        "id": "create",
+        "heading": "Create the event code",
+        "paragraphs": [
+          "Open the Qraftt calendar generator and enter a clear title, the start and end time and the location. Keep the title short and recognisable, because it appears in the calendar. Add one line of description with a web address or room number if needed.",
+          "Download the code, then scan it with an iPhone and an Android phone. Check that the date, time and time zone appear correctly before you print."
+        ]
+      },
+      {
+        "id": "timezone",
+        "heading": "Dates and time zones",
+        "paragraphs": [
+          "Double-check the time zone, especially for online events with international guests. A webinar at 9 a.m. in one city is a different hour elsewhere. State the zone in the printed text next to the code.",
+          "If the date can still change, use a link to an event page instead of a fixed calendar entry, because a printed calendar code cannot be updated."
+        ]
+      },
+      {
+        "id": "combine",
+        "heading": "Calendar, event or RSVP?",
+        "paragraphs": [
+          "A calendar code saves the date. An event page can hold the full programme, map and updates, and an RSVP code collects replies. Many organisers use two codes on a card: one to save the date and one to respond.",
+          "Keep the card readable by labelling each code with what it does."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about calendar QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Does the code add the event automatically?",
+            "answer": "The phone asks the person to confirm and choose a calendar before saving."
+          },
+          {
+            "question": "Can I edit the event after printing?",
+            "answer": "No. A static code keeps the details you entered, so reprint it if the time or place changes."
+          },
+          {
+            "question": "Does it work on iPhone and Android?",
+            "answer": "Most modern phones read calendar codes from the camera. Test on the devices your guests use."
+          },
+          {
+            "question": "Is it free?",
+            "answer": "Yes. Qraftt creates calendar codes for free, with no account and no watermark."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.rfc-editor.org/rfc/rfc5545.html",
+        "label": "IETF RFC 5545 — iCalendar"
+      },
+      {
+        "href": "https://www.qrcode.com/en/howto/trouble.html",
+        "label": "DENSO WAVE — Troubleshooting QR Code reading"
+      }
+    ]
+  },
+  "text-qr-code-for-short-notes-and-labels": {
+    "slug": "text-qr-code-for-short-notes-and-labels",
+    "title": "Text QR Code: Store a Short Message Without Internet",
+    "description": "Learn when a plain text QR code is the right choice, how much text fits, and how to use it for labels, notes, serial numbers and classroom materials.",
+    "excerpt": "Not every code needs a website. A text QR code stores a short message inside the pattern, so it works offline. Here is when to use one and how to keep it scannable.",
+    "image": {
+      "src": "/images/blog/text-qr-code-for-short-notes-and-labels.svg",
+      "alt": "Illustration of an equipment label with a QR code that stores a short text note",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 5,
+    "generators": [
+      {
+        "href": "/text-qr-code-generator",
+        "label": "Text QR Code Generator",
+        "description": "Store a short message in the code."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Add your logo, colours and a frame."
+      },
+      {
+        "href": "/url-qr-code-generator",
+        "label": "URL QR Code Generator",
+        "description": "Turn any web address into a code."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "What a text code does",
+        "paragraphs": [
+          "A text QR code stores the words themselves rather than a web address. When someone scans it, their phone shows the text, and no internet connection is needed. That makes it useful for places with poor signal and for information that should never change.",
+          "Examples include a serial number on equipment, a locker code, an ingredient note on packaging, a short instruction on a machine and a quiz answer on a worksheet."
+        ]
+      },
+      {
+        "id": "limits",
+        "heading": "How much text fits",
+        "paragraphs": [
+          "A QR code has a limited capacity, and more text means a denser pattern with smaller modules. Short messages of a sentence or two give a simple code that scans easily. Long paragraphs create a code so dense that it needs a large print size or a very good camera.",
+          "If your message is long, link to a web page instead, or split the information across several codes."
+        ]
+      },
+      {
+        "id": "create",
+        "heading": "Create a text code",
+        "paragraphs": [
+          "Type or paste the message into the Qraftt text generator and watch the preview as you go. If the pattern looks crowded, shorten the text. Avoid unusual symbols and emoji where you can, because they take more space and some scanners display them badly.",
+          "Download an SVG for print and test it on two phones."
+        ]
+      },
+      {
+        "id": "privacy",
+        "heading": "Do not hide secrets in it",
+        "paragraphs": [
+          "Anyone can read a QR code, so never store passwords, private data or anything sensitive in a text code. A code is a convenient way to share information, not a way to protect it.",
+          "For access codes that people must see, consider showing them only to the right audience instead of printing them on a public surface."
+        ]
+      },
+      {
+        "id": "tips",
+        "heading": "Make it readable",
+        "paragraphs": [
+          "Keep strong contrast, leave the quiet zone empty and avoid placing the code on curved, glossy or textured surfaces. A higher error-correction level helps with wear, but it also makes the pattern denser, so balance it against the amount of text.",
+          "Add a short line such as 'Scan for care instructions' so people know it is worth scanning."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about text QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Does a text code need internet?",
+            "answer": "No. The text is stored in the code itself, so the phone shows it offline."
+          },
+          {
+            "question": "Can I add a link inside the text?",
+            "answer": "Some phones recognise web addresses in text, but a URL code is more reliable for links."
+          },
+          {
+            "question": "How long can the text be?",
+            "answer": "A few hundred characters usually scan well. The longer it gets, the larger it must be printed."
+          },
+          {
+            "question": "Is it free?",
+            "answer": "Yes. Qraftt creates text QR codes for free with no account and no watermark."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.qrcode.com/en/about/error_correction.html",
+        "label": "DENSO WAVE — Error correction feature"
+      },
+      {
+        "href": "https://github.com/zxing/zxing/wiki/Barcode-Contents",
+        "label": "ZXing — Barcode contents formats"
+      }
+    ]
+  },
+  "amazon-qr-code-for-product-and-wishlist-links": {
+    "slug": "amazon-qr-code-for-product-and-wishlist-links",
+    "title": "Amazon QR Code for Product Pages, Books and Wish Lists",
+    "description": "Create a QR code that opens an Amazon product, book, store page or public wish list. Learn which link to use, how to avoid broken links and how to place the code.",
+    "excerpt": "A printed Amazon code can send readers straight to a book, product or gift list. Here is how to pick a stable link and present it clearly.",
+    "image": {
+      "src": "/images/blog/amazon-qr-code-for-product-and-wishlist-links.svg",
+      "alt": "Illustration of a book flyer with a QR code that opens an Amazon product page",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/amazon-qr-code-generator",
+        "label": "Amazon QR Code Generator",
+        "description": "Link to a product or public list."
+      },
+      {
+        "href": "/url-qr-code-generator",
+        "label": "URL QR Code Generator",
+        "description": "Turn any web address into a code."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Add your logo, colours and a frame."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "Where an Amazon code helps",
+        "paragraphs": [
+          "Authors, makers and sellers often want people to find a listing without searching. A code on a flyer, book signing card, product insert or market stand opens the exact page in one scan.",
+          "It also suits gift guides and event cards that point to a public wish list."
+        ]
+      },
+      {
+        "id": "link",
+        "heading": "Pick a stable, official link",
+        "paragraphs": [
+          "Use the main product or list link from the official Amazon page, copied from your browser or the Share option. Avoid temporary search results and long tracking links, because they can break and they make the code denser.",
+          "Open the link in a private window to check that visitors will see the listing and not a sign-in page. For wish lists, make sure the list is set to public."
+        ]
+      },
+      {
+        "id": "create",
+        "heading": "Create the code",
+        "paragraphs": [
+          "Paste the link into the Qraftt Amazon generator and preview the pattern. Add a frame such as 'See it on Amazon' and download an SVG or PNG.",
+          "Scan the result with two phones. The link should open in the Amazon app if it is installed, otherwise in the browser."
+        ]
+      },
+      {
+        "id": "disclosure",
+        "heading": "Be clear about affiliate links",
+        "paragraphs": [
+          "If you use an affiliate link, follow the rules of the programme and the advertising rules in your country, which usually require clear disclosure. A short note near the code is a simple way to be open with readers.",
+          "Whichever link you use, name the retailer next to the code so people know where they will land."
+        ]
+      },
+      {
+        "id": "placement",
+        "heading": "Placement and upkeep",
+        "paragraphs": [
+          "Put the code beside the product name or book cover so the purpose is obvious. Keep strong contrast and a quiet border around it.",
+          "Product pages can change or be removed, and a static code cannot be edited. Print on items that are easy to replace first, and check the link from time to time."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about Amazon QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Is it free to make?",
+            "answer": "Yes. Qraftt creates static codes for free, with no account and no watermark."
+          },
+          {
+            "question": "Can I link to a wish list?",
+            "answer": "Yes, if the list is public and you copy its share link."
+          },
+          {
+            "question": "Will the product always be available?",
+            "answer": "No. Availability and prices on Amazon change, and the code only opens the page you linked."
+          },
+          {
+            "question": "Does Qraftt earn anything?",
+            "answer": "No. Qraftt does not add tracking or affiliate parameters to your link."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.qrcode.com/en/howto/code.html",
+        "label": "DENSO WAVE — How to use QR Codes"
+      },
+      {
+        "href": "https://www.consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet",
+        "label": "FTC — Consumer alert on QR codes in public places"
+      }
+    ]
+  },
+  "wedding-qr-code-for-rsvp-and-guest-photos": {
+    "slug": "wedding-qr-code-for-rsvp-and-guest-photos",
+    "title": "Wedding QR Code: RSVP, Info Page and Guest Photo Album",
+    "description": "Use QR codes on wedding invitations, table cards and signs to collect RSVPs, share the schedule and gather guest photos. Includes design and etiquette tips.",
+    "excerpt": "A few well-placed codes can handle RSVPs, directions and photo sharing without crowding your stationery. Here is how to plan them.",
+    "image": {
+      "src": "/images/blog/wedding-qr-code-for-rsvp-and-guest-photos.svg",
+      "alt": "Illustration of a wedding invitation card with a QR code for RSVP and details",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 7,
+    "generators": [
+      {
+        "href": "/rsvp-qr-code-generator",
+        "label": "RSVP QR Code Generator",
+        "description": "Collect replies from a form."
+      },
+      {
+        "href": "/event-qr-code-generator",
+        "label": "Event QR Code Generator",
+        "description": "Share event details on invitations."
+      },
+      {
+        "href": "/url-qr-code-generator",
+        "label": "URL QR Code Generator",
+        "description": "Turn any web address into a code."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "What to put behind a wedding code",
+        "paragraphs": [
+          "Wedding stationery has limited space, so a QR code is a neat way to hold more information. Common uses are an RSVP form, a wedding website with the schedule and travel guidance, a map to the venue and an album where guests can upload photos.",
+          "Use separate codes for different jobs and label each one, so guests are never unsure what a scan will do."
+        ]
+      },
+      {
+        "id": "rsvp",
+        "heading": "RSVP codes",
+        "paragraphs": [
+          "Link the code to a short online form that asks for names, attendance and any meal or accessibility needs. Keep the form simple and test it on a phone.",
+          "Print the response deadline next to the code and include a fallback such as a name or email address for guests who prefer not to use a QR code, particularly older relatives."
+        ]
+      },
+      {
+        "id": "info",
+        "heading": "Information and directions",
+        "paragraphs": [
+          "A wedding website or a single page can hold the timetable, parking, accommodation and dress code. A location code can open the venue in a map app, which is handy for rural venues or hard-to-find entrances.",
+          "Always repeat the essentials, such as date, time and venue name, in text on the card, in case guests have no signal."
+        ]
+      },
+      {
+        "id": "photos",
+        "heading": "Guest photo albums",
+        "paragraphs": [
+          "Place a code on table cards or a welcome sign that opens a shared album or upload page. Check the permissions: guests should be able to add photos without seeing private files or controlling the album.",
+          "Tell guests what the album is for and when you will close it, and consider guests who do not want to be photographed."
+        ]
+      },
+      {
+        "id": "design",
+        "heading": "Design that matches your style",
+        "paragraphs": [
+          "Choose colours that fit your stationery, but keep dark modules on a light background with strong contrast. Pale or metallic colours on textured paper often fail to scan.",
+          "Print the code at a reasonable size, about 2.5 to 3 centimetres on a card, and test a printed proof before you order the full run."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about wedding QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Are QR codes acceptable on wedding invitations?",
+            "answer": "They are increasingly common, especially for RSVPs. Offer an alternative for guests who prefer a phone number or an email."
+          },
+          {
+            "question": "Is it free to make wedding codes?",
+            "answer": "Yes. Qraftt creates the codes for free, with no account and no watermark."
+          },
+          {
+            "question": "Can I change the form after printing?",
+            "answer": "Yes, if you change the page behind the link. The printed code keeps pointing to the same address."
+          },
+          {
+            "question": "When should I test?",
+            "answer": "Test a printed proof under real lighting before ordering, and check again after you send the invitations."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.qrcode.com/en/howto/code.html",
+        "label": "DENSO WAVE — How to use QR Codes"
+      },
+      {
+        "href": "https://www.qrcode.com/en/howto/trouble.html",
+        "label": "DENSO WAVE — Troubleshooting QR Code reading"
+      }
+    ]
+  },
+  "qr-code-for-real-estate-signs-and-listings": {
+    "slug": "qr-code-for-real-estate-signs-and-listings",
+    "title": "QR Codes for Real Estate Signs, Flyers and Listings",
+    "description": "Learn how agents and landlords use QR codes on for-sale signs, window cards and flyers to link to listings, brochures, tours and contact details.",
+    "excerpt": "Passers-by often want details right away. A QR code on a sign or flyer gives them the listing, photos and contact in seconds.",
+    "image": {
+      "src": "/images/blog/qr-code-for-real-estate-signs-and-listings.svg",
+      "alt": "Illustration of a for-sale sign with a QR code that links to a property listing",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/url-qr-code-generator",
+        "label": "URL QR Code Generator",
+        "description": "Turn any web address into a code."
+      },
+      {
+        "href": "/phone-qr-code-generator",
+        "label": "Phone QR Code Generator",
+        "description": "Start a call with one scan."
+      },
+      {
+        "href": "/pdf-qr-code-generator",
+        "label": "PDF QR Code Generator",
+        "description": "Pair a video with a printable guide."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "Why QR codes suit property marketing",
+        "paragraphs": [
+          "A buyer or tenant who walks past a property wants answers now: the price, the photos, the size and who to call. A sign has room for a few words, but a QR code can open the full listing, a floor plan or a video tour.",
+          "Agents also use codes on window displays, open-house cards, brochures and newspaper adverts."
+        ]
+      },
+      {
+        "id": "what",
+        "heading": "What to link to",
+        "paragraphs": [
+          "Link to the live listing page for a single property, so photos and price stay current. For a brochure, link to a PDF with the details. For a viewing request, link to a form or a booking page.",
+          "A phone code beside it lets people call the agent immediately, and a location code can help with directions to open houses."
+        ]
+      },
+      {
+        "id": "sign",
+        "heading": "Size and distance on signs",
+        "paragraphs": [
+          "A sign is scanned from further away than a card, so the code must be larger. As a rule of thumb the width should be about a tenth of the scanning distance, so a code scanned from two metres should be at least around 20 centimetres wide.",
+          "Mount it at a height people can reach without stepping into the road or onto private land, and keep it flat, matte and free from reflections."
+        ]
+      },
+      {
+        "id": "updates",
+        "heading": "Keep listings up to date",
+        "paragraphs": [
+          "When a property sells or is let, the listing page may disappear. Decide what a code should show afterwards, such as a 'sold' notice and your agency contact, so scans never end on an error.",
+          "Use a link to a page you control, so you can change what it shows without printing a new sign."
+        ]
+      },
+      {
+        "id": "trust",
+        "heading": "Build trust",
+        "paragraphs": [
+          "Show your agency name and a short line near the code. Fake codes on property signs are a known risk, so check signs regularly for stickers placed over the original.",
+          "Include a phone number in text as well, for people who do not scan."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about real estate QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Can I use one code for all my listings?",
+            "answer": "It is better to use one code per property, or one code for your agency page, so visitors land on the right information."
+          },
+          {
+            "question": "Is it free?",
+            "answer": "Yes. Qraftt creates static QR codes for free, with no account and no watermark."
+          },
+          {
+            "question": "How big should the code be on a sign?",
+            "answer": "As a guide, about a tenth of the scanning distance. Test it from where people will actually stand."
+          },
+          {
+            "question": "Can I track scans?",
+            "answer": "Qraftt static codes do not track scans. Use analytics on the page you link to if you need statistics."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://www.qrcode.com/en/howto/code.html",
+        "label": "DENSO WAVE — How to use QR Codes"
+      },
+      {
+        "href": "https://www.qrcode.com/en/howto/trouble.html",
+        "label": "DENSO WAVE — Troubleshooting QR Code reading"
+      }
+    ]
+  },
+  "qr-code-for-business-cards": {
+    "slug": "qr-code-for-business-cards",
+    "title": "QR Code for Business Cards: What to Link and How to Print It",
+    "description": "Add a QR code to your business card that saves your contact, opens your site or profile, and scans reliably. Learn what to link, size and layout.",
+    "excerpt": "A business card has little room, but a QR code can hold your full contact details or a link to your work. Here is how to choose and print it.",
+    "image": {
+      "src": "/images/blog/qr-code-for-business-cards.svg",
+      "alt": "Illustration of a business card with a QR code that saves contact details",
+      "width": 1200,
+      "height": 630
+    },
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readingMinutes": 6,
+    "generators": [
+      {
+        "href": "/vcard-qr-code-generator",
+        "label": "vCard QR Code Generator",
+        "description": "Share a full contact card."
+      },
+      {
+        "href": "/linkedin-qr-code-generator",
+        "label": "LinkedIn QR Code Generator",
+        "description": "Link to your professional profile."
+      },
+      {
+        "href": "/qr-code-generator",
+        "label": "Free QR Code Generator",
+        "description": "Add your logo, colours and a frame."
+      }
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "heading": "Why put a QR code on a card",
+        "paragraphs": [
+          "Business cards get lost, and typed details get mistyped. A QR code lets the person you meet save your contact straight to their phone, or open your portfolio, without typing a thing.",
+          "It also gives you room to share more than the card can print, such as a website, a profile, a calendar link or a PDF."
+        ]
+      },
+      {
+        "id": "what",
+        "heading": "What to link",
+        "paragraphs": [
+          "The most useful choice is a vCard code, which stores your name, phone, email, company and address and offers to save them as a contact. A link to a LinkedIn profile or a portfolio works if your work is the main reason someone will get in touch.",
+          "Choose one main action, because a card with three codes is confusing. If you need more, put the second one on the back."
+        ]
+      },
+      {
+        "id": "create",
+        "heading": "Create and test",
+        "paragraphs": [
+          "Use the Qraftt vCard generator, fill in your details and download the code. Keep the data lean, because every extra field makes the pattern denser, and a dense code is harder to print small.",
+          "Scan with two phones, check that the saved contact looks right and fix typos before printing."
+        ]
+      },
+      {
+        "id": "print",
+        "heading": "Size, margins and paper",
+        "paragraphs": [
+          "About 2 to 2.5 centimetres square is a practical minimum for a business card, with a quiet border around it. Choose dark modules on a light background, and avoid gloss, foil and dark card stock behind the code.",
+          "Ask your printer to print the code from a vector SVG file for crisp edges, and check a proof."
+        ]
+      },
+      {
+        "id": "design",
+        "heading": "Design with the card",
+        "paragraphs": [
+          "Place the code where it will not be cut by trimming, and add a short line such as 'Scan to save my contact'. A small logo in the centre is fine if it is simple.",
+          "Keep text such as your name and phone number on the card, so the code is a convenience and not the only way to reach you."
+        ]
+      },
+      {
+        "id": "faq",
+        "heading": "Quick answers",
+        "paragraphs": [
+          "Short answers to common questions about business card QR codes."
+        ],
+        "faqs": [
+          {
+            "question": "Is a QR code on a business card still professional?",
+            "answer": "Yes, when it has a clear purpose and works reliably, many people find it convenient."
+          },
+          {
+            "question": "Can I update the contact later?",
+            "answer": "A static code keeps the details you entered. Reprint when your phone or email changes."
+          },
+          {
+            "question": "How many details should I include?",
+            "answer": "Name, phone, email and company are enough. More fields make the code harder to scan."
+          },
+          {
+            "question": "Is it free?",
+            "answer": "Yes. Qraftt creates the code for free with no account and no watermark."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "href": "https://github.com/zxing/zxing/wiki/Barcode-Contents",
+        "label": "ZXing — Barcode contents formats"
+      },
+      {
+        "href": "https://www.qrcode.com/en/howto/trouble.html",
+        "label": "DENSO WAVE — Troubleshooting QR Code reading"
+      }
+    ]
   }
-} satisfies Record<"how-to-create-an-event-qr-code-for-invitations-and-rsvp" | "qr-codes-for-product-packaging-and-manuals" | "are-qr-codes-safe" | "wifi-qr-code-for-airbnb-and-guest-rooms" | "instagram-qr-code-for-business-profiles", BlogArticle>;
+} satisfies Record<"how-to-create-an-event-qr-code-for-invitations-and-rsvp" | "qr-codes-for-product-packaging-and-manuals" | "are-qr-codes-safe" | "wifi-qr-code-for-airbnb-and-guest-rooms" | "instagram-qr-code-for-business-profiles" | "facebook-qr-code-for-business-pages" | "youtube-qr-code-for-channels-and-videos" | "telegram-qr-code-for-channels-and-groups" | "paypal-qr-code-for-payment-requests" | "phone-number-qr-code-for-click-to-call" | "calendar-qr-code-for-adding-events" | "text-qr-code-for-short-notes-and-labels" | "amazon-qr-code-for-product-and-wishlist-links" | "wedding-qr-code-for-rsvp-and-guest-photos" | "qr-code-for-real-estate-signs-and-listings" | "qr-code-for-business-cards", BlogArticle>;
