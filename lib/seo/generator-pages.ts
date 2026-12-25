@@ -3422,12 +3422,13 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     faq: [
       {
         question: "How do I get a QR code for Google reviews?",
-        answer: "Copy your business review request link and generate a static code.",
+        answer:
+          "Copy the customer-facing review link from the correct Google Business Profile, paste it into Qraftt, and scan the preview. Customize the design, download PNG or SVG, and test the exported file before printing.",
       },
       {
         question: "Where do I get my Google review link?",
         answer:
-          "Copy it from the correct Google Business Profile’s review-request option. Use the customer-facing link rather than an owner, manager, or dashboard URL, then test it while signed out before printing.",
+          "On a computer, sign in to the Google Account that manages the business and open your Business Profile. Select Read Reviews, then Get more reviews, and copy the link. Google can rename these buttons. Test the link while signed out before printing.",
       },
       {
         question: "What is the difference between a review link and a Maps listing?",
@@ -3473,11 +3474,6 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
         question: "Can Qraftt see who scans or leaves a review?",
         answer:
           "No—Qraftt does not use a redirect or scan-tracking service for this static code. It cannot identify scanners or see the review they submit to Google.",
-      },
-      {
-        question: "How do I create a QR code for Google reviews?",
-        answer:
-          "Copy the customer-facing review link from the correct Google Business Profile, paste it into Qraftt, and scan the preview. Customize the design, download PNG or SVG, and test the exported file before printing.",
       },
       {
         question: "How do customers use a Google review QR code?",
@@ -3592,7 +3588,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         title: "Copy your Google review link",
         description:
-          "Get the review-request link from your Google Business Profile or copy the correct public Google Maps destination.",
+          "Open your Google Business Profile, select Read Reviews, then Get more reviews, and copy the link. A public Google Maps listing also works, with extra steps for the customer.",
       },
       {
         title: "Paste and verify the destination",
@@ -3657,7 +3653,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
   },
   "menu-qr-code-generator": {
-    badge: "Free · No signup · Direct menu link",
+    badge: "Free · No signup · No expiration",
     explainer: {
       title: "Turn a public menu link into a scannable experience",
       description:
@@ -3688,7 +3684,8 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     faq: [
       {
         question: "How do I create a QR code for a menu?",
-        answer: "Publish the menu online, paste its public link and test the downloaded code.",
+        answer:
+          "Publish the menu at a public web, PDF, or ordering URL, paste that address into Qraftt, and scan the preview. Customize the design, download PNG or SVG, and test the exported file before printing.",
       },
       {
         question: "Does Qraftt host my restaurant menu?",
@@ -3726,9 +3723,9 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Yes—the QR code can open a public online-ordering page directly. The ordering platform controls availability, login, checkout, payments, and page behavior; Qraftt only encodes its URL.",
       },
       {
-        question: "How do I create a QR code for my menu?",
+        question: "Does a free menu QR code expire?",
         answer:
-          "Publish the menu at a public web, PDF, or ordering URL, paste that address into Qraftt, and scan the preview. Customize the design, download PNG or SVG, and test the exported file before printing.",
+          "No—Qraftt menu codes are static, so they have no expiration date, trial period, or scan limit. The code keeps working while your menu stays online at the same public address.",
       },
       {
         question: "Does my menu need to be online?",
@@ -3827,17 +3824,17 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a menu QR code",
     introduction:
-      "Create a restaurant menu QR code that takes guests to a public digital menu, hosted PDF, or ordering page. Qraftt validates the link and renders a static QR code. Scans open the destination directly, with no signup, menu-file upload, or Qraftt redirect.",
+      "Use this free restaurant menu QR code generator to take guests to a public digital menu, hosted PDF, or ordering page. Qraftt validates the link and renders a static QR code. Scans open the destination directly, with no signup, menu-file upload, or Qraftt redirect.",
     label: "Menu QR Generator",
     metaDescription:
-      "Use our free menu QR code generator to link a public digital menu, PDF, or ordering page, then customize and download PNG or SVG.",
+      "Free restaurant menu QR code generator: link a digital menu, PDF or ordering page. No signup, no expiration. Add your logo and download PNG or SVG.",
     related: [
       "pdf-qr-code-generator",
       "google-review-qr-code-generator",
       "wifi-qr-code-generator",
       "url-qr-code-generator",
     ],
-    seoTitle: "Free Menu QR Code Generator for Restaurants",
+    seoTitle: "Free Restaurant Menu QR Code Generator — No Expiry",
     slug: "menu-qr-code-generator",
     type: "menu",
     topic: "restaurant menu QR code",
@@ -4299,7 +4296,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
   },
   "pdf-qr-code-generator": {
-    badge: "Direct links to public PDFs",
+    badge: "Free · No signup · No expiration",
     explainer: {
       title: "Link a printed QR code to a public PDF",
       description:
@@ -4350,7 +4347,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Does the PDF QR code expire?",
         answer:
-          "No—the PDF QR code does not expire on its own. It stops working if the host removes the document, changes its URL, or restricts public access.",
+          "No—the free static code has no expiration date, trial period, or scan limit. It stops working only if the host removes the document, changes its URL, or restricts public access.",
       },
       {
         question: "Do Google Drive or cloud PDF links work?",
@@ -4466,7 +4463,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Generate a QR code for a public PDF document, such as a brochure, restaurant menu, guide, résumé, or catalog. First host the PDF at a direct public URL ending in .pdf, then paste that link to create and test a static code. Qraftt does not upload, copy, host, or serve the PDF file itself. For printed manuals, use a public URL you can keep active across updates.",
     label: "PDF QR Generator",
     metaDescription:
-      "Free PDF QR code generator: turn a public PDF link into a static QR code. Add a logo and download PNG, SVG or PDF. No signup; your file stays at its host.",
+      "Free PDF QR code generator with no expiration and no signup. Paste a public PDF link, add a logo and download a static QR code as PNG, SVG or PDF.",
     related: [
       "menu-qr-code-generator",
       "url-qr-code-generator",
@@ -4474,7 +4471,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "spreadsheet-qr-code-generator",
       "audio-qr-code-generator",
     ],
-    seoTitle: "Free PDF QR Code Generator — No Signup",
+    seoTitle: "Free PDF QR Code Generator — No Expiration, No Signup",
     slug: "pdf-qr-code-generator",
     type: "pdf-link",
     topic: "PDF QR code",
@@ -5607,7 +5604,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
   },
   "image-qr-code-generator": {
-    badge: "Free · Direct image URL · No upload",
+    badge: "Free · No signup · No expiration",
     explainer: {
       title: "Share a hosted image through a direct link",
       description:
@@ -5636,6 +5633,16 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       ],
     },
     faq: [
+      {
+        question: "How do I turn an image into a QR code?",
+        answer:
+          "Put the image online first, because a QR code is too small to hold a normal photo. Copy its direct public link, paste it into Qraftt, then download the code. Scanning it opens the image.",
+      },
+      {
+        question: "Do image QR codes expire?",
+        answer:
+          "The static code has no expiration date or scan limit. It stops being useful only if the image is deleted, moved, or made private by its host.",
+      },
       {
         question: "Does Qraftt upload or host images?",
         answer:
@@ -5757,7 +5764,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
         },
       ],
     },
-    h1: "Free Image QR Code Generator for Photos",
+    h1: "Free Image to QR Code Generator for Photos",
     howTo: [
       {
         title: "Publish the image at a stable URL",
@@ -5780,7 +5787,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "Use this image QR code generator to turn a public picture link into a QR code. It works as a photo QR code generator for any supported direct photo link. Qraftt accepts links ending in PNG, JPG, JPEG, WebP, GIF, or AVIF and renders a static QR code for the address. It does not upload, host, store, or edit the destination image.",
     label: "Image QR Generator",
     metaDescription:
-      "Make a QR code for a public image or photo link. Supports PNG, JPG, WebP, GIF and AVIF URLs; customize and download your QR code for free, no signup.",
+      "Image to QR code, free: paste a public PNG, JPG, WebP or GIF photo link and download a QR code that opens it. No signup and no expiration.",
     related: [
       "pdf-qr-code-generator",
       "audio-qr-code-generator",
