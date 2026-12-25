@@ -568,6 +568,11 @@ export const frenchGeneratorPages: Record<FrenchGeneratorSlug, GeneratorPageCont
           "Publiez le menu en ligne, collez son lien public et testez le code téléchargé.",
       },
       {
+        question: "Le QR code de mon menu expire-t-il ?",
+        answer:
+          "Non. Le code statique n’a ni date d’expiration, ni période d’essai, ni limite de scans. Il fonctionne tant que votre menu reste en ligne à la même adresse publique.",
+      },
+      {
         question: "Qraftt héberge-t-il le menu de mon restaurant ?",
         answer:
           "Non. Qraftt n’envoie ni n’héberge de menus. Saisissez une page ou un fichier de menu public que vous gérez déjà ; le QR code enregistre cette destination directement.",
@@ -931,6 +936,157 @@ export const frenchGeneratorPages: Record<FrenchGeneratorSlug, GeneratorPageCont
         title: "Portfolios et CV",
         description:
           "Reliez un document de candidature imprimé à une fiche contact structurée, tout en gardant le site ou le portfolio facile à rouvrir.",
+      },
+    ],
+  },
+
+  "image-qr-code-generator": {
+    badge: "Gratuit · Sans inscription · Sans expiration",
+    explainer: {
+      title: "Transformer une photo en QR code",
+      description:
+        "Un QR code est trop petit pour contenir une photo classique. Il contient donc l’adresse de l’image en ligne. Au scan, le téléphone ouvre cette adresse et affiche la photo.",
+      items: [
+        {
+          title: "Mettre l’image en ligne",
+          description:
+            "Placez la photo sur votre site ou chez un hébergeur de confiance. Copiez ensuite son lien public direct. Qraftt ne reçoit pas le fichier et ne le stocke pas.",
+        },
+        {
+          title: "Utiliser un lien direct",
+          description:
+            "L’adresse doit se terminer par .png, .jpg, .jpeg, .webp, .gif ou .avif. Pour un album ou une page contenant plusieurs photos, choisissez le type URL dans le générateur.",
+        },
+        {
+          title: "Penser à l’affichage mobile",
+          description:
+            "Une image trop lourde s’ouvre lentement. Réduisez son poids et vérifiez-la avec une connexion mobile ordinaire.",
+        },
+        {
+          title: "Télécharger et tester",
+          description:
+            "Choisissez le PNG pour un document ou le SVG pour l’impression. Scannez le fichier final sur plusieurs téléphones avant de lancer un tirage.",
+        },
+      ],
+    },
+    faq: [
+      {
+        question: "Comment transformer une image en QR code ?",
+        answer:
+          "Mettez l’image en ligne, copiez son lien public direct et collez-le dans Qraftt. Personnalisez le code, téléchargez-le en PNG ou SVG, puis scannez-le pour vérifier que la bonne photo s’ouvre.",
+      },
+      {
+        question: "Le générateur de QR code image est-il gratuit ?",
+        answer:
+          "Oui. La création, la personnalisation et le téléchargement sont gratuits et ne demandent pas de compte.",
+      },
+      {
+        question: "Le QR code d’une image expire-t-il ?",
+        answer:
+          "Non. Le code statique n’a ni date d’expiration ni limite de scans. Il cesse d’être utile seulement si l’image est supprimée, déplacée ou rendue privée.",
+      },
+      {
+        question: "Puis-je importer une photo directement dans Qraftt ?",
+        answer:
+          "Non. Qraftt n’héberge pas la photo de destination. Elle doit déjà être accessible en ligne, sans connexion à un compte.",
+      },
+      {
+        question: "Comment créer un QR code pour plusieurs photos ?",
+        answer:
+          "Créez un album ou une galerie en ligne accessible par lien, puis utilisez le type URL. Le type image ouvre un seul fichier.",
+      },
+      {
+        question: "Puis-je changer la photo après l’impression ?",
+        answer:
+          "Oui, si la nouvelle image garde exactement la même adresse. Si l’adresse change, il faut créer et imprimer un nouveau code.",
+      },
+      {
+        question: "Quelle différence avec l’ajout d’un logo ?",
+        answer:
+          "Le logo est une décoration placée au centre du QR code. L’image de destination est la photo qui s’ouvre après le scan. L’un ne modifie pas l’autre.",
+      },
+      {
+        question: "Pourquoi ma photo ne s’ouvre-t-elle pas ?",
+        answer:
+          "Le lien est souvent privé, expiré ou indirect. Ouvrez-le dans une fenêtre de navigation privée : la photo doit s’afficher sans demander de connexion.",
+      },
+    ],
+    guidance: {
+      title: "Bien préparer le lien de l’image",
+      description:
+        "Le résultat dépend surtout du lien. Vérifiez qu’il est public, stable et rapide avant d’imprimer, car un QR code statique garde l’adresse d’origine.",
+      items: [
+        {
+          title: "Vérifier l’accès public",
+          description:
+            "Ouvrez le lien sur un appareil qui n’est pas connecté à votre compte. Aucun mot de passe ne doit être demandé.",
+        },
+        {
+          title: "Garder une adresse stable",
+          description:
+            "Évitez les liens temporaires. Si vous déplacez ou supprimez le fichier, le code imprimé mènera à une page introuvable.",
+        },
+        {
+          title: "Protéger les photos privées",
+          description:
+            "Une image publique peut être vue par toute personne qui a le lien. N’y placez pas de portrait privé ni de document confidentiel.",
+        },
+        {
+          title: "Imprimer assez grand",
+          description:
+            "Gardez un fort contraste et une marge vide autour du code. Testez-le à la distance réelle de lecture.",
+        },
+      ],
+    },
+    h1: "Générateur de QR code image gratuit",
+    howTo: [
+      {
+        title: "Mettez la photo en ligne",
+        description:
+          "Utilisez votre site ou un hébergeur qui fournit un lien public direct vers le fichier image.",
+      },
+      {
+        title: "Collez le lien de l’image",
+        description:
+          "Saisissez l’adresse, puis scannez l’aperçu pour confirmer que la bonne photo s’affiche.",
+      },
+      {
+        title: "Téléchargez et testez le QR code",
+        description:
+          "Exportez en PNG ou SVG. Scannez le fichier final avec un téléphone non connecté à votre compte avant d’imprimer.",
+      },
+    ],
+    howToTitle: "Comment transformer une photo en QR code",
+    introduction:
+      "Transformez une image en QR code gratuitement, sans inscription. Mettez votre photo en ligne, collez son lien public et téléchargez un QR code qui l’ouvre au scan. Le code est statique : il n’expire pas et ne passe par aucune redirection Qraftt. Les liens PNG, JPG, WebP, GIF et AVIF sont acceptés.",
+    label: "Générateur de QR code image",
+    metaDescription:
+      "Transformez une photo ou une image en QR code gratuit. Collez le lien public, ajoutez un logo et téléchargez en PNG ou SVG. Sans inscription ni expiration.",
+    related: [],
+    seoTitle: "Image en QR code gratuit — Sans inscription",
+    slug: "image-qr-code-generator",
+    type: "image-url",
+    topic: "QR code image",
+    useCases: [
+      {
+        title: "Expositions et photographes",
+        description:
+          "Reliez un cartel, une carte ou un tirage à la version numérique d’une photo.",
+      },
+      {
+        title: "Emballages et produits",
+        description:
+          "Ouvrez un schéma de montage, une photo de détail ou un guide des tailles depuis l’étiquette.",
+      },
+      {
+        title: "Événements",
+        description:
+          "Partagez l’affiche, le plan du lieu ou une photo souvenir depuis une invitation ou un panneau.",
+      },
+      {
+        title: "Portfolios et cartes de visite",
+        description:
+          "Montrez une réalisation précise à partir d’un petit support imprimé.",
       },
     ],
   },

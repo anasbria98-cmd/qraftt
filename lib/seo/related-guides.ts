@@ -14,6 +14,8 @@ export const generatorRelatedGuides: Partial<
   Record<GeneratorPageSlug, readonly RelatedGuide[]>
 > = {
   "qr-code-generator": [
+    { href: "/blog/how-to-scan-a-qr-code-on-your-phone", title: "How to scan a QR code on your own phone" },
+    { href: "/blog/qr-code-for-an-image-or-photo", title: "How to turn an image or photo into a QR code" },
     { href: "/blog/qr-code-vs-barcode", title: "QR Code vs Barcode: Which One Should You Use?" },
     { href: "/blog/printable-qr-code-png-vs-svg", title: "Printable QR Codes: PNG vs SVG for Flyers, Labels and Signs" },
     { href: "/blog/how-to-create-a-qr-code", title: "How to create a QR code" },
@@ -34,7 +36,7 @@ export const generatorRelatedGuides: Partial<
     { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
   ],
   "wifi-qr-code-generator": [
-    { href: "/blog/how-to-scan-a-qr-code-on-your-phone", title: "How to Scan a QR Code on iPhone or Android" },
+    { href: "/blog/how-to-scan-a-qr-code-on-your-phone", title: "How to scan a QR code on your own phone" },
     { href: "/blog/how-to-create-a-wifi-qr-code", title: "How to create a WiFi QR code" },
     { href: "/blog/qr-code-size-guide", title: "Choose a QR code size for a guest WiFi sign" },
     { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code" },
@@ -60,11 +62,14 @@ export const generatorRelatedGuides: Partial<
   "pdf-qr-code-generator": [
     { href: "/blog/qr-codes-for-product-packaging-and-manuals", title: "Product packaging QR codes and manuals" },
     { href: "/blog/how-to-create-a-qr-code-for-a-pdf", title: "How to make a QR code for a PDF" },
+    { href: "/blog/do-qr-codes-expire", title: "Do QR codes expire?" },
     { href: "/blog/how-to-test-a-qr-code", title: "How to test a QR code before printing" },
   ],
   "menu-qr-code-generator": [
     { href: "/blog/how-to-create-a-qr-code-menu-for-a-restaurant", title: "How to make a restaurant menu QR code" },
     { href: "/blog/qr-code-size-guide", title: "Choose a QR code size for table cards" },
+    { href: "/blog/do-qr-codes-expire", title: "Do QR codes expire?" },
+    { href: "/blog/how-to-scan-a-qr-code-on-your-phone", title: "How to scan a QR code on your own phone" },
   ],
   "google-review-qr-code-generator": [
     { href: "/blog/how-to-create-a-google-review-qr-code", title: "How to make a Google Review QR code" },
@@ -99,7 +104,9 @@ export const generatorRelatedGuides: Partial<
     { href: "/blog/how-to-test-a-qr-code", title: "Test your video QR code" },
   ],
   "image-qr-code-generator": [
-    { href: "/blog/qr-code-for-an-image-or-photo", title: "How to Create a QR Code for an Image or Photo" },
+    { href: "/blog/qr-code-for-an-image-or-photo", title: "How to turn an image or photo into a QR code" },
+    { href: "/blog/do-qr-codes-expire", title: "Do QR codes expire?" },
+    { href: "/blog/how-to-scan-a-qr-code-on-your-phone", title: "How to scan a QR code on your own phone" },
   ],
   "location-qr-code-generator": [
     { href: "/blog/how-to-make-a-location-qr-code", title: "How to Make a Location QR Code for Google Maps or an Address" },

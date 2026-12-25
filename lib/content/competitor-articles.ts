@@ -214,8 +214,8 @@ export const competitorArticles = {
   },
   "how-to-scan-a-qr-code-on-your-phone": {
     "slug": "how-to-scan-a-qr-code-on-your-phone",
-    "title": "How to Scan a QR Code on Your Phone (iPhone & Android)",
-    "description": "How to scan a QR code on your phone with the iPhone or Android camera, and how to scan a QR code that is already on your phone screen from a screenshot or photo.",
+    "title": "How to Scan a QR Code on Your Own Phone (iPhone & Android)",
+    "description": "Scan a QR code that is already on your own phone from a screenshot or photo, or use the camera on iPhone and Android. Clear steps and fixes.",
     "excerpt": "A device-first guide to scanning QR codes, recognizing a link and troubleshooting common camera problems.",
     "image": {
       "src": "/images/blog/how-to-scan-a-qr-code-on-your-phone.svg",
@@ -224,8 +224,8 @@ export const competitorArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-17",
-    "updatedAt": "2026-12-19",
-    "readingMinutes": 4,
+    "updatedAt": "2026-12-25",
+    "readingMinutes": 5,
     "generators": [
       {
         "href": "/qr-code-generator",
@@ -245,6 +245,21 @@ export const competitorArticles = {
     ],
     "sections": [
       {
+        "id": "saved-image",
+        "heading": "How to scan a QR code that is on your own phone",
+        "paragraphs": [
+          "If the QR code is already on your screen, for example in an email, a chat or a web page, you do not need a second phone. Take a screenshot, open it in your photo app and let the phone read the code from the image.",
+          "These steps depend on the phone model and system version. If nothing is detected, show the code on screen and scan it with another phone or tablet. Some ticket or payment apps display codes that are meant to be scanned by someone else, not opened on your own phone.",
+          "Keep the full square and its surrounding margin in the screenshot. A tight or low-resolution crop can remove parts of the symbol."
+        ],
+        "bullets": [
+          "iPhone, from a screenshot: open the image in Photos, then touch and hold the QR code, or tap the Live Text icon and tap the code. Check the link that appears before opening it.",
+          "Android, from a screenshot: open the image in Google Photos and tap Lens, then tap the result.",
+          "Android, without a screenshot: on supported phones, hold the home button or navigation handle to start Circle to Search, then circle the code on the screen.",
+          "Either phone: open the Google app, tap the Lens icon and choose the saved image."
+        ]
+      },
+      {
         "id": "iphone",
         "heading": "Scan a QR code on an iPhone",
         "paragraphs": [
@@ -261,16 +276,6 @@ export const competitorArticles = {
         ]
       },
       {
-        "id": "saved-image",
-        "heading": "How to scan a QR code that is on your phone",
-        "paragraphs": [
-          "When the QR code is already on your own phone, for example in an email, a chat or a web page, you cannot point the same camera at it. Take a screenshot first, then read the code from that image.",
-          "On iPhone, open the screenshot in Photos. On recent iOS versions, the phone can detect the QR code in the image: touch and hold the code, or tap the detection icon when it appears, to see the link. On Android, open the screenshot in Google Photos and tap Lens, or use Circle to Search on supported phones, to read the code without a second device.",
-          "If your phone does not detect it, show the code on screen and scan it with another phone or tablet. Some apps that display QR codes, such as banking or ticket apps, are meant to be scanned by someone else rather than opened on your own phone.",
-          "Do not assume every photo viewer or operating system version supports this. A low-resolution crop can remove parts of the symbol. Keep the full square and surrounding margin in the original screenshot."
-        ]
-      },
-      {
         "id": "check-link",
         "heading": "Check the result before following the link",
         "paragraphs": [
@@ -284,6 +289,13 @@ export const competitorArticles = {
         "paragraphs": [
           "Move closer or farther away until the camera focuses on the whole code. Clean the lens if it is smudged and avoid direct glare from reflective surfaces. If printed, inspect for damage, missing border space or soft edges. Try a different phone to distinguish a camera setting problem from a damaged symbol.",
           "If the phone recognizes the pattern but the destination does not load, check internet access and the address rather than blaming the camera. Qraftt creates static QR codes; use your phone or another trusted scan tool to read them."
+        ],
+        "contextualLinks": [
+          {
+            "description": "Create a static code with no signup and no expiration, then scan it with the steps above.",
+            "href": "/qr-code-generator",
+            "label": "Make your own free QR code"
+          }
         ]
       },
       {
@@ -293,6 +305,14 @@ export const competitorArticles = {
           "These answers clarify what the code can do and what depends on the destination or scanning device."
         ],
         "faqs": [
+          {
+            "question": "Can I scan a QR code on my phone without another phone?",
+            "answer": "Usually yes. Take a screenshot and open it in Photos on iPhone or with Google Lens on Android. The phone reads the code from the image."
+          },
+          {
+            "question": "Do I need an app to scan a QR code?",
+            "answer": "Usually not. Recent iPhone and many Android cameras read QR codes directly, and saved images can be read with built-in photo tools or Google Lens."
+          },
           {
             "question": "Do I need to take a photo first?",
             "answer": "No. A compatible camera can identify the QR while it is in the frame."
@@ -325,8 +345,8 @@ export const competitorArticles = {
   },
   "qr-code-for-an-image-or-photo": {
     "slug": "qr-code-for-an-image-or-photo",
-    "title": "How to Create a QR Code for an Image or Photo",
-    "description": "Make a QR code that opens a public photo or image, and learn the difference between linking an image and adding a logo inside a QR code.",
+    "title": "How to Turn an Image or Photo into a QR Code for Free",
+    "description": "Turn a picture into a QR code in three steps: put the photo online, copy its public link and download a free code. Includes iPhone and gallery tips.",
     "excerpt": "Choose between an image link, a photo gallery and an optional logo without confusing the underlying QR payload.",
     "image": {
       "src": "/images/blog/qr-code-for-an-image-or-photo.svg",
@@ -335,8 +355,8 @@ export const competitorArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-17",
-    "updatedAt": "2026-12-17",
-    "readingMinutes": 3,
+    "updatedAt": "2026-12-25",
+    "readingMinutes": 4,
     "generators": [
       {
         "href": "/image-qr-code-generator",
@@ -355,6 +375,30 @@ export const competitorArticles = {
       }
     ],
     "sections": [
+      {
+        "id": "quick-steps",
+        "heading": "How to make a QR code for a picture in 3 steps",
+        "paragraphs": [
+          "A QR code cannot hold a normal photo, so it stores a link to the photo instead. That is why the picture must be online before you create the code. The same steps work on a phone or a computer."
+        ],
+        "bullets": [
+          "Put the picture online on your website, a public album or another host, and set it so people with the link can view it.",
+          "Copy the link. If it ends in .jpg, .png, .webp or .gif, use the Image generator. If it opens an album or a page, use the URL generator.",
+          "Paste the link, download the QR code, and scan it with a phone that is not signed in to your account."
+        ],
+        "contextualLinks": [
+          {
+            "description": "Paste a direct link to one photo or picture file.",
+            "href": "/image-qr-code-generator",
+            "label": "Open the free image to QR code generator"
+          },
+          {
+            "description": "Use this for a shared album, a gallery or any other web page.",
+            "href": "/url-qr-code-generator",
+            "label": "Open the URL QR code generator"
+          }
+        ]
+      },
       {
         "id": "choose",
         "heading": "A photo QR code links to the photo",
@@ -402,6 +446,10 @@ export const competitorArticles = {
           "These answers clarify what the code can do and what depends on the destination or scanning device."
         ],
         "faqs": [
+          {
+            "question": "How do I make a QR code for a photo on my iPhone?",
+            "answer": "Share the photo to an online album or host, copy the public link and paste it into the URL generator in your browser. Test it signed out before printing."
+          },
           {
             "question": "Can I store a full photo inside an ordinary QR code?",
             "answer": "A typical photo is too large; use a public image link instead."
