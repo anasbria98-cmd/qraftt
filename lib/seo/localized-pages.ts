@@ -12,6 +12,7 @@ export const localizedGeneratorSlugs = {
     "menu-qr-code-generator": "generateur-qr-code-menu-restaurant",
     "vcard-qr-code-generator": "generateur-qr-code-vcard",
     "image-qr-code-generator": "generateur-qr-code-image",
+    "google-drive-qr-code-generator": "generateur-qr-code-google-drive",
   },
   // Arabic URLs keep readable Latin slugs, so links stay short and shareable.
   ar: {
@@ -21,6 +22,7 @@ export const localizedGeneratorSlugs = {
     "menu-qr-code-generator": "menu-qr-code-generator",
     "vcard-qr-code-generator": "vcard-qr-code-generator",
     "image-qr-code-generator": "image-qr-code-generator",
+    "google-drive-qr-code-generator": "google-drive-qr-code-generator",
   },
 } as const satisfies Record<TranslatedLocale, Partial<Record<GeneratorPageSlug, string>>>;
 

@@ -21,6 +21,7 @@ export const generatorPageContentUpdatedAt = {
   "event-qr-code-generator": "2026-11-29",
   "facebook-qr-code-generator": "2026-11-29",
   "google-review-qr-code-generator": "2026-12-25",
+  "google-drive-qr-code-generator": "2026-12-28",
   "google-docs-qr-code-generator": "2026-11-29",
   "google-forms-qr-code-generator": "2026-12-17",
   "image-qr-code-generator": "2026-12-28",

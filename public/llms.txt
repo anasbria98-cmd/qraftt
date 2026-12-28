@@ -21,6 +21,7 @@ Qraftt offers 30 QR content types, live previews, custom designs, center logos, 
 - [Google Review QR code generator](https://www.qraftt.com/google-review-qr-code-generator)
 - [Menu QR code generator](https://www.qraftt.com/menu-qr-code-generator)
 - [PDF QR code generator](https://www.qraftt.com/pdf-qr-code-generator)
+- [Google Drive QR code generator](https://www.qraftt.com/google-drive-qr-code-generator): Files and folders shared with anyone who has the link.
 - [Instagram QR code generator](https://www.qraftt.com/instagram-qr-code-generator)
 
 ## Guides and policies

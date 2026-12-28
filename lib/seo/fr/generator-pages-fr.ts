@@ -1090,4 +1090,133 @@ export const frenchGeneratorPages: Record<FrenchGeneratorSlug, GeneratorPageCont
       },
     ],
   },
+  "google-drive-qr-code-generator": {
+    "badge": "Gratuit · Sans inscription · Fichiers et dossiers",
+    "explainer": {
+      "title": "Ce qui se passe au moment du scan",
+      "description": "Le code contient le lien Drive lui-même. C’est Google qui décide qui peut l’ouvrir et qui affiche le fichier dans sa visionneuse.",
+      "items": [
+        {
+          "title": "Les fichiers s’ouvrent dans la visionneuse",
+          "description": "Les PDF, images, vidéos et présentations s’ouvrent en général dans le navigateur, ou dans l’application Drive si elle est installée. Le visiteur peut télécharger le fichier, sauf si vous avez désactivé cette option."
+        },
+        {
+          "title": "Un dossier montre tout son contenu",
+          "description": "Le lien d’un dossier affiche tous ses fichiers, y compris ceux que vous ajoutez plus tard. Vérifiez qu’il ne contient aucun document privé avant d’imprimer."
+        },
+        {
+          "title": "Vos autorisations s’appliquent toujours",
+          "description": "Le code ne contourne pas le partage. Si l’accès est limité, le visiteur voit une page de demande d’accès au lieu du fichier."
+        }
+      ]
+    },
+    "faq": [
+      {
+        "question": "Peut-on créer un QR code pour un dossier Google Drive ?",
+        "answer": "Oui. Partagez le dossier avec tous les utilisateurs disposant du lien, copiez le lien et collez-le ici. Le scan affiche les fichiers du dossier."
+      },
+      {
+        "question": "Pourquoi mon QR code demande-t-il une autorisation d’accès ?",
+        "answer": "Le fichier est encore en accès limité. Ouvrez Partager dans Drive, choisissez Tous les utilisateurs disposant du lien, puis scannez à nouveau. Si le lien est le même, il ne faut pas refaire le code."
+      },
+      {
+        "question": "Puis-je changer le fichier sans changer le QR code ?",
+        "answer": "Oui, pour les fichiers importés comme les PDF et les images. Gérer les versions, dans Drive, permet d’importer une nouvelle version sous le même lien. Un document Google Docs ou Slides se met à jour quand vous le modifiez."
+      },
+      {
+        "question": "Faut-il un compte Google pour ouvrir le fichier ?",
+        "answer": "Non, si l’accès général est ouvert à tous les utilisateurs disposant du lien. Si le fichier est partagé avec certaines personnes seulement, elles doivent se connecter."
+      },
+      {
+        "question": "Le QR code Google Drive expire-t-il ?",
+        "answer": "Le code statique n’a ni date de fin ni limite de scans. Il fonctionne tant que le fichier reste dans Drive et reste partagé."
+      },
+      {
+        "question": "Qraftt voit-il ou garde-t-il mon fichier ?",
+        "answer": "Non. Qraftt reçoit seulement le lien, pour dessiner le code. Il ne se connecte pas à Google Drive et ne vérifie pas si le fichier est partagé."
+      },
+      {
+        "question": "Est-ce gratuit ?",
+        "answer": "Oui. Vous pouvez créer et télécharger le code sans compte, sans filigrane et sans paiement."
+      }
+    ],
+    "faqTitle": "QR code Google Drive : questions fréquentes",
+    "guidance": {
+      "title": "Éviter les problèmes courants avec Google Drive",
+      "description": "Quand un code Drive ne fonctionne pas, le problème vient presque toujours du partage. Vérifiez ces points avant d’imprimer.",
+      "items": [
+        {
+          "title": "Testez sans être connecté",
+          "description": "Ouvrez le lien dans une fenêtre de navigation privée. Votre compte peut toujours ouvrir le fichier, donc un test en étant connecté cache le problème."
+        },
+        {
+          "title": "Remplacez le fichier, gardez le code",
+          "description": "Pour mettre à jour un PDF ou une image, utilisez Gérer les versions dans Drive et importez la nouvelle version. Le lien ne change pas et le code imprimé fonctionne toujours."
+        },
+        {
+          "title": "Ne supprimez pas le fichier",
+          "description": "Un code statique garde le lien d’origine. Il cesse de fonctionner si vous supprimez le fichier, le rendez privé ou fermez le compte propriétaire."
+        },
+        {
+          "title": "Comptes professionnels et scolaires",
+          "description": "Certaines organisations bloquent le partage public. Si l’option Tous les utilisateurs disposant du lien n’apparaît pas, demandez à l’administrateur."
+        },
+        {
+          "title": "Ne partagez que du contenu public",
+          "description": "Toute personne qui photographie le code peut ouvrir le lien. N’utilisez pas cette méthode pour des pièces d’identité, des contrats ou des fichiers clients."
+        }
+      ]
+    },
+    "h1": "Créer un QR code pour un fichier ou dossier Google Drive",
+    "howTo": [
+      {
+        "title": "Ouvrez les réglages de partage",
+        "description": "Dans Google Drive, faites un clic droit sur le fichier ou le dossier, puis choisissez Partager. Dans Accès général, remplacez Limité par Tous les utilisateurs disposant du lien, avec le rôle Lecteur."
+      },
+      {
+        "title": "Copiez et collez le lien",
+        "description": "Cliquez sur Copier le lien dans Drive, puis collez-le dans le champ ci-dessus. L’aperçu se met à jour avec votre adresse."
+      },
+      {
+        "title": "Testez, puis téléchargez",
+        "description": "Scannez l’aperçu avec un téléphone qui n’est pas connecté à votre compte. Si le fichier s’ouvre, téléchargez le SVG pour l’impression ou le PNG pour les écrans."
+      }
+    ],
+    "howToTitle": "Comment créer un QR code pour un fichier Google Drive",
+    "introduction": "Transformez un lien de partage Google Drive en QR code qui ouvre votre fichier ou votre dossier sur n’importe quel téléphone : PDF, photos, vidéos, présentations ou dossier complet. Réglez d’abord le partage, collez le lien, puis téléchargez un code statique. Qraftt ne se connecte pas à votre compte Google et ne reçoit jamais le fichier.",
+    "label": "QR code Google Drive",
+    "metaDescription": "Créez un QR code gratuit pour un fichier ou un dossier Google Drive. Collez le lien de partage et téléchargez en PNG, SVG ou PDF. Sans inscription.",
+    "related": [
+      "pdf-qr-code-generator",
+      "image-qr-code-generator",
+      "google-docs-qr-code-generator",
+      "url-qr-code-generator"
+    ],
+    "seoTitle": "QR code Google Drive gratuit, fichier ou dossier",
+    "slug": "google-drive-qr-code-generator",
+    "type": "url",
+    "topic": "QR code Google Drive",
+    "useCases": [
+      {
+        "title": "Supports de cours",
+        "description": "Affichez un code pour que les élèves ouvrent un dossier d’exercices, de présentations et d’enregistrements."
+      },
+      {
+        "title": "Photos d’événement",
+        "description": "Imprimez sur les tables un code qui ouvre un dossier de photos partagé."
+      },
+      {
+        "title": "Notices et certificats",
+        "description": "Reliez une étiquette ou un emballage à un PDF que vous pouvez mettre à jour sans réimprimer."
+      },
+      {
+        "title": "Portfolio et CV",
+        "description": "Ajoutez à votre carte de visite un code qui ouvre un PDF ou un dossier de réalisations."
+      },
+      {
+        "title": "Documents d’équipe",
+        "description": "Affichez dans un atelier ou un magasin un code vers les plannings, formulaires et consignes qui peuvent être publics."
+      }
+    ]
+  },
 };

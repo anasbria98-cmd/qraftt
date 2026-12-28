@@ -39,6 +39,7 @@ const expectedSlugs = [
   "amazon-qr-code-generator",
   "snapchat-qr-code-generator",
   "app-store-qr-code-generator",
+  "google-drive-qr-code-generator",
 ].sort();
 
 const prioritySlugs = [
