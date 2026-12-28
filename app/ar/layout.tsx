@@ -6,6 +6,8 @@ import arabicMessages from "@/public/locales/ar.json";
 export default function ArabicLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <LanguageProvider initialLocale="ar" initialMessages={arabicMessages as Messages}>
+      {/* React hoists this into <head>: it declares the page language to crawlers that read the raw HTML. */}
+      <meta content="ar" httpEquiv="content-language" />
       <div dir="rtl" lang="ar">
         {children}
       </div>

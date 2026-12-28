@@ -846,7 +846,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 6,
     "generators": [
       {
@@ -907,6 +907,61 @@ export const growthArticles = {
         ]
       },
       {
+        "id": "placement-table",
+        "heading": "Ideas by location",
+        "paragraphs": [
+          "The same page can be useful in several places, but the reason to scan changes. Write the call to action for the moment the person is in."
+        ],
+        "table": {
+          "caption": "Facebook QR code ideas for a local business",
+          "headers": [
+            "Location",
+            "Link",
+            "Call to action"
+          ],
+          "rows": [
+            [
+              "Shop door",
+              "Business page",
+              "See today's opening hours and news"
+            ],
+            [
+              "Receipt or bag",
+              "Business page",
+              "Follow us for new arrivals"
+            ],
+            [
+              "Event poster",
+              "Event page",
+              "See the programme and say you are coming"
+            ],
+            [
+              "Club noticeboard",
+              "Group",
+              "Ask to join the members' group"
+            ],
+            [
+              "Counter card",
+              "A single offer post",
+              "See this month's offer"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "prepare",
+        "heading": "Prepare the page before you print",
+        "paragraphs": [
+          "A scan brings people to whatever is on the page today. If the last post is a year old, many will assume the business has closed. Spend ten minutes on the page before the code goes up:"
+        ],
+        "bullets": [
+          "Check the address, phone number and opening hours.",
+          "Pin a post that answers the question most customers ask.",
+          "Make sure someone will answer messages, or set an automatic reply.",
+          "Look at the page on a phone while signed out, to see what new visitors see."
+        ]
+      },
+      {
         "id": "faq",
         "heading": "Quick answers",
         "paragraphs": [
@@ -955,7 +1010,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 6,
     "generators": [
       {
@@ -1016,6 +1071,51 @@ export const growthArticles = {
         ]
       },
       {
+        "id": "choose-table",
+        "heading": "Match the link to the printed item",
+        "paragraphs": [
+          "Start from what the viewer is holding. Someone with a half-built shelf needs one specific video, while someone reading a conference badge may want everything you publish."
+        ],
+        "table": {
+          "caption": "Which YouTube link to print",
+          "headers": [
+            "Printed item",
+            "Best link",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Assembly manual",
+              "Single video, at the right start time",
+              "The viewer is in the middle of one task"
+            ],
+            [
+              "Course handout",
+              "Playlist",
+              "Lessons stay in order and you can add more"
+            ],
+            [
+              "Business card or badge",
+              "Channel",
+              "It introduces all of your work"
+            ],
+            [
+              "Product box",
+              "Playlist for that product",
+              "You can add new videos after the box is printed"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "viewer",
+        "heading": "Plan for how people will watch",
+        "paragraphs": [
+          "Most people who scan are standing up, on mobile data and possibly in a noisy place. A video that works at a desk can fail there, so prepare it for the situation.",
+          "Add captions so the steps make sense without sound. Show the result in the first few seconds, so viewers know they have the right video. Print the length next to the code, for example 'Watch, 2 minutes', because people are more willing to start when they know how long it takes."
+        ]
+      },
+      {
         "id": "faq",
         "heading": "Quick answers",
         "paragraphs": [
@@ -1064,7 +1164,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 6,
     "generators": [
       {
@@ -1125,6 +1225,56 @@ export const growthArticles = {
         ]
       },
       {
+        "id": "public-private",
+        "heading": "Public link or invite link: which one to print",
+        "paragraphs": [
+          "The choice decides who can get in after a photo of your poster has been shared around. Compare the two before you generate the code."
+        ],
+        "table": {
+          "caption": "Telegram links compared for print",
+          "headers": [
+            "Link",
+            "Looks like",
+            "Good for",
+            "Main risk"
+          ],
+          "rows": [
+            [
+              "Public username",
+              "t.me/yourname",
+              "Shop windows, flyers, products",
+              "Breaks if you change the username"
+            ],
+            [
+              "Private invite",
+              "t.me/+ followed by a code",
+              "Members' areas, a registration desk",
+              "Anyone with a photo of it can use it"
+            ],
+            [
+              "Bot",
+              "t.me/yourbot",
+              "Support and frequent questions",
+              "The bot must be running when people scan"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "invite-settings",
+        "heading": "Set up a safer invite link",
+        "paragraphs": [
+          "If you do need to print a private invite, create a separate link for that poster instead of reusing the one your members already share. You can then switch off the printed one without affecting anybody else.",
+          "Telegram lets group and channel administrators limit an invite link and ask for approval before someone joins. Review these options before printing:"
+        ],
+        "bullets": [
+          "Turn on admin approval when you want to see who is asking to join.",
+          "Set an end date that falls after your event, not before it.",
+          "Avoid a low limit on the number of uses, because a busy poster can reach it on the first day.",
+          "Name the link after the place where it is printed, so you know which one to revoke."
+        ]
+      },
+      {
         "id": "faq",
         "heading": "Quick answers",
         "paragraphs": [
@@ -1173,7 +1323,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 6,
     "generators": [
       {
@@ -1234,6 +1384,57 @@ export const growthArticles = {
         ]
       },
       {
+        "id": "situations",
+        "heading": "Which set-up suits your situation",
+        "paragraphs": [
+          "The right link depends on whether the amount is always the same and on whether you need to match a payment to an order."
+        ],
+        "table": {
+          "caption": "Payment situations and what to print",
+          "headers": [
+            "Situation",
+            "Link to use",
+            "Print beside the code"
+          ],
+          "rows": [
+            [
+              "Market stall, mixed prices",
+              "A link where the customer enters the amount",
+              "Your business name and 'Enter the amount shown'"
+            ],
+            [
+              "One fixed-price item",
+              "A link with the amount already set",
+              "The item name and the exact price"
+            ],
+            [
+              "Invoice",
+              "The link for that invoice only",
+              "The invoice number and the due date"
+            ],
+            [
+              "Donation poster",
+              "Your official donation link",
+              "The name of the cause and who receives the money"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "counter",
+        "heading": "A simple routine for taking payments in person",
+        "paragraphs": [
+          "A customer's screen is not proof that you were paid, because a screenshot can be reused or edited. Agree on a routine with everyone who works at the counter:"
+        ],
+        "bullets": [
+          "Scan your own sign at the start of the day and check the name on the payment page.",
+          "Look for a sticker placed over your code.",
+          "Say the amount aloud and ask the customer to check the recipient before paying.",
+          "Confirm the payment in your own PayPal account before handing over the goods.",
+          "Keep another way to pay for people without a PayPal account or a signal."
+        ]
+      },
+      {
         "id": "faq",
         "heading": "Quick answers",
         "paragraphs": [
@@ -1282,7 +1483,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 5,
     "generators": [
       {
@@ -1343,6 +1544,60 @@ export const growthArticles = {
         ]
       },
       {
+        "id": "convert",
+        "heading": "How to convert a local number",
+        "paragraphs": [
+          "Many countries put a zero in front of local numbers. That zero is normally dropped when you add the country code. Italy is a well-known exception: its landline numbers keep the zero."
+        ],
+        "table": {
+          "caption": "Local numbers rewritten in international format",
+          "headers": [
+            "Country",
+            "Written locally",
+            "In the QR code"
+          ],
+          "rows": [
+            [
+              "Morocco",
+              "06 12 34 56 78",
+              "+212612345678"
+            ],
+            [
+              "France",
+              "01 23 45 67 89",
+              "+33123456789"
+            ],
+            [
+              "United Kingdom",
+              "020 7946 0000",
+              "+442079460000"
+            ],
+            [
+              "Italy (landline)",
+              "06 1234 5678",
+              "+390612345678"
+            ]
+          ]
+        },
+        "note": "These numbers only show the format. Replace them with your own number and call it once from the finished code."
+      },
+      {
+        "id": "special-numbers",
+        "heading": "Extensions, freephone numbers and opening hours",
+        "paragraphs": [
+          "If callers need an extension, print it in text next to the code. The tel standard has a way to include extensions, but phones do not all handle it in the same way.",
+          "Freephone and short numbers often work only inside one country. If visitors from abroad may scan the code, use a normal international number, or print both.",
+          "A scan can happen at any hour. Print your opening hours beside the code, and offer a text message or email for the times when nobody answers."
+        ],
+        "contextualLinks": [
+          {
+            "href": "/sms-qr-code-generator",
+            "label": "Create an SMS QR code",
+            "description": "give people a way to reach you outside opening hours."
+          }
+        ]
+      },
+      {
         "id": "faq",
         "heading": "Quick answers",
         "paragraphs": [
@@ -1391,7 +1646,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 6,
     "generators": [
       {
@@ -1452,6 +1707,58 @@ export const growthArticles = {
         ]
       },
       {
+        "id": "checklist",
+        "heading": "Details to settle before you generate it",
+        "paragraphs": [
+          "A printed calendar code cannot be corrected later, so agree on every field first. The table shows what each field does once the event is saved and what tends to go wrong."
+        ],
+        "table": {
+          "caption": "Calendar fields and what to check",
+          "headers": [
+            "Field",
+            "What the guest sees",
+            "Check before printing"
+          ],
+          "rows": [
+            [
+              "Title",
+              "The name in their calendar list",
+              "It makes sense without the poster, for example 'Spring Book Fair' and not 'Our event'"
+            ],
+            [
+              "Start and end",
+              "The blocked time and the default alert",
+              "The end time is on the correct day if the event passes midnight"
+            ],
+            [
+              "Location",
+              "A line they can tap to look up directions",
+              "Venue name plus street address, not only a room number"
+            ],
+            [
+              "Description",
+              "Notes inside the entry",
+              "One web address for updates, kept short so the pattern stays simple"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "recurring",
+        "heading": "Weekly classes and events with several sessions",
+        "paragraphs": [
+          "One code is a good match for one dated event. For a weekly class, a course or a festival with a long programme, a separate code for each session quickly becomes confusing on paper.",
+          "In that case, link to a web page that lists every session and offers its own calendar download, and use a URL code for it. You can then change a cancelled session on the page while the printed code stays the same."
+        ],
+        "contextualLinks": [
+          {
+            "href": "/url-qr-code-generator",
+            "label": "Create a URL QR code",
+            "description": "link to a schedule page you can keep updating."
+          }
+        ]
+      },
+      {
         "id": "faq",
         "heading": "Quick answers",
         "paragraphs": [
@@ -1500,7 +1807,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 5,
     "generators": [
       {
@@ -1561,6 +1868,57 @@ export const growthArticles = {
         ]
       },
       {
+        "id": "size-table",
+        "heading": "How message length changes the print size",
+        "paragraphs": [
+          "Longer text needs more modules, the small squares in the pattern. The figures below use the medium error-correction level and plain English characters, with each module printed half a millimetre wide and the empty border included."
+        ],
+        "table": {
+          "caption": "Text length, pattern size and printed width",
+          "headers": [
+            "Characters",
+            "Modules per side",
+            "Printed width at 0.5 mm per module"
+          ],
+          "rows": [
+            [
+              "About 40",
+              "29",
+              "1.9 cm"
+            ],
+            [
+              "About 80",
+              "37",
+              "2.3 cm"
+            ],
+            [
+              "About 200",
+              "57",
+              "3.3 cm"
+            ],
+            [
+              "About 400",
+              "77",
+              "4.3 cm"
+            ]
+          ]
+        },
+        "note": "Accented letters, Arabic script and emoji use more storage per character than plain English letters, so those messages reach a larger pattern sooner."
+      },
+      {
+        "id": "examples",
+        "heading": "Label wording that works",
+        "paragraphs": [
+          "Write the message for a person who is holding the object and has no other context. Put the identifier first, then the action. These patterns are short enough to scan from a small label:"
+        ],
+        "bullets": [
+          "Equipment: 'Pump 4, serial 20817. Oil check every 3 months.'",
+          "Storage box: 'Winter bedding, packed March. Two duvets, four covers.'",
+          "Classroom: 'Answer to question 6: 42 square metres.'",
+          "Plant label: 'Rosemary. Full sun. Water when the soil is dry.'"
+        ]
+      },
+      {
         "id": "faq",
         "heading": "Quick answers",
         "paragraphs": [
@@ -1609,7 +1967,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 6,
     "generators": [
       {
@@ -1670,6 +2028,34 @@ export const growthArticles = {
         ]
       },
       {
+        "id": "clean-link",
+        "heading": "Shorten the product link the right way",
+        "paragraphs": [
+          "A product address copied from search results often carries a long tail of tracking text. The part that identifies the item is the /dp/ section followed by a ten-character product code. An address made of the store domain, /dp/ and that code normally opens the same product.",
+          "A shorter address gives a simpler pattern that scans more easily at small sizes. Always open the shortened version before you use it, and make sure it shows the right edition, colour or size."
+        ],
+        "contextualLinks": [
+          {
+            "href": "/amazon-qr-code-generator",
+            "label": "Open the Amazon QR generator",
+            "description": "paste the short product link and compare the pattern."
+          }
+        ]
+      },
+      {
+        "id": "countries",
+        "heading": "Readers in other countries and product inserts",
+        "paragraphs": [
+          "Amazon runs separate stores for different countries, and a link to one store may show an item that cannot be delivered to the person scanning. If your audience is international, link to a page of your own that lists each store.",
+          "If you sell on Amazon and put a code inside the package, keep the message neutral. Amazon's rules do not allow sellers to offer a reward in exchange for a review, so use the insert for instructions, care advice or support."
+        ],
+        "bullets": [
+          "Book: link to the page that lists all formats, so readers can choose.",
+          "Handmade item: link to the exact variation shown on the card.",
+          "Wish list: check that your delivery address and full name are not visible to strangers."
+        ]
+      },
+      {
         "id": "faq",
         "heading": "Quick answers",
         "paragraphs": [
@@ -1718,7 +2104,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 7,
     "generators": [
       {
@@ -1779,6 +2165,62 @@ export const growthArticles = {
         ]
       },
       {
+        "id": "timeline",
+        "heading": "Which code to use at each stage",
+        "paragraphs": [
+          "Spreading the codes across your stationery keeps each card clear. You rarely need more than one code on any single piece."
+        ],
+        "table": {
+          "caption": "Wedding stationery and the code that suits it",
+          "headers": [
+            "Piece",
+            "Code",
+            "Text to print beside it"
+          ],
+          "rows": [
+            [
+              "Save the date",
+              "Calendar event",
+              "Scan to save the date"
+            ],
+            [
+              "Invitation",
+              "RSVP form",
+              "Reply by the date shown"
+            ],
+            [
+              "Details card",
+              "Wedding website or map",
+              "Travel, parking and hotels"
+            ],
+            [
+              "Table card",
+              "Shared photo album",
+              "Add your photos here"
+            ],
+            [
+              "Thank-you card",
+              "Finished gallery",
+              "See the day again"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "mistakes",
+        "heading": "Problems to catch on the proof",
+        "paragraphs": [
+          "Most wedding code problems come from permissions or paper, and both show up if you test properly. Ask someone who is not signed in to any of your accounts to try the proof, then check these points:"
+        ],
+        "bullets": [
+          "The form opens without asking for a sign-in or access request.",
+          "The album accepts a photo from a guest's phone, not only from yours.",
+          "The code still scans in low light, similar to the evening reception.",
+          "The code is not on a fold, under a ribbon or behind a wax seal.",
+          "The link will stay online until after the thank-you cards have arrived."
+        ]
+      },
+      {
         "id": "faq",
         "heading": "Quick answers",
         "paragraphs": [
@@ -1827,7 +2269,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 6,
     "generators": [
       {
@@ -1888,6 +2330,58 @@ export const growthArticles = {
         ]
       },
       {
+        "id": "size-table",
+        "heading": "Code size for each type of property marketing",
+        "paragraphs": [
+          "These widths follow the one-tenth rule described above. Treat them as a starting point and test a printout from the real position before ordering a sign."
+        ],
+        "table": {
+          "caption": "Suggested minimum code width by scanning distance",
+          "headers": [
+            "Material",
+            "Typical distance",
+            "Minimum width"
+          ],
+          "rows": [
+            [
+              "Brochure or card",
+              "25 cm",
+              "2.5 cm"
+            ],
+            [
+              "Window display",
+              "1 m",
+              "10 cm"
+            ],
+            [
+              "Board by the pavement",
+              "2 m",
+              "20 cm"
+            ],
+            [
+              "Board behind a fence",
+              "3 m",
+              "30 cm"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "landing",
+        "heading": "What the page should show first",
+        "paragraphs": [
+          "A person outside a property decides within moments whether to call. Put the facts they came for at the top of the mobile page and leave the long description for later.",
+          "Do not aim a code at drivers. Scanning is only safe for people on foot or parked, so choose boards near a pavement and keep the phone number large for everyone else."
+        ],
+        "bullets": [
+          "Price, or 'price on request' if you do not publish it",
+          "Bedrooms, floor area and the current status",
+          "Photos that load quickly on mobile data",
+          "A button to call and a button to book a viewing",
+          "The date the listing was last updated"
+        ]
+      },
+      {
         "id": "faq",
         "heading": "Quick answers",
         "paragraphs": [
@@ -1936,7 +2430,7 @@ export const growthArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 6,
     "generators": [
       {
@@ -1994,6 +2488,68 @@ export const growthArticles = {
         "paragraphs": [
           "Place the code where it will not be cut by trimming, and add a short line such as 'Scan to save my contact'. A small logo in the centre is fine if it is simple.",
           "Keep text such as your name and phone number on the card, so the code is a convenience and not the only way to reach you."
+        ]
+      },
+      {
+        "id": "compare",
+        "heading": "vCard, website or profile: a quick comparison",
+        "paragraphs": [
+          "Each option asks something different of the person scanning. Decide what you want them to have done by the time they put the phone away."
+        ],
+        "table": {
+          "caption": "What a business card code can open",
+          "headers": [
+            "Code",
+            "Result of the scan",
+            "Can you change it after printing?",
+            "Pattern"
+          ],
+          "rows": [
+            [
+              "vCard",
+              "Offers to save your contact details",
+              "No, the details are inside the code",
+              "Denser with every field"
+            ],
+            [
+              "Your website",
+              "Opens a page",
+              "Yes, you can edit the page",
+              "Simple with a short address"
+            ],
+            [
+              "LinkedIn profile",
+              "Opens your profile",
+              "Yes, you can edit the profile",
+              "Simple"
+            ],
+            [
+              "Portfolio PDF",
+              "Opens a document",
+              "Yes, if the file keeps the same address",
+              "Depends on the link length"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "job-change",
+        "heading": "If your details may change soon",
+        "paragraphs": [
+          "A vCard code is a poor choice when you are about to change phone number, employer or email. Link to a page on a domain you own and keep the details there. The card then stays useful after the change.",
+          "For a team, agree on one layout and one type of code, then test every person's card separately. A mistake in one template is easy to miss when the cards look the same."
+        ],
+        "contextualLinks": [
+          {
+            "href": "/linkedin-qr-code-generator",
+            "label": "Create a LinkedIn QR code",
+            "description": "send people to a profile you can keep current."
+          },
+          {
+            "href": "/vcard-qr-code-generator",
+            "label": "Create a vCard QR code",
+            "description": "let people save your details directly."
+          }
         ]
       },
       {
