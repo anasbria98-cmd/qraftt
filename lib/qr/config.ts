@@ -96,7 +96,7 @@ export const linkQrConfig: Record<LinkQrType, LinkQrConfig> = {
   },
   "pdf-link": {
     fieldLabel: "Public PDF URL",
-    hint: "The direct public URL must end in .pdf. Files are not uploaded to Qraftt.",
+    hint: "Use a public link ending in .pdf, or a Google Drive link shared with anyone.",
     placeholder: "https://example.com/document.pdf",
   },
   "google-forms": {
@@ -111,7 +111,7 @@ export const linkQrConfig: Record<LinkQrType, LinkQrConfig> = {
   },
   "image-url": {
     fieldLabel: "Public image URL",
-    hint: "Use a direct PNG, JPG, WebP, GIF, or AVIF URL. Images are not uploaded.",
+    hint: "Use a direct PNG, JPG, WebP, GIF, or AVIF link, or a Google Drive link shared with anyone.",
     placeholder: "https://example.com/image.png",
   },
   "audio-url": {

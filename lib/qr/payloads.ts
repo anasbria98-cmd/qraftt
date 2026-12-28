@@ -464,6 +464,18 @@ function hasFileExtension(url: URL, extensions: readonly string[]) {
   return extensions.some((extension) => pathname.endsWith(`.${extension}`));
 }
 
+/** A share link to one Google Drive file. Folders and Drive home pages are not single files. */
+function isGoogleDriveFileUrl(url: URL) {
+  if (url.hostname.toLowerCase() !== "drive.google.com") return false;
+  if (/^\/file\/(?:u\/\d+\/)?d\/[a-z\d_-]+(?:\/(?:view|preview))?\/?$/i.test(url.pathname)) {
+    return true;
+  }
+  return (
+    /^\/(?:open|uc)\/?$/i.test(url.pathname) &&
+    /^[a-z\d_-]+$/i.test(url.searchParams.get("id") ?? "")
+  );
+}
+
 function isGoogleSheetsUrl(url: URL) {
   return (
     url.hostname.toLowerCase() === "docs.google.com" &&
@@ -513,9 +525,9 @@ function buildLinkPayload(
         ? normalized
         : invalid("Use an official PayPal.Me or PayPal payment URL.");
     case "pdf-link":
-      return /\.pdf$/i.test(url.pathname)
+      return /\.pdf$/i.test(url.pathname) || isGoogleDriveFileUrl(url)
         ? normalized
-        : invalid("Use a direct public URL ending in .pdf.");
+        : invalid("Use a public link ending in .pdf, or a Google Drive link shared with anyone.");
     case "google-forms":
       return isGoogleFormsUrl(url)
         ? normalized
@@ -525,9 +537,10 @@ function buildLinkPayload(
         ? normalized
         : invalid("Use an official Google Docs document URL.");
     case "image-url":
-      return hasFileExtension(url, ["png", "jpg", "jpeg", "webp", "gif", "avif"])
+      return hasFileExtension(url, ["png", "jpg", "jpeg", "webp", "gif", "avif"]) ||
+        isGoogleDriveFileUrl(url)
         ? normalized
-        : invalid("Use a direct public PNG, JPG, WebP, GIF, or AVIF URL.");
+        : invalid("Use a direct PNG, JPG, WebP, GIF, or AVIF link, or a Google Drive link shared with anyone.");
     case "audio-url":
       return hasFileExtension(url, ["mp3", "wav", "ogg", "m4a", "aac", "flac", "webm"])
         ? normalized

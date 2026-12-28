@@ -285,7 +285,7 @@ test("about page clearly identifies Qraftt and its factual product scope", async
   assert.match(source, /PNG and SVG exports/);
   assert.match(source, /title=\{title\}/);
   assert.doesNotMatch(source, /Useful QR tools, built with restraint/);
-  assert.equal(pageContentUpdatedAt.about, "2026-08-24");
+  assert.equal(pageContentUpdatedAt.about, "2026-12-28");
 });
 
 test("uses stable content dates for sitemap entries", () => {

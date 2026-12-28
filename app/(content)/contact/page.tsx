@@ -56,7 +56,7 @@ export default function ContactPage() {
             <p className="eyebrow"><T text="Before writing" /></p>
             <h2><T text="Useful details make issues easier to reproduce." /></h2>
             <p><T text="When emailing support, include the QR type, browser, device, validation message, and what happened after the scan. Never send passwords, payment details, or confidential QR payloads." /></p>
-            <p><T text="Support can help clarify input formats, investigate unexpected validation or download behavior, and review accessibility or content corrections. Because Qraftt creates static QR codes in your browser, we cannot recover a code you did not save, edit its destination after printing, or restore content hosted by another website." /></p>
+            <p><T text="Support can help clarify input formats, investigate unexpected validation or download behavior, and review accessibility or content corrections. Because Qraftt creates static QR codes, we cannot recover a code you did not save, edit its destination after printing, or restore content hosted by another website." /></p>
             <p><T text="Email us at" />{" "}
               <a href="mailto:support@qraftt.com">support@qraftt.com</a>.
             </p>

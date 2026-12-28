@@ -2032,7 +2032,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
           {
             question: "Do Google Drive and other cloud PDF links work?",
             answer:
-              "They can work when the link is public, stable, accessible without login, and ends in .pdf for Qraftt’s PDF-specific validation. Sharing and preview pages may require the general URL generator instead.",
+              "Yes, if anyone can open the link without signing in. For Google Drive, set General access to Anyone with the link, then paste the share link into the PDF generator. For other hosts, use a public link ending in .pdf, or the general URL generator for a sharing page.",
           },
           {
             question: "Does scanning require internet access?",
@@ -2064,7 +2064,7 @@ export const blogArticles: Record<BlogArticleSlug, BlogArticle> = {
       },
     ],
     title: "How to Create a QR Code for a PDF for Free",
-    updatedAt: "2026-12-17",
+    updatedAt: "2026-12-28",
   },
   "how-to-create-an-mp3-qr-code": {
     "description": "Learn how to make a free MP3 QR code from a public audio link, test playback on phones, and print a reliable static QR code without uploading audio to Qraftt.",
