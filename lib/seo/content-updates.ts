@@ -4,6 +4,7 @@ export const pageContentUpdatedAt = {
   about: "2026-08-24",
   contact: "2026-09-04",
   homepage: "2026-12-17",
+  scanner: "2026-12-28",
 } as const;
 
 /**

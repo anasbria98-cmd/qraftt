@@ -4,7 +4,7 @@ import { Logo } from "@/components/brand/logo";
 import { CookieSettingsButton } from "@/components/privacy/cookie-settings-button";
 import { Container } from "@/components/ui/container";
 import { siteConfig } from "@/lib/site";
-import { LanguageLinks } from "@/components/i18n/language-links";
+import { LanguageLinks, ScannerLink } from "@/components/i18n/language-links";
 import { T } from "@/components/i18n/language-provider";
 
 export function Footer() {
@@ -25,6 +25,7 @@ export function Footer() {
           <nav className="footer-links" aria-label="Footer navigation">
             <div className="footer-link-group">
               {siteConfig.navigation.filter(([, href]) => href !== "/contact").map(([label, href]) => <Link href={href} key={href}><T text={label} /></Link>)}
+              <ScannerLink />
             </div>
             <div className="footer-link-group">
               {siteConfig.legalNavigation.map(([label, href]) => <Link href={href} key={href}><T text={label} /></Link>)}

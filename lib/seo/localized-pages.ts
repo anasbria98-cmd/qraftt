@@ -78,8 +78,26 @@ export function homeAlternates(siteUrl: string) {
   };
 }
 
+/** The QR image scanner exists in every indexable language. */
+export const scannerPaths = {
+  ar: "/ar/qr-code-scanner",
+  en: "/qr-code-scanner",
+  fr: "/fr/scanner-qr-code",
+} as const satisfies Record<PageLocale, `/${string}`>;
+
+export function scannerAlternates(siteUrl: string) {
+  const en = `${siteUrl}${scannerPaths.en}`;
+  return {
+    ar: `${siteUrl}${scannerPaths.ar}`,
+    en,
+    fr: `${siteUrl}${scannerPaths.fr}`,
+    "x-default": en,
+  };
+}
+
 /** The same page in every indexable language, or that language's homepage when there is no translation. */
 export function languagePaths(pathname: string): Record<PageLocale, `/${string}`> {
+  if (Object.values<string>(scannerPaths).includes(pathname)) return scannerPaths;
   const [first = "", second = ""] = pathname.split("/").filter(Boolean);
   const locale = translatedLocales.find((item) => item === first);
   const slug = locale
