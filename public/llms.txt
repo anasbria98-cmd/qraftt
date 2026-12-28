@@ -8,6 +8,7 @@ Qraftt offers 30 QR content types, live previews, custom designs, center logos, 
 
 - [Qraftt home](https://www.qraftt.com/): Main browser-based QR generator.
 - [All QR code generators](https://www.qraftt.com/qr-code-generator): Generator hub and supported formats.
+- [QR code image scanner](https://www.qraftt.com/qr-code-scanner): Reads a QR code from a screenshot or photo in the browser, without uploading the image.
 - [About Qraftt](https://www.qraftt.com/about): Product scope, privacy, and static-generation principles.
 - [Contact Qraftt](https://www.qraftt.com/contact): Support information.
 

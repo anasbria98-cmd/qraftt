@@ -224,7 +224,7 @@ export const competitorArticles = {
       "height": 630
     },
     "publishedAt": "2026-12-17",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-28",
     "readingMinutes": 5,
     "generators": [
       {
@@ -256,7 +256,15 @@ export const competitorArticles = {
           "iPhone, from a screenshot: open the image in Photos, then touch and hold the QR code, or tap the Live Text icon and tap the code. Check the link that appears before opening it.",
           "Android, from a screenshot: open the image in Google Photos and tap Lens, then tap the result.",
           "Android, without a screenshot: on supported phones, hold the home button or navigation handle to start Circle to Search, then circle the code on the screen.",
-          "Either phone: open the Google app, tap the Lens icon and choose the saved image."
+          "Either phone: open the Google app, tap the Lens icon and choose the saved image.",
+          "Any phone or computer: choose the screenshot in our free scanner. It reads the image on your device and shows the address before you open it."
+        ],
+        "contextualLinks": [
+          {
+            "description": "choose a screenshot and see what the code contains, with no app and no upload.",
+            "href": "/qr-code-scanner",
+            "label": "Scan a QR code from an image"
+          }
         ]
       },
       {
@@ -288,7 +296,7 @@ export const competitorArticles = {
         "heading": "What to do if scanning fails",
         "paragraphs": [
           "Move closer or farther away until the camera focuses on the whole code. Clean the lens if it is smudged and avoid direct glare from reflective surfaces. If printed, inspect for damage, missing border space or soft edges. Try a different phone to distinguish a camera setting problem from a damaged symbol.",
-          "If the phone recognizes the pattern but the destination does not load, check internet access and the address rather than blaming the camera. Qraftt creates static QR codes; use your phone or another trusted scan tool to read them."
+          "If the phone recognizes the pattern but the destination does not load, check internet access and the address rather than blaming the camera. Qraftt creates static QR codes; use your phone or our image scanner to read them."
         ],
         "contextualLinks": [
           {

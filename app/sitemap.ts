@@ -10,6 +10,8 @@ import {
   generatorAlternates,
   generatorPath,
   homeAlternates,
+  scannerAlternates,
+  scannerPaths,
   translatedGeneratorSlugList,
   translatedLocales,
 } from "@/lib/seo/localized-pages";
@@ -72,6 +74,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       url: `${siteConfig.url}/ar`,
     },
+    ...Object.values(scannerPaths).map((path) => ({
+      alternates: { languages: scannerAlternates(siteConfig.url) },
+      changeFrequency: "monthly" as const,
+      lastModified: contentDate(pageContentUpdatedAt.scanner),
+      priority: 0.8,
+      url: `${siteConfig.url}${path}`,
+    })),
     ...translatedLocales.flatMap((locale) =>
       translatedGeneratorSlugList.map((slug) => ({
         alternates: { languages: generatorAlternates(slug, siteConfig.url) },
