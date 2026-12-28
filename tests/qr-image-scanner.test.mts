@@ -40,3 +40,8 @@ test("the scanner never sends the image over the network", async () => {
     assert.doesNotMatch(source, /fetch\(|XMLHttpRequest|sendBeacon|FormData/);
   }
 });
+
+test("the sample image exists and every language explains the test results", async () => {
+  await readFile(new URL("../public/images/scanner/sample-qr-screenshot.png", import.meta.url));
+  for (const page of Object.values(scannerPages)) assert.equal(page.proof.checks.length, 4);
+});

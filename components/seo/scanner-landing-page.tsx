@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { QrImageScanner } from "@/components/scanner/qr-image-scanner";
 import { Breadcrumbs, createBreadcrumbSchema } from "@/components/seo/breadcrumbs";
@@ -11,6 +12,11 @@ import { createPageMetadata } from "@/lib/seo/metadata";
 import { scannerPages } from "@/lib/seo/scanner-pages";
 import { createPageMainEntityReferences, createWebPageSchemaConnections, schemaReferences } from "@/lib/seo/schema";
 import { siteConfig } from "@/lib/site";
+import styles from "./scanner-landing-page.module.css";
+
+const sampleImage = "/images/scanner/sample-qr-screenshot.png";
+/** What the QR code inside the sample image contains. */
+const sampleContent = "https://www.qraftt.com/blog";
 
 export function createScannerMetadata(locale: PageLocale): Metadata {
   const page = scannerPages[locale];
@@ -115,6 +121,22 @@ export function ScannerLandingPage({ locale }: { locale: PageLocale }) {
               </li>
             ))}
           </ol>
+        </Container>
+      </section>
+
+      <section className="section">
+        <Container>
+          <SectionHeading eyebrow={page.eyebrows.proof} title={page.proof.title} description={page.proof.description} />
+          <div className={styles.proof}>
+            <figure className={styles.sample}>
+              <Image alt={page.proof.alt} height={336} src={sampleImage} unoptimized width={180} />
+              <figcaption>
+                {page.proof.expected} <span dir="ltr">{sampleContent}</span>
+                <a className="button button-secondary" download href={sampleImage}>{page.proof.download}</a>
+              </figcaption>
+            </figure>
+            <CardGrid items={page.proof.checks} />
+          </div>
         </Container>
       </section>
 

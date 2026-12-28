@@ -14,7 +14,7 @@ export interface GeneratorPageContent {
     items: ReadonlyArray<{
       description: string;
       descriptionParts?: ReadonlyArray<{
-        href?: `/${string}`;
+        href?: `/${string}` | `https://${string}`;
         text: string;
       }>;
       title: string;
@@ -7115,7 +7115,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       },
       {
         "question": "Why does my Google Drive QR code say I need access?",
-        "answer": "The file is still Restricted. Open Share in Drive, set General access to Anyone with the link, and scan again. You do not need a new code if the link is the same."
+        "answer": "The file is Restricted and the account on that phone has no access. Add that person in Share, or set General access to Anyone with the link if the file may be public. Then scan again. You do not need a new code if the link is the same."
       },
       {
         "question": "Can I change the file without changing the QR code?",
@@ -7144,6 +7144,17 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       "description": "Most Drive codes that fail have a sharing problem, not a scanning problem. Check these points before you print.",
       "items": [
         {
+          "title": "Public or private: both work",
+          "description": "A QR code does not make a file public. With Anyone with the link, every person who scans can open it. With Restricted, only the people you added can, after they sign in. Google explains the options in Share files from Google Drive and file updates in Check activity and file versions.",
+          "descriptionParts": [
+            { "text": "A QR code does not make a file public. With Anyone with the link, every person who scans can open it. With Restricted, only the people you added can, after they sign in. Google explains the options in " },
+            { "text": "Share files from Google Drive", "href": "https://support.google.com/drive/answer/2494822" },
+            { "text": " and file updates in " },
+            { "text": "Check activity and file versions", "href": "https://support.google.com/drive/answer/2409045" },
+            { "text": "." },
+          ]
+        },
+        {
           "title": "Test while signed out",
           "description": "Open the link in a private browser window. Your own account can always open the file, so testing while signed in hides the problem."
         },
@@ -7169,7 +7180,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     "howTo": [
       {
         "title": "Open the sharing settings",
-        "description": "In Google Drive, right-click the file or folder and choose Share. Under General access, change Restricted to Anyone with the link and keep the role on Viewer."
+        "description": "In Google Drive, right-click the file or folder and choose Share. For a public code, set General access to Anyone with the link and keep the role on Viewer. For a private file, keep Restricted and add the people who may open it."
       },
       {
         "title": "Copy and paste the link",
@@ -7181,7 +7192,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       }
     ],
     "howToTitle": "How to make a QR code for a Google Drive file",
-    "introduction": "Turn a Google Drive share link into a QR code that opens your file or folder on any phone. It works for PDFs, photos, videos, presentations and whole folders. Set the sharing first, paste the link, then download a static code. Qraftt does not connect to your Google account and never receives the file.",
+    "introduction": "Turn a Google Drive share link into a QR code that opens your file or folder on any phone. It works for PDFs, photos, videos, presentations and whole folders. Choose who can open it, paste the link, then download a static code. Qraftt does not connect to your Google account and never receives the file.",
     "label": "Google Drive QR Generator",
     "metaDescription": "Make a free QR code for a Google Drive file or folder. Paste the share link, add a logo and download PNG, SVG or PDF. No signup and no expiration.",
     "related": [
