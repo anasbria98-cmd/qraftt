@@ -36,6 +36,15 @@ export interface ScannerPage {
   links: ReadonlyArray<{ href: `/${string}`; label: string }>;
   linksTitle: string;
   metaDescription: string;
+  /** First-party test results. Re-run the tests before changing any of these claims. */
+  proof: {
+    alt: string;
+    checks: ReadonlyArray<TitledText>;
+    description: string;
+    download: string;
+    expected: string;
+    title: string;
+  };
   phones: ReadonlyArray<TitledText>;
   phonesDescription: string;
   phonesTitle: string;
@@ -44,14 +53,14 @@ export interface ScannerPage {
   stepsTitle: string;
   tips: ReadonlyArray<TitledText>;
   tipsTitle: string;
-  eyebrows: { faq: string; links: string; phones: string; steps: string; tips: string };
+  eyebrows: { faq: string; links: string; phones: string; proof: string; steps: string; tips: string };
 }
 
 export const scannerPages: Record<PageLocale, ScannerPage> = {
   en: {
     badge: "Free, no app, no signup",
     breadcrumb: "Scan QR code from image",
-    eyebrows: { faq: "Helpful answers", links: "Keep going", phones: "Without this tool", steps: "Three simple steps", tips: "If nothing is found" },
+    eyebrows: { faq: "Helpful answers", links: "Keep going", phones: "Without this tool", proof: "Test it yourself", steps: "Three simple steps", tips: "If nothing is found" },
     faq: [
       { question: "Can I scan a QR code that is on my own phone?", answer: "Yes. Take a screenshot of the code, choose it on this page and the content appears. You do not need a second phone." },
       { question: "Is my picture uploaded?", answer: "No. The image is read by your browser on your device. It is not sent to Qraftt and it is not saved." },
@@ -89,6 +98,19 @@ export const scannerPages: Record<PageLocale, ScannerPage> = {
     ],
     linksTitle: "Guides and tools",
     metaDescription: "Scan a QR code from a screenshot, photo or image file. Free, no app and no signup. The image is read on your device and is never uploaded.",
+    proof: {
+      alt: "Sample phone screenshot with a QR code between chat bubbles",
+      checks: [
+        { title: "What it read", description: "The sample screenshot, a clean code, a code with no margin, white on black, a photo tilted by 12 degrees and a WiFi code. All six gave the correct content." },
+        { title: "What it could not read", description: "A code with one side cut off and a strongly blurred code. Both showed the message that no QR code was found, not a wrong result." },
+        { title: "Where the image went", description: "We recorded the network requests during nine scans. The page loaded its reader file once. No request sent an image." },
+        { title: "Check it without internet", description: "Scan one image, then turn on airplane mode and scan another. It still works, because the reading happens on your device." },
+      ],
+      description: "Try our sample image, or repeat the privacy check. These are the results we got on 28 December 2026 in desktop Chromium.",
+      download: "Download the sample image",
+      expected: "Expected result:",
+      title: "A sample to test, and what we measured",
+    },
     phones: [
       { title: "iPhone", description: "Open the screenshot in Photos, then touch and hold the QR code. If a menu appears, check the address it shows before you open it." },
       { title: "Android", description: "Open the screenshot in Google Photos and tap Lens. On supported phones you can also start Circle to Search and circle the code on the screen." },
@@ -114,7 +136,7 @@ export const scannerPages: Record<PageLocale, ScannerPage> = {
   fr: {
     badge: "Gratuit, sans application, sans inscription",
     breadcrumb: "Scanner un QR code depuis une image",
-    eyebrows: { faq: "Réponses utiles", links: "Pour continuer", phones: "Sans cet outil", steps: "Trois étapes simples", tips: "Si rien n’est détecté" },
+    eyebrows: { faq: "Réponses utiles", links: "Pour continuer", phones: "Sans cet outil", proof: "Vérifiez vous-même", steps: "Trois étapes simples", tips: "Si rien n’est détecté" },
     faq: [
       { question: "Peut-on scanner un QR code affiché sur son propre téléphone ?", answer: "Oui. Faites une capture d’écran du code, choisissez-la sur cette page et le contenu s’affiche. Vous n’avez pas besoin d’un deuxième téléphone." },
       { question: "Mon image est-elle envoyée sur un serveur ?", answer: "Non. L’image est lue par votre navigateur, sur votre appareil. Elle n’est ni envoyée à Qraftt ni enregistrée." },
@@ -152,6 +174,19 @@ export const scannerPages: Record<PageLocale, ScannerPage> = {
     ],
     linksTitle: "Autres outils QR code",
     metaDescription: "Scannez un QR code depuis une capture d’écran, une photo ou une image. Gratuit, sans application. L’image est lue sur votre appareil, jamais envoyée.",
+    proof: {
+      alt: "Exemple de capture d’écran de téléphone avec un QR code entre des bulles de discussion",
+      checks: [
+        { title: "Ce que l’outil a lu", description: "La capture d’exemple, un code net, un code sans marge, un code blanc sur noir, une photo inclinée de 12 degrés et un code WiFi. Les six résultats étaient corrects." },
+        { title: "Ce qu’il n’a pas pu lire", description: "Un code coupé sur un côté et un code très flou. Dans les deux cas, l’outil a indiqué qu’aucun QR code n’était trouvé, sans donner de faux résultat." },
+        { title: "Où est allée l’image", description: "Nous avons enregistré les requêtes réseau pendant neuf lectures. La page a chargé son fichier de lecture une seule fois. Aucune requête n’a envoyé d’image." },
+        { title: "Vérifiez sans internet", description: "Lisez une image, activez le mode avion, puis lisez-en une autre. Cela fonctionne toujours, car la lecture se fait sur votre appareil." },
+      ],
+      description: "Essayez notre image d’exemple ou refaites le test de confidentialité. Voici nos résultats du 28 décembre 2026, avec Chromium sur ordinateur.",
+      download: "Télécharger l’image d’exemple",
+      expected: "Résultat attendu :",
+      title: "Une image pour tester, et ce que nous avons mesuré",
+    },
     phones: [
       { title: "iPhone", description: "Ouvrez la capture dans Photos, puis gardez le doigt appuyé sur le QR code. Si un menu apparaît, vérifiez l’adresse affichée avant de l’ouvrir." },
       { title: "Android", description: "Ouvrez la capture dans Google Photos et touchez Lens. Sur les téléphones compatibles, vous pouvez aussi lancer « Entourer pour chercher » et entourer le code à l’écran." },
@@ -177,7 +212,7 @@ export const scannerPages: Record<PageLocale, ScannerPage> = {
   ar: {
     badge: "مجاني، بدون تطبيق وبدون تسجيل",
     breadcrumb: "مسح رمز QR من صورة",
-    eyebrows: { faq: "إجابات مفيدة", links: "واصل", phones: "بدون هذه الأداة", steps: "ثلاث خطوات بسيطة", tips: "إذا لم يظهر شيء" },
+    eyebrows: { faq: "إجابات مفيدة", links: "واصل", phones: "بدون هذه الأداة", proof: "جرّب بنفسك", steps: "ثلاث خطوات بسيطة", tips: "إذا لم يظهر شيء" },
     faq: [
       { question: "هل يمكنني مسح رمز QR موجود على هاتفي نفسه؟", answer: "نعم. التقط لقطة شاشة للرمز، ثم اخترها في هذه الصفحة وسيظهر محتواه. لا تحتاج إلى هاتف ثانٍ." },
       { question: "هل يتم رفع صورتي إلى الإنترنت؟", answer: "لا. يقرأ متصفحك الصورة على جهازك مباشرة، ولا تُرسل إلى Qraftt ولا تُحفظ." },
@@ -215,6 +250,19 @@ export const scannerPages: Record<PageLocale, ScannerPage> = {
     ],
     linksTitle: "أدوات QR أخرى",
     metaDescription: "امسح رمز QR من لقطة شاشة أو صورة محفوظة مجانًا، بدون تطبيق وبدون تسجيل. تُقرأ الصورة على جهازك ولا يتم رفعها إلى الإنترنت.",
+    proof: {
+      alt: "مثال على لقطة شاشة هاتف فيها رمز QR بين فقاعات محادثة",
+      checks: [
+        { title: "ما الذي قرأته الأداة", description: "لقطة الشاشة النموذجية، ورمز واضح، ورمز بلا هامش، ورمز أبيض على خلفية سوداء، وصورة مائلة 12 درجة، ورمز واي فاي. كانت النتائج الست صحيحة." },
+        { title: "ما الذي لم تستطع قراءته", description: "رمز مقطوع من أحد جوانبه ورمز شديد الضبابية. في الحالتين ظهرت رسالة عدم العثور على رمز، دون نتيجة خاطئة." },
+        { title: "أين ذهبت الصورة", description: "سجّلنا طلبات الشبكة خلال تسع عمليات قراءة. حمّلت الصفحة ملف القراءة مرة واحدة، ولم يرسل أي طلب صورة." },
+        { title: "تحقق بدون إنترنت", description: "امسح صورة واحدة، ثم فعّل وضع الطيران وامسح صورة أخرى. ستعمل الأداة، لأن القراءة تتم على جهازك." },
+      ],
+      description: "جرّب الصورة النموذجية أو أعد اختبار الخصوصية بنفسك. هذه نتائجنا في 28 ديسمبر 2026 على متصفح Chromium للحاسوب.",
+      download: "تنزيل الصورة النموذجية",
+      expected: "النتيجة المتوقعة:",
+      title: "صورة للتجربة ونتائج اختبارنا",
+    },
     phones: [
       { title: "آيفون", description: "افتح لقطة الشاشة في تطبيق الصور، ثم اضغط مطولًا على رمز QR. إذا ظهرت قائمة، فتحقق من العنوان قبل فتحه." },
       { title: "أندرويد", description: "افتح لقطة الشاشة في صور Google ثم اضغط على Lens. في الهواتف المتوافقة يمكنك أيضًا استخدام Circle to Search ورسم دائرة حول الرمز." },
