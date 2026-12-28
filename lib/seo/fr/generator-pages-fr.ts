@@ -366,7 +366,7 @@ export const frenchGeneratorPages: Record<FrenchGeneratorSlug, GeneratorPageCont
         {
           title: "Créez le QR code du PDF",
           description:
-            "Collez le lien direct qui se termine par .pdf. Qraftt valide l’adresse et génère un QR code statique qui pointe vers votre document public, sans envoyer le PDF.",
+            "Collez le lien direct qui se termine par .pdf, ou un lien de partage Google Drive. Qraftt valide l’adresse et génère un QR code statique qui pointe vers votre document public, sans envoyer le PDF.",
         },
         {
           title: "Pensez au support imprimé",
@@ -389,7 +389,7 @@ export const frenchGeneratorPages: Record<FrenchGeneratorSlug, GeneratorPageCont
       {
         question: "Qraftt envoie-t-il ou héberge-t-il mon PDF ?",
         answer:
-          "Non. Qraftt n’envoie ni n’héberge de fichiers PDF. Le document doit déjà avoir une adresse publique qui se termine par .pdf, que Qraftt valide pour créer un QR code statique.",
+          "Non. Qraftt n’envoie ni n’héberge de fichiers PDF. Le document doit déjà avoir une adresse publique qui se termine par .pdf ou un lien Google Drive public, que Qraftt valide pour créer un QR code statique.",
       },
       {
         question: "Qu’est-ce qui rend l’adresse d’un PDF publique ?",
@@ -409,7 +409,7 @@ export const frenchGeneratorPages: Record<FrenchGeneratorSlug, GeneratorPageCont
       {
         question: "Les liens Google Drive ou de stockage en ligne fonctionnent-ils ?",
         answer:
-          "Seuls les liens PDF publics et directs fonctionnent. L’adresse doit se terminer par .pdf et s’ouvrir sans connexion ni autorisation privée ; les liens de partage ou de visionneuse mènent souvent vers une page HTML.",
+          "Oui, les liens de fichiers Google Drive fonctionnent. Dans Drive, ouvrez Partager, choisissez l’accès « Tous les utilisateurs disposant du lien », copiez le lien et collez-le ici. Le scan ouvre le PDF dans la visionneuse de Google. Pour un autre hébergeur, utilisez un lien public qui se termine par .pdf.",
       },
       {
         question: "Pourquoi mon PDF ne s’ouvre-t-il pas ?",
@@ -479,7 +479,7 @@ export const frenchGeneratorPages: Record<FrenchGeneratorSlug, GeneratorPageCont
       {
         title: "Collez et vérifiez l’adresse du PDF",
         description:
-          "Saisissez le lien HTTPS direct qui se termine par .pdf, puis scannez l’aperçu sur un autre appareil pour confirmer l’accès public.",
+          "Saisissez le lien public qui se termine par .pdf ou un lien de partage Google Drive, puis scannez l’aperçu sur un autre appareil pour confirmer l’accès public.",
       },
       {
         title: "Vérifiez que les lecteurs peuvent ouvrir le PDF hébergé",
@@ -489,7 +489,7 @@ export const frenchGeneratorPages: Record<FrenchGeneratorSlug, GeneratorPageCont
     ],
     howToTitle: "Comment créer un QR code PDF",
     introduction:
-      "Générez un QR code pour un document PDF public : brochure, menu de restaurant, guide, CV ou catalogue. Hébergez d’abord le PDF à une adresse publique directe qui se termine par .pdf, puis collez ce lien pour créer et tester un code statique. Qraftt n’envoie, ne copie, n’héberge ni ne diffuse le fichier PDF lui-même. Pour des notices imprimées, utilisez une adresse publique que vous pourrez garder active lors des mises à jour.",
+      "Générez un QR code pour un document PDF public : brochure, menu de restaurant, guide, CV ou catalogue. Collez une adresse publique directe qui se termine par .pdf, ou un lien Google Drive accessible à tous, pour créer et tester un code statique. Qraftt n’envoie, ne copie, n’héberge ni ne diffuse le fichier PDF lui-même. Pour des notices imprimées, utilisez une adresse publique que vous pourrez garder active lors des mises à jour.",
     label: "Générateur de QR code PDF",
     metaDescription:
       "Générateur de QR code PDF gratuit : transformez un lien PDF public en QR code statique. Ajoutez un logo, téléchargez en PNG ou SVG. Sans inscription.",
@@ -1058,7 +1058,7 @@ export const frenchGeneratorPages: Record<FrenchGeneratorSlug, GeneratorPageCont
     ],
     howToTitle: "Comment transformer une photo en QR code",
     introduction:
-      "Transformez une image en QR code gratuitement, sans inscription. Mettez votre photo en ligne, collez son lien public et téléchargez un QR code qui l’ouvre au scan. Le code est statique : il n’expire pas et ne passe par aucune redirection Qraftt. Les liens PNG, JPG, WebP, GIF et AVIF sont acceptés.",
+      "Transformez une image en QR code gratuitement, sans inscription. Mettez votre photo en ligne, collez son lien public et téléchargez un QR code qui l’ouvre au scan. Le code est statique : il n’expire pas et ne passe par aucune redirection Qraftt. Les liens PNG, JPG, WebP, GIF et AVIF sont acceptés, ainsi que les liens Google Drive vers une image accessible à tous.",
     label: "Générateur de QR code image",
     metaDescription:
       "Transformez une photo ou une image en QR code gratuit. Collez le lien public, ajoutez un logo et téléchargez en PNG ou SVG. Sans inscription ni expiration.",

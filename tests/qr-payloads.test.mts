@@ -233,6 +233,25 @@ test("accepts supported Google Review and business links", () => {
   }
 });
 
+test("accepts Google Drive file links for PDFs and images, but not folders or look-alikes", () => {
+  const id = "1AbC_dEf-123";
+  for (const type of ["pdf-link", "image-url"] as const) {
+    for (const link of [
+      `https://drive.google.com/file/d/${id}/view?usp=sharing`,
+      `https://drive.google.com/open?id=${id}`,
+    ]) {
+      assert.deepEqual(buildQrPayload(type, { ...values, [type]: link }), { error: null, payload: link });
+    }
+    for (const link of [
+      `https://drive.google.com/drive/folders/${id}`,
+      "https://drive.google.com/open",
+      `https://drive.google.com.example.com/file/d/${id}/view`,
+    ]) {
+      assert.match(buildQrPayload(type, { ...values, [type]: link }).error ?? "", /Google Drive/);
+    }
+  }
+});
+
 test("rejects unsupported or non-public destination-link URLs", () => {
   assert.match(
     buildQrPayload("google-review", {

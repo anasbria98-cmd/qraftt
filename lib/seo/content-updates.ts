@@ -1,8 +1,8 @@
 import type { GeneratorPageSlug } from "./generator-pages.ts";
 
 export const pageContentUpdatedAt = {
-  about: "2026-08-24",
-  contact: "2026-09-04",
+  about: "2026-12-28",
+  contact: "2026-12-28",
   homepage: "2026-12-17",
   scanner: "2026-12-28",
 } as const;
@@ -23,13 +23,13 @@ export const generatorPageContentUpdatedAt = {
   "google-review-qr-code-generator": "2026-12-25",
   "google-docs-qr-code-generator": "2026-11-29",
   "google-forms-qr-code-generator": "2026-12-17",
-  "image-qr-code-generator": "2026-12-25",
+  "image-qr-code-generator": "2026-12-28",
   "instagram-qr-code-generator": "2026-12-17",
   "linkedin-qr-code-generator": "2026-11-29",
   "location-qr-code-generator": "2026-12-17",
   "menu-qr-code-generator": "2026-12-25",
   "paypal-qr-code-generator": "2026-12-17",
-  "pdf-qr-code-generator": "2026-12-25",
+  "pdf-qr-code-generator": "2026-12-28",
   "phone-qr-code-generator": "2026-11-29",
   "qr-code-generator": "2026-12-17",
   "rsvp-qr-code-generator": "2026-11-29",

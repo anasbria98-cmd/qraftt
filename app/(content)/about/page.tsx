@@ -12,7 +12,7 @@ const title = "About Qraftt";
 const description =
   "Qraftt is a free browser-based static QR code generator with 30 QR types, design customization, and PNG/SVG export, with no signup or hosted redirects.";
 const introduction =
-  "Qraftt is a free browser-based static QR code generator with 30 QR types, design customization, and PNG and SVG exports. QR payloads and image exports are created locally in your browser without requiring signup, a subscription, hosted redirects, or a saved-code account.";
+  "Qraftt is a free browser-based static QR code generator with 30 QR types, design customization, and PNG and SVG exports. QR content is sent securely to Qraftt to render previews and downloads, and is saved only if you choose to save a design. No signup, subscription or hosted redirect is required.";
 const breadcrumbs = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
@@ -66,8 +66,8 @@ export default function AboutPage() {
           </article>
           <article>
             <span>03</span>
-            <h2><T text="Local generation" /></h2>
-            <p><T text="QR payloads and image exports are created in the browser. The site does not need a generator database to turn your content into PNG or SVG files." /></p>
+            <h2><T text="Private by design" /></h2>
+            <p><T text="QR content is sent securely for rendering. It is saved only when you choose Save to dashboard." /></p>
           </article>
           <article>
             <span>04</span>
@@ -85,7 +85,7 @@ export default function AboutPage() {
           <div>
             <p><T text="Qraftt validates supported inputs, generates a live preview, and exports PNG or SVG. Once downloaded, the static code can be placed in your own documents, websites, packaging, or signs." /></p>
             <p><T text="Qraftt cannot guarantee that an external page remains online, that every scanner behaves identically, or that a code will survive a poor print process. Testing the final destination and physical result remains essential." /></p>
-            <p><T text="The 30 supported QR types cover common links, contact and messaging actions, WiFi access, locations, calendar events, social profiles, public files, forms, reviews, and payment links. Design controls include colors, patterns, frames, templates, error correction, and a locally processed logo. These choices are included to make a useful static code, not to add tracking or change its destination." /></p>
+            <p><T text="The 30 supported QR types cover common links, contact and messaging actions, WiFi access, locations, calendar events, social profiles, public files, forms, reviews, and payment links. Design controls include colors, patterns, frames, templates, error correction, and a logo. These choices are included to make a useful static code, not to add tracking or change its destination." /></p>
             <p><T text="Qraftt does not host uploaded documents, create dynamic redirects, collect scan analytics, or require a user dashboard. If a QR code points to an external service, that service controls availability, permissions, sign-in requirements, and future URL changes." /></p>
             <div className="inline-links">
               <Link href="/qr-code-generator"><T text="Create a QR code" /></Link>

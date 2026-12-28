@@ -4310,7 +4310,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
         {
           title: "Create a QR code for the PDF",
           description:
-            "Paste the direct link ending in .pdf. Qraftt validates the URL and renders a static QR code that points to your public document without uploading the PDF itself.",
+            "Paste the direct link ending in .pdf, or a Google Drive share link. Qraftt validates the URL and renders a static QR code that points to your public document without uploading the PDF itself.",
         },
         {
           title: "Design for the printed material",
@@ -4332,7 +4332,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Does Qraftt upload or host my PDF?",
         answer:
-          "No—Qraftt does not upload or host PDF files. The document must already have a public URL ending in .pdf, which Qraftt validates and processes to render a static QR code.",
+          "No—Qraftt does not upload or host PDF files. The document must already have a public URL ending in .pdf or a public Google Drive link, which Qraftt validates and processes to render a static QR code.",
       },
       {
         question: "What makes a PDF URL public?",
@@ -4352,12 +4352,12 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Do Google Drive or cloud PDF links work?",
         answer:
-          "Only direct public PDF links work. The URL must end in .pdf and open without login or private permission; standard cloud sharing and viewer links often lead to an HTML page instead.",
+          "Yes, Google Drive file links work. In Drive, open Share, set General access to Anyone with the link, then copy and paste it here. For other hosts, use a public link ending in .pdf.",
       },
       {
         question: "Why does my PDF not open?",
         answer:
-          "A private or indirect file URL is the most common cause. Check permissions, link expiry, moved or deleted files, login redirects, and the .pdf ending. Large documents may also fail on slow mobile connections.",
+          "A private or indirect file URL is the most common cause. Check sharing permissions, link expiry, and moved or deleted files. Large documents may also fail on slow connections.",
       },
       {
         question: "Does scanning require internet access?",
@@ -4367,12 +4367,12 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "How do I generate a QR code for a PDF document?",
         answer:
-          "Publish the document at a direct public URL ending in .pdf. Paste that address into Qraftt and customize the design. Download PNG or SVG, scan the exported file, and test a printed proof before sharing it.",
+          "Publish the document, then paste its public link into Qraftt and customize the design. Download PNG or SVG, scan the exported file, and test a printed proof.",
       },
       {
         question: "Can Qraftt convert a PDF file into a QR code?",
         answer:
-          "Qraftt converts a public PDF link into a static QR code; it does not upload or convert the file itself. Host the document first, then use its direct public address.",
+          "Qraftt converts a public PDF link into a static QR code; it does not upload or convert the file itself.",
       },
       {
         question: "What should I test before printing a PDF QR code?",
@@ -4450,7 +4450,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         title: "Paste and verify the PDF URL",
         description:
-          "Enter the direct HTTPS link ending in .pdf, then scan the preview on another device to confirm public access.",
+          "Enter the public link ending in .pdf or a Google Drive share link, then scan the preview on another device to confirm public access.",
       },
       {
         title: "Check that readers can open the hosted PDF",
@@ -4460,10 +4460,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create a PDF QR code",
     introduction:
-      "Generate a QR code for a public PDF document, such as a brochure, restaurant menu, guide, résumé, or catalog. First host the PDF at a direct public URL ending in .pdf, then paste that link to create and test a static code. Qraftt does not upload, copy, host, or serve the PDF file itself. For printed manuals, use a public URL you can keep active across updates.",
+      "Generate a QR code for a public PDF document, such as a brochure, restaurant menu, guide, résumé, or catalog. Paste a direct public URL ending in .pdf, or a Google Drive link shared with anyone, to create and test a static code. Qraftt does not upload, copy, host, or serve the PDF file itself. For printed manuals, use a public URL you can keep active across updates.",
     label: "PDF QR Generator",
     metaDescription:
-      "Free PDF QR code generator with no expiration and no signup. Paste a public PDF link, add a logo and download a static QR code as PNG, SVG or PDF.",
+      "Free PDF QR code generator with no expiration and no signup. Paste a public PDF or Google Drive link, add a logo and download PNG, SVG or PDF.",
     related: [
       "menu-qr-code-generator",
       "url-qr-code-generator",
@@ -5651,7 +5651,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
       {
         question: "Which image formats are accepted?",
         answer:
-          "Use a direct URL ending in PNG, JPG, JPEG, WebP, GIF, or AVIF. A webpage containing an image is not the same as a direct image URL.",
+          "Use a direct URL ending in PNG, JPG, JPEG, WebP, GIF, or AVIF, or a Google Drive link to one image. In Drive, set General access to Anyone with the link first. Other webpages that contain an image need the URL generator.",
       },
       {
         question: "What happens if the image URL changes?",
@@ -5784,10 +5784,10 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     ],
     howToTitle: "How to create an image QR code",
     introduction:
-      "Use this image QR code generator to turn a public picture link into a QR code. It works as a photo QR code generator for any supported direct photo link. Qraftt accepts links ending in PNG, JPG, JPEG, WebP, GIF, or AVIF and renders a static QR code for the address. It does not upload, host, store, or edit the destination image.",
+      "Use this image QR code generator to turn a public picture link into a QR code. It works as a photo QR code generator for any supported direct photo link. Qraftt accepts links ending in PNG, JPG, JPEG, WebP, GIF, or AVIF, and Google Drive links to one image, and renders a static QR code for the address. It does not upload, host, store, or edit the destination image.",
     label: "Image QR Generator",
     metaDescription:
-      "Image to QR code, free: paste a public PNG, JPG, WebP or GIF photo link and download a QR code that opens it. No signup and no expiration.",
+      "Image to QR code, free: paste a public photo link or a Google Drive link and download a QR code that opens it. No signup and no expiration.",
     related: [
       "pdf-qr-code-generator",
       "audio-qr-code-generator",

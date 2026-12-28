@@ -274,9 +274,9 @@ export function GeneratorCustomization({
           <span className="qr-mode-indicator" aria-hidden="true" />
           <strong><T text="Logo QR" /></strong>
           <span className="qr-mode-thumbnails" aria-hidden="true">
-            <span className="qr-mode-thumbnail qr-mode-brand"><NextImage src="/images/brand/nike.svg" width={24} height={24} alt="" /></span>
-            <span className="qr-mode-thumbnail qr-mode-brand"><NextImage src="/images/brand/mcdonalds.svg" width={24} height={24} alt="" /></span>
-            <span className="qr-mode-thumbnail qr-mode-brand"><NextImage src="/images/brand/coca-cola.svg" width={24} height={24} alt="" /></span>
+            <span className="qr-mode-thumbnail qr-mode-brand"><NextImage src="/images/brand/sample-leaf.svg" width={24} height={24} alt="" /></span>
+            <span className="qr-mode-thumbnail qr-mode-brand"><NextImage src="/images/brand/sample-cup.svg" width={24} height={24} alt="" /></span>
+            <span className="qr-mode-thumbnail qr-mode-brand"><NextImage src="/images/brand/sample-star.svg" width={24} height={24} alt="" /></span>
           </span>
         </button>
       </div>
