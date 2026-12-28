@@ -311,7 +311,7 @@ test("covers every generator page with its explicit source-change date", () => {
     Object.keys(generatorPageContentUpdatedAt).sort(),
     generatorSlugs,
   );
-  assert.equal(Object.keys(generatorPageContentUpdatedAt).length, 33);
+  assert.equal(Object.keys(generatorPageContentUpdatedAt).length, 34);
 
   for (const slug of generatorSlugs) {
     assert.equal(

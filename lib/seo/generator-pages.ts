@@ -68,7 +68,8 @@ export type GeneratorPageSlug =
   | "discord-qr-code-generator"
   | "amazon-qr-code-generator"
   | "snapchat-qr-code-generator"
-  | "app-store-qr-code-generator";
+  | "app-store-qr-code-generator"
+  | "google-drive-qr-code-generator";
 
 export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
   "qr-code-generator": {
@@ -4465,6 +4466,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     metaDescription:
       "Free PDF QR code generator with no expiration and no signup. Paste a public PDF or Google Drive link, add a logo and download PNG, SVG or PDF.",
     related: [
+      "google-drive-qr-code-generator",
       "menu-qr-code-generator",
       "url-qr-code-generator",
       "google-docs-qr-code-generator",
@@ -5562,6 +5564,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     metaDescription:
       "Use our free Google Docs QR code generator to share an official document link, customize the design, and download PNG or SVG.",
     related: [
+      "google-drive-qr-code-generator",
       "google-forms-qr-code-generator",
       "pdf-qr-code-generator",
       "spreadsheet-qr-code-generator",
@@ -5789,6 +5792,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     metaDescription:
       "Image to QR code, free: paste a public photo link or a Google Drive link and download a QR code that opens it. No signup and no expiration.",
     related: [
+      "google-drive-qr-code-generator",
       "pdf-qr-code-generator",
       "audio-qr-code-generator",
       "url-qr-code-generator",
@@ -6220,6 +6224,7 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
     metaDescription:
       "Use this free Spreadsheet QR code generator for one shared Google Sheet or public Excel, CSV, or ODS link. Download PNG or SVG.",
     related: [
+      "google-drive-qr-code-generator",
       "google-docs-qr-code-generator",
       "image-qr-code-generator",
       "pdf-qr-code-generator",
@@ -7082,6 +7087,135 @@ export const generatorPages: Record<GeneratorPageSlug, GeneratorPageContent> = {
           "Use a direct store destination when one platform is intended. Choose the URL generator for a separate public landing page that explains both platform options.",
       },
     ],
+  },
+  "google-drive-qr-code-generator": {
+    "badge": "Free · No signup · Files and folders",
+    "explainer": {
+      "title": "What happens when someone scans it",
+      "description": "The code holds the Drive link itself. Google decides who can open it and shows the file in its own viewer.",
+      "items": [
+        {
+          "title": "Files open in the Drive viewer",
+          "description": "PDFs, images, videos and slides usually open in the browser, or in the Drive app if it is installed. The visitor can download the file unless you turned that option off."
+        },
+        {
+          "title": "Folders show everything inside",
+          "description": "A folder link lists all the files in it, including files you add later. Check the folder for private documents before you print the code."
+        },
+        {
+          "title": "Your permissions still apply",
+          "description": "The code does not bypass sharing settings. If access is Restricted, the visitor sees a request-access page instead of the file."
+        }
+      ]
+    },
+    "faq": [
+      {
+        "question": "Can I make a QR code for a Google Drive folder?",
+        "answer": "Yes. Share the folder with Anyone with the link, copy its link and paste it here. The scan shows the files inside the folder."
+      },
+      {
+        "question": "Why does my Google Drive QR code say I need access?",
+        "answer": "The file is still Restricted. Open Share in Drive, set General access to Anyone with the link, and scan again. You do not need a new code if the link is the same."
+      },
+      {
+        "question": "Can I change the file without changing the QR code?",
+        "answer": "Yes, for uploaded files such as PDFs and images. Use Manage versions in Drive to upload a new version under the same link. A Google Doc or Slides file updates as you edit it."
+      },
+      {
+        "question": "Do people need a Google account to open it?",
+        "answer": "No, not when General access is Anyone with the link. If the file is shared only with certain people, they must sign in."
+      },
+      {
+        "question": "Does a Google Drive QR code expire?",
+        "answer": "The static code has no end date and no scan limit. It works for as long as the file stays in Drive and remains shared."
+      },
+      {
+        "question": "Does Qraftt see or store my file?",
+        "answer": "No. Qraftt receives only the link, to draw the code. It does not connect to Google Drive and does not check whether the file is shared."
+      },
+      {
+        "question": "Is it free?",
+        "answer": "Yes. You can create and download the code without an account, a watermark or a payment."
+      }
+    ],
+    "faqTitle": "Google Drive QR code FAQ",
+    "guidance": {
+      "title": "Avoid the common Google Drive problems",
+      "description": "Most Drive codes that fail have a sharing problem, not a scanning problem. Check these points before you print.",
+      "items": [
+        {
+          "title": "Test while signed out",
+          "description": "Open the link in a private browser window. Your own account can always open the file, so testing while signed in hides the problem."
+        },
+        {
+          "title": "Replace the file, keep the code",
+          "description": "To update a PDF or an image, use Manage versions in Drive and upload the new version. The link stays the same, so the printed code still works."
+        },
+        {
+          "title": "Do not delete or restrict the file",
+          "description": "A static code keeps the original link. It stops working if you delete the file, make it private or close the account that owns it."
+        },
+        {
+          "title": "Ask about work and school accounts",
+          "description": "Some organizations block public sharing. If Anyone with the link is missing, ask the administrator or use a personal account for public material."
+        },
+        {
+          "title": "Share only what is public",
+          "description": "Anyone who photographs the code can open the link. Do not use this for identity documents, contracts or customer lists."
+        }
+      ]
+    },
+    "h1": "Free QR Code Generator for Google Drive Files and Folders",
+    "howTo": [
+      {
+        "title": "Open the sharing settings",
+        "description": "In Google Drive, right-click the file or folder and choose Share. Under General access, change Restricted to Anyone with the link and keep the role on Viewer."
+      },
+      {
+        "title": "Copy and paste the link",
+        "description": "Select Copy link in Drive, then paste it into the box above. The preview updates with your address."
+      },
+      {
+        "title": "Test, then download",
+        "description": "Scan the preview with a phone that is not signed in to your account. If the file opens, download SVG for print or PNG for screens."
+      }
+    ],
+    "howToTitle": "How to make a QR code for a Google Drive file",
+    "introduction": "Turn a Google Drive share link into a QR code that opens your file or folder on any phone. It works for PDFs, photos, videos, presentations and whole folders. Set the sharing first, paste the link, then download a static code. Qraftt does not connect to your Google account and never receives the file.",
+    "label": "Google Drive QR Generator",
+    "metaDescription": "Make a free QR code for a Google Drive file or folder. Paste the share link, add a logo and download PNG, SVG or PDF. No signup and no expiration.",
+    "related": [
+      "pdf-qr-code-generator",
+      "image-qr-code-generator",
+      "google-docs-qr-code-generator",
+      "url-qr-code-generator"
+    ],
+    "seoTitle": "QR Code for Google Drive Files and Folders, Free",
+    "slug": "google-drive-qr-code-generator",
+    "type": "url",
+    "topic": "Google Drive QR code",
+    "useCases": [
+      {
+        "title": "Class material",
+        "description": "Put one code on the board so students can open a folder of worksheets, slides and recordings."
+      },
+      {
+        "title": "Event photos",
+        "description": "Print a code on table cards that opens a shared folder of pictures after the event."
+      },
+      {
+        "title": "Manuals and certificates",
+        "description": "Link a label or package to a PDF that you can update without printing again."
+      },
+      {
+        "title": "Portfolios and CVs",
+        "description": "Add a code to a business card that opens a PDF or a folder of work samples."
+      },
+      {
+        "title": "Team documents",
+        "description": "Post a code in a workshop or shop for schedules, forms and safety sheets that may be public."
+      }
+    ]
   },
 };
 
