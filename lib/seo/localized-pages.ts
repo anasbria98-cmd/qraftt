@@ -77,3 +77,15 @@ export function homeAlternates(siteUrl: string) {
     "x-default": `${siteUrl}/`,
   };
 }
+
+/** The same page in every indexable language, or that language's homepage when there is no translation. */
+export function languagePaths(pathname: string): Record<PageLocale, `/${string}`> {
+  const [first = "", second = ""] = pathname.split("/").filter(Boolean);
+  const locale = translatedLocales.find((item) => item === first);
+  const slug = locale
+    ? englishSlugFromLocalized(locale, second)
+    : translatedGeneratorSlugList.find((item) => item === first);
+  return slug
+    ? { ar: generatorPath(slug, "ar"), en: generatorPath(slug), fr: generatorPath(slug, "fr") }
+    : { ar: "/ar", en: "/", fr: "/fr" };
+}

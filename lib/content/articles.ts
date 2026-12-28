@@ -1,6 +1,6 @@
-import { growthArticles } from "./growth-articles";
-import { competitorArticles } from "./competitor-articles";
-import { decemberGuides } from "./december-guides";
+import { growthArticles } from "./growth-articles.ts";
+import { competitorArticles } from "./competitor-articles.ts";
+import { decemberGuides } from "./december-guides.ts";
 
 export interface ContentLink {
   description: string;
@@ -2266,6 +2266,7 @@ const relatedArticleSlugs: Record<
     "qr-code-error-correction-guide",
     "qr-code-color-contrast-guide",
     "how-to-create-a-vcard-qr-code-for-a-digital-business-card",
+    "qr-code-for-real-estate-signs-and-listings",
   ],
   "how-to-add-a-logo-to-a-qr-code": [
     "qr-code-for-an-image-or-photo",
@@ -2277,6 +2278,7 @@ const relatedArticleSlugs: Record<
     "how-to-add-a-logo-to-a-qr-code",
     "qr-code-size-guide",
     "how-to-test-a-qr-code",
+    "text-qr-code-for-short-notes-and-labels",
   ],
   "how-to-test-a-qr-code": [
     "how-to-scan-a-qr-code-on-your-phone",
@@ -2293,15 +2295,21 @@ const relatedArticleSlugs: Record<
     "how-to-create-a-qr-code",
     "how-to-test-a-qr-code",
     "do-qr-codes-expire",
+    "facebook-qr-code-for-business-pages",
   ],
   "how-to-create-a-whatsapp-qr-code-for-free": [
     "how-to-create-a-qr-code",
     "how-to-test-a-qr-code",
-    "qr-code-size-guide", "sms-qr-code-for-customer-support",],
+    "qr-code-size-guide", "sms-qr-code-for-customer-support",
+    "phone-number-qr-code-for-click-to-call",
+    "telegram-qr-code-for-channels-and-groups",
+  ],
   "how-to-create-a-vcard-qr-code-for-a-digital-business-card": [
     "how-to-create-a-qr-code",
     "qr-code-size-guide",
-    "how-to-test-a-qr-code", "linkedin-qr-code-for-networking-cards",],
+    "how-to-test-a-qr-code", "linkedin-qr-code-for-networking-cards",
+    "qr-code-for-business-cards",
+  ],
   "how-to-create-a-qr-code-menu-for-a-restaurant": [
     "qr-code-size-guide",
     "how-to-test-a-qr-code",
@@ -2310,11 +2318,15 @@ const relatedArticleSlugs: Record<
   "how-to-create-a-qr-code-for-a-google-form": [
     "how-to-create-a-qr-code",
     "how-to-test-a-qr-code",
-    "qr-code-size-guide", "google-sheets-qr-code-for-public-schedules",],
+    "qr-code-size-guide", "google-sheets-qr-code-for-public-schedules",
+    "wedding-qr-code-for-rsvp-and-guest-photos",
+  ],
   "how-to-create-a-qr-code-for-a-pdf": [
     "qr-code-size-guide",
     "how-to-test-a-qr-code",
-    "qr-code-color-contrast-guide", "google-docs-qr-code-for-training-handouts",],
+    "qr-code-color-contrast-guide", "google-docs-qr-code-for-training-handouts",
+    "youtube-qr-code-for-channels-and-videos",
+  ],
   "how-to-create-an-mp3-qr-code": [
     "how-to-test-a-qr-code",
     "do-qr-codes-expire",
@@ -2324,29 +2336,44 @@ const relatedArticleSlugs: Record<
     "how-to-create-a-qr-code-for-a-google-form",
     "qr-code-size-guide",
     "how-to-test-a-qr-code",
-    "do-qr-codes-expire", "discord-qr-code-for-community-events",],
+    "do-qr-codes-expire", "discord-qr-code-for-community-events",
+    "calendar-qr-code-for-adding-events",
+    "wedding-qr-code-for-rsvp-and-guest-photos",
+  ],
   "qr-codes-for-product-packaging-and-manuals": [
     "qr-code-vs-barcode",
     "how-to-create-a-qr-code-for-a-pdf",
     "qr-code-size-guide",
     "how-to-test-a-qr-code",
     "do-qr-codes-expire",
+    "amazon-qr-code-for-product-and-wishlist-links",
+    "text-qr-code-for-short-notes-and-labels",
   ],
   "printable-qr-code-png-vs-svg": ["qr-code-size-guide","how-to-test-a-qr-code","qr-code-color-contrast-guide", "app-store-qr-code-for-app-launch-posters",],
-  "turn-a-link-into-a-qr-code": ["how-to-create-a-qr-code","do-qr-codes-expire","how-to-test-a-qr-code", "snapchat-qr-code-for-public-content", "tiktok-qr-code-for-creator-media-kits",],
+  "turn-a-link-into-a-qr-code": ["how-to-create-a-qr-code","do-qr-codes-expire","how-to-test-a-qr-code", "snapchat-qr-code-for-public-content", "tiktok-qr-code-for-creator-media-kits",
+    "paypal-qr-code-for-payment-requests"],
   "how-to-scan-a-qr-code-on-your-phone": [
     "are-qr-codes-safe","how-to-test-a-qr-code","qr-code-size-guide","static-vs-dynamic-qr-codes"],
   "qr-code-for-an-image-or-photo": ["how-to-add-a-logo-to-a-qr-code","how-to-create-a-qr-code-for-a-pdf","turn-a-link-into-a-qr-code"],
-  "how-to-make-a-location-qr-code": ["how-to-create-an-event-qr-code-for-invitations-and-rsvp","turn-a-link-into-a-qr-code","how-to-test-a-qr-code"],
+  "how-to-make-a-location-qr-code": ["how-to-create-an-event-qr-code-for-invitations-and-rsvp","turn-a-link-into-a-qr-code","how-to-test-a-qr-code",
+    "qr-code-for-real-estate-signs-and-listings"],
   "wifi-qr-code-for-airbnb-and-guest-rooms": ["how-to-create-a-wifi-qr-code","how-to-test-a-qr-code","qr-code-size-guide","do-qr-codes-expire"],
-  "instagram-qr-code-for-business-profiles": ["how-to-add-a-logo-to-a-qr-code","qr-code-color-contrast-guide","how-to-test-a-qr-code","static-vs-dynamic-qr-codes","tiktok-qr-code-for-creator-media-kits"],
-  "are-qr-codes-safe": ["how-to-scan-a-qr-code-on-your-phone","how-to-test-a-qr-code","do-qr-codes-expire","static-vs-dynamic-qr-codes"],
-  "qr-code-vs-barcode": ["how-to-create-a-qr-code","qr-codes-for-product-packaging-and-manuals","printable-qr-code-png-vs-svg"],
-  "discord-qr-code-for-community-events": ["how-to-create-an-event-qr-code-for-invitations-and-rsvp", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
-  "spotify-qr-code-for-playlists-and-events": ["how-to-create-an-mp3-qr-code", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
+  "instagram-qr-code-for-business-profiles": ["how-to-add-a-logo-to-a-qr-code","qr-code-color-contrast-guide","how-to-test-a-qr-code","static-vs-dynamic-qr-codes","tiktok-qr-code-for-creator-media-kits",
+    "facebook-qr-code-for-business-pages"],
+  "are-qr-codes-safe": ["how-to-scan-a-qr-code-on-your-phone","how-to-test-a-qr-code","do-qr-codes-expire","static-vs-dynamic-qr-codes",
+    "paypal-qr-code-for-payment-requests"],
+  "qr-code-vs-barcode": ["how-to-create-a-qr-code","qr-codes-for-product-packaging-and-manuals","printable-qr-code-png-vs-svg",
+    "amazon-qr-code-for-product-and-wishlist-links"],
+  "discord-qr-code-for-community-events": ["how-to-create-an-event-qr-code-for-invitations-and-rsvp", "how-to-create-a-qr-code", "how-to-test-a-qr-code",
+    "telegram-qr-code-for-channels-and-groups",
+    "calendar-qr-code-for-adding-events"],
+  "spotify-qr-code-for-playlists-and-events": ["how-to-create-an-mp3-qr-code", "how-to-create-a-qr-code", "how-to-test-a-qr-code",
+    "youtube-qr-code-for-channels-and-videos"],
   "google-sheets-qr-code-for-public-schedules": ["how-to-create-a-qr-code-for-a-google-form", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
-  "linkedin-qr-code-for-networking-cards": ["how-to-create-a-vcard-qr-code-for-a-digital-business-card", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
-  "sms-qr-code-for-customer-support": ["how-to-create-a-whatsapp-qr-code-for-free", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
+  "linkedin-qr-code-for-networking-cards": ["how-to-create-a-vcard-qr-code-for-a-digital-business-card", "how-to-create-a-qr-code", "how-to-test-a-qr-code",
+    "qr-code-for-business-cards"],
+  "sms-qr-code-for-customer-support": ["how-to-create-a-whatsapp-qr-code-for-free", "how-to-create-a-qr-code", "how-to-test-a-qr-code",
+    "phone-number-qr-code-for-click-to-call"],
   "email-qr-code-for-feedback-and-enquiries": ["how-to-test-a-qr-code", "how-to-create-a-qr-code", "do-qr-codes-expire"],
   "app-store-qr-code-for-app-launch-posters": ["printable-qr-code-png-vs-svg", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
   "google-docs-qr-code-for-training-handouts": ["how-to-create-a-qr-code-for-a-pdf", "how-to-create-a-qr-code", "how-to-test-a-qr-code"],
